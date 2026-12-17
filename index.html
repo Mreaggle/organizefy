@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Acervo · Mreaggle</title>
+<meta name="description" content="O acervo musical do Mreaggle: playlists por gênero, subgênero e humor, com mais de quatro mil títulos do Spotify, YouTube e arquivos.">
+<meta name="theme-color" content="#0c0c0e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Acervo · Mreaggle">
+<meta property="og:description" content="Playlists, curtidas e estatísticas do acervo musical do Mreaggle.">
+<meta property="og:image" content="assets/og.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div id="app" class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Menu">
+    <a class="brand" href="#/" aria-label="Início do Acervo">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text"><b>Acervo</b><small>mreaggle.com</small></span>
+    </a>
+    <nav class="side-nav">
+      <a href="#/" data-nav="home"><i data-icon="home"></i><span>Início</span></a>
+      <a href="#/search" data-nav="search"><i data-icon="search"></i><span>Buscar</span></a>
+      <a href="#/library" data-nav="library"><i data-icon="library"></i><span>Sua biblioteca</span></a>
+      <a href="#/tracks" data-nav="tracks"><i data-icon="table"></i><span>Faixas</span></a>
+      <a href="#/stats" data-nav="stats"><i data-icon="stats"></i><span>Estatísticas</span></a>
+    </nav>
+    <div class="side-lib">
+      <div class="side-lib-head">
+        <span>Playlists</span>
+        <div class="chips small" id="sideChips"></div>
+      </div>
+      <div class="side-list" id="sideList"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main class="main" id="main" tabindex="-1">
+    <header class="topbar" id="topbar">
+      <button class="avatar" id="menuBtn" aria-label="Abrir menu">M</button>
+      <div class="topbar-title" id="topTitle"></div>
+    </header>
+    <div id="view" class="view"></div>
+  </main>
+
+  <footer class="player" id="player" aria-label="Player">
+    <div class="pl-progress-mini"><span id="miniBar"></span></div>
+    <div class="pl-track" id="plTrack">
+      <img class="pl-cover" id="plCover" alt="">
+      <div class="pl-meta">
+        <div class="pl-title" id="plTitle">—</div>
+        <div class="pl-artist" id="plArtist"></div>
+      </div>
+      <button class="icon-btn pl-like" id="plLike" aria-label="Curtir"><i data-icon="heart"></i></button>
+    </div>
+    <div class="pl-center">
+      <div class="pl-controls">
+        <button class="icon-btn" id="plShuffle" aria-label="Aleatório" aria-pressed="true"><i data-icon="shuffle"></i></button>
+        <button class="icon-btn" id="plPrev" aria-label="Anterior"><i data-icon="prev"></i></button>
+        <button class="play-btn" id="plPlay" aria-label="Pausar"><i data-icon="pause"></i></button>
+        <button class="icon-btn" id="plNext" aria-label="Próxima"><i data-icon="next"></i></button>
+        <button class="icon-btn" id="plRepeat" aria-label="Repetir faixa" aria-pressed="false"><i data-icon="repeat"></i></button>
+      </div>
+      <div class="pl-bar">
+        <span id="plCur">0:00</span>
+        <div class="range" id="plRange"><span id="plFill"></span></div>
+        <span id="plDur">0:00</span>
+      </div>
+    </div>
+    <div class="pl-right">
+      <span class="sim-tag" title="O player simula a reprodução; não toca áudio">simulação</span>
+      <button class="icon-btn" id="plInfo" aria-label="Detalhes da música"><i data-icon="info"></i></button>
+      <button class="icon-btn" id="plShare" aria-label="Compartilhar nos stories"><i data-icon="share"></i></button>
+      <button class="open-btn" id="plOpen"><i data-icon="external"></i><span>Abrir</span></button>
+      <button class="icon-btn mini-play" id="plPlayMini" aria-label="Pausar"><i data-icon="pause"></i></button>
+    </div>
+  </footer>
+
+  <nav class="tabbar" aria-label="Navegação">
+    <a href="#/" data-nav="home"><i data-icon="home"></i><span>Início</span></a>
+    <a href="#/search" data-nav="search"><i data-icon="search"></i><span>Buscar</span></a>
+    <a href="#/tracks" data-nav="tracks"><i data-icon="table"></i><span>Faixas</span></a>
+    <a href="#/library" data-nav="library"><i data-icon="library"></i><span>Biblioteca</span></a>
+    <a href="#/stats" data-nav="stats"><i data-icon="stats"></i><span>Números</span></a>
+  </nav>
+</div>
+
+<section class="now" id="now" hidden aria-label="Tocando agora"></section>
+<div class="sheet-wrap" id="sheetWrap" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<div class="tip" id="tip" hidden></div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

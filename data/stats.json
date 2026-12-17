@@ -1,0 +1,1996 @@
+{
+"date": "2026-12-17",
+"intro": "3.780 músicas únicas reunidas do Spotify, de três contas do YouTube, do HD antigo e de arquivos da web. 3.322 gravações estão nas playlists do Spotify; 787 títulos ficaram fora, mas continuam contados.",
+"kpis": [
+{
+"label": "Músicas únicas",
+"value": "3.780",
+"note": "todas as origens, sem repetir versões"
+},
+{
+"label": "Gravações no Spotify",
+"value": "3.322",
+"note": "URIs distintas nas playlists"
+},
+{
+"label": "Artistas",
+"value": "2.176",
+"note": "3.040 perfis de artista no Spotify"
+},
+{
+"label": "Playlists",
+"value": "99",
+"note": "19 gênero · 56 subgênero · 22 humor · 2 especiais"
+},
+{
+"label": "Gêneros",
+"value": "25",
+"note": "rótulos amplos do catálogo"
+},
+{
+"label": "Subgêneros",
+"value": "292",
+"note": "rótulos finos do catálogo"
+},
+{
+"label": "Climas (humor)",
+"value": "54",
+"note": "rótulos de humor do catálogo"
+},
+{
+"label": "Horas de música",
+"value": "234,3",
+"note": "14.061 minutos, cada gravação uma vez"
+},
+{
+"label": "Posições nas playlists",
+"value": "12.791",
+"note": "922 horas somando repetições"
+},
+{
+"label": "Curtidas",
+"value": "1.464",
+"note": "44,1% das gravações"
+}
+],
+"coverage": [
+{
+"code": "sy",
+"v": 986
+},
+{
+"code": "s",
+"v": 2075
+},
+{
+"code": "y",
+"v": 366
+},
+{
+"code": "a",
+"v": 155
+},
+{
+"code": "h",
+"v": 77
+},
+{
+"code": "n",
+"v": 121
+}
+],
+"coverageNote": "3.780 músicas únicas. No Spotify: 3.061 (81,0%). No YouTube, segundo as suas fontes: 1.352 (35,8%).",
+"coverageMethod": "Cada música entra numa só categoria, pela presença registrada no inventário: Spotify e YouTube; só Spotify (pode estar também no HD ou em arquivo); só YouTube; só arquivos/web; só HD antigo; nenhuma fonte. “YouTube” significa presente nas suas fontes do YouTube, não uma checagem de existência na plataforma.",
+"portrait": [
+"Seu acervo tem cara de pista. Três em cada dez gravações são Hard Dance, e o subgênero mais numeroso, de longe, é o Classic Hardstyle, com 567 títulos. Noisecontrollers, Headhunterz, Frontliner, Brennan Heart e D-Block & S-te-Fan lideram a lista de artistas. Somando house, trance, techno, bass music e o resto da eletrônica, seis em cada dez faixas foram feitas para kick e drop. A mediana é de 132 BPM e quase um terço do catálogo fica entre 145 e 159 BPM, a zona do hardstyle: ritmo de treino e de jump, de quem dança e não só ouve.",
+"Mas não é monocultura. Depois do hard dance vêm o house (do Romanian House ao tech house), o funk brasileiro de todas as escolas (mandelão, carioca, ostentação, BH, automotivo), o hip-hop dos dois lados do Atlântico e um bloco sólido de roots reggae. A memória pesa: o ano mediano das gravações é 2013, 2010 é o ano mais presente e “Hardstyle Memories” é o clima mais comum. A camada de formação fica entre o fim dos anos 2000 e o começo dos 2010, e o acervo não parou ali: são 899 gravações lançadas nos anos 2020.",
+"O outro lado é noturno e introspectivo: darkwave, coldwave, post-punk, witch house, vaporwave e as 28 gravações do a-ha que ficaram depois da poda. Há também curiosidade de arqueólogo: polifonia georgiana, folk eslavo e báltico, música medieval, ritual e pagã, dungeon synth. E um cuidado raro com o próprio arquivo: vídeos apagados do YouTube recuperados pelo ID, um HD antigo inventariado faixa a faixa e 121 títulos guardados mesmo sem nenhuma fonte para ouvir.",
+"Em uma frase: é o acervo de quem dança jumpstyle, conhece o baile funk de perto, guarda reggae para os dias calmos e não joga fora nada de que já gostou um dia."
+],
+"genres": [
+{
+"k": "Hard Dance",
+"v": 1014
+},
+{
+"k": "House",
+"v": 459
+},
+{
+"k": "Funk BR",
+"v": 288
+},
+{
+"k": "Hip-Hop",
+"v": 233
+},
+{
+"k": "Pop",
+"v": 182
+},
+{
+"k": "Trance",
+"v": 164
+},
+{
+"k": "Reggae & Dub",
+"v": 131
+},
+{
+"k": "Electronic",
+"v": 115
+},
+{
+"k": "Bass Music",
+"v": 109
+},
+{
+"k": "Gothic & Wave",
+"v": 93
+},
+{
+"k": "Dance",
+"v": 83
+},
+{
+"k": "Rock",
+"v": 68
+},
+{
+"k": "Indie",
+"v": 66
+},
+{
+"k": "Metal",
+"v": 48
+},
+{
+"k": "Folk & Traditions",
+"v": 46
+},
+{
+"k": "R&B & Soul",
+"v": 44
+},
+{
+"k": "Techno",
+"v": 36
+},
+{
+"k": "Classical & Scores",
+"v": 35
+},
+{
+"k": "Brazilian Music",
+"v": 35
+},
+{
+"k": "Latin",
+"v": 21
+},
+{
+"k": "Jazz & Blues",
+"v": 20
+},
+{
+"k": "Psytrance",
+"v": 19
+},
+{
+"k": "Disco & Funk",
+"v": 5
+},
+{
+"k": "African Music",
+"v": 3
+},
+{
+"k": "Children’s Music",
+"v": 1
+}
+],
+"subgenres": [
+{
+"k": "Classic Hardstyle",
+"v": 567
+},
+{
+"k": "Euphoric Hardstyle",
+"v": 177
+},
+{
+"k": "Tech House",
+"v": 130
+},
+{
+"k": "Jumpstyle",
+"v": 87
+},
+{
+"k": "Roots Reggae",
+"v": 79
+},
+{
+"k": "Rawstyle",
+"v": 76
+},
+{
+"k": "Hardstyle",
+"v": 67
+},
+{
+"k": "Electro House",
+"v": 66
+},
+{
+"k": "Romanian House",
+"v": 62
+},
+{
+"k": "Mandelão",
+"v": 55
+},
+{
+"k": "Vocal Trance",
+"v": 52
+},
+{
+"k": "Funk Carioca",
+"v": 50
+},
+{
+"k": "Progressive Trance",
+"v": 42
+},
+{
+"k": "Synthpop",
+"v": 41
+},
+{
+"k": "Funk Ostentação",
+"v": 41
+},
+{
+"k": "Dance-Pop",
+"v": 41
+},
+{
+"k": "Darkwave",
+"v": 40
+},
+{
+"k": "Progressive House",
+"v": 39
+},
+{
+"k": "Latin House",
+"v": 37
+},
+{
+"k": "Eurodance",
+"v": 32
+},
+{
+"k": "Dubstep",
+"v": 32
+},
+{
+"k": "Pop Rap",
+"v": 32
+},
+{
+"k": "Classic Trance",
+"v": 28
+},
+{
+"k": "Drum & Bass",
+"v": 28
+},
+{
+"k": "Funk BH",
+"v": 28
+},
+{
+"k": "Funk Paulista",
+"v": 27
+},
+{
+"k": "Rap",
+"v": 26
+},
+{
+"k": "Deep House",
+"v": 26
+},
+{
+"k": "Uplifting Trance",
+"v": 25
+},
+{
+"k": "Hands Up",
+"v": 25
+},
+{
+"k": "Cloud Rap",
+"v": 25
+},
+{
+"k": "Nu Metal",
+"v": 23
+},
+{
+"k": "West Coast Hip-Hop",
+"v": 22
+},
+{
+"k": "Post-Punk",
+"v": 22
+},
+{
+"k": "Pop Rock",
+"v": 21
+},
+{
+"k": "Festival Trap",
+"v": 20
+},
+{
+"k": "Indie Rock",
+"v": 20
+},
+{
+"k": "Indietronica",
+"v": 19
+},
+{
+"k": "Contemporary R&B",
+"v": 18
+},
+{
+"k": "Vaporwave",
+"v": 17
+},
+{
+"k": "Mega Funk",
+"v": 17
+},
+{
+"k": "Historical Music",
+"v": 17
+},
+{
+"k": "Funk Pop",
+"v": 17
+},
+{
+"k": "Indie Pop",
+"v": 16
+},
+{
+"k": "Brazilian Conscious Rap",
+"v": 16
+},
+{
+"k": "Brazilian Rap",
+"v": 15
+},
+{
+"k": "Hip-Hop Soul",
+"v": 15
+},
+{
+"k": "Funk Consciente",
+"v": 15
+},
+{
+"k": "Electroclash",
+"v": 14
+},
+{
+"k": "Brazilian Bass",
+"v": 14
+},
+{
+"k": "Conscious Rap",
+"v": 14
+},
+{
+"k": "Brazilian Boom Bap",
+"v": 13
+},
+{
+"k": "Electropop",
+"v": 13
+},
+{
+"k": "Coldwave",
+"v": 13
+},
+{
+"k": "Slavic & Baltic Folk",
+"v": 13
+},
+{
+"k": "Wave Phonk",
+"v": 13
+},
+{
+"k": "New Wave",
+"v": 12
+},
+{
+"k": "Film Scores",
+"v": 12
+},
+{
+"k": "Mainstream Hardcore",
+"v": 12
+},
+{
+"k": "UK Garage",
+"v": 12
+},
+{
+"k": "Dub",
+"v": 12
+},
+{
+"k": "Montagem",
+"v": 12
+},
+{
+"k": "Hard Techno",
+"v": 12
+},
+{
+"k": "Full-On",
+"v": 11
+},
+{
+"k": "Funk Automotivo",
+"v": 11
+},
+{
+"k": "Alternative Rock",
+"v": 11
+},
+{
+"k": "Dancehall",
+"v": 11
+},
+{
+"k": "Bass House",
+"v": 11
+},
+{
+"k": "Hard Rock",
+"v": 11
+},
+{
+"k": "Reggae Revival",
+"v": 11
+},
+{
+"k": "Downtempo",
+"v": 10
+},
+{
+"k": "Disco Polo",
+"v": 10
+},
+{
+"k": "Melodic Techno",
+"v": 10
+},
+{
+"k": "Alternative Metal",
+"v": 10
+},
+{
+"k": "Trap",
+"v": 9
+},
+{
+"k": "MPB",
+"v": 9
+},
+{
+"k": "Dark Pop",
+"v": 9
+},
+{
+"k": "Heavy Metal",
+"v": 9
+},
+{
+"k": "Pop Ballads",
+"v": 9
+},
+{
+"k": "Guaracha",
+"v": 9
+},
+{
+"k": "Ambient",
+"v": 9
+},
+{
+"k": "Reggae Rock",
+"v": 9
+},
+{
+"k": "Witch House",
+"v": 8
+},
+{
+"k": "Lo-Fi Beats",
+"v": 8
+},
+{
+"k": "Lovers Rock",
+"v": 8
+},
+{
+"k": "Pop Punk",
+"v": 8
+},
+{
+"k": "Melodic House",
+"v": 8
+},
+{
+"k": "Tech Trance",
+"v": 8
+},
+{
+"k": "Big Room House",
+"v": 8
+},
+{
+"k": "Latin Pop",
+"v": 8
+},
+{
+"k": "Disco House",
+"v": 7
+},
+{
+"k": "Swing",
+"v": 7
+},
+{
+"k": "Boom Bap",
+"v": 7
+},
+{
+"k": "Hard Trance",
+"v": 7
+},
+{
+"k": "Funk 150 BPM",
+"v": 6
+},
+{
+"k": "Reggae Pop",
+"v": 6
+},
+{
+"k": "Dream Pop",
+"v": 6
+},
+{
+"k": "Sertanejo",
+"v": 6
+},
+{
+"k": "Happy Hardcore",
+"v": 6
+},
+{
+"k": "Alternative Hip-Hop",
+"v": 6
+},
+{
+"k": "Gothic Rock",
+"v": 6
+},
+{
+"k": "Dark Trap",
+"v": 5
+},
+{
+"k": "Afro House",
+"v": 5
+},
+{
+"k": "Storytelling Rap",
+"v": 5
+},
+{
+"k": "Alternative R&B",
+"v": 5
+},
+{
+"k": "Hard House",
+"v": 5
+},
+{
+"k": "Ritual Folk",
+"v": 5
+},
+{
+"k": "Progressive Psytrance",
+"v": 5
+},
+{
+"k": "Future Bass",
+"v": 5
+},
+{
+"k": "Italo Dance",
+"v": 5
+},
+{
+"k": "Rap Rock",
+"v": 5
+},
+{
+"k": "Brazilian Phonk",
+"v": 5
+},
+{
+"k": "Brazilian Trap",
+"v": 5
+},
+{
+"k": "Bossa Nova",
+"v": 5
+},
+{
+"k": "Video Game Music",
+"v": 4
+},
+{
+"k": "Skate Punk",
+"v": 4
+},
+{
+"k": "Tropical House",
+"v": 4
+},
+{
+"k": "EBM",
+"v": 4
+},
+{
+"k": "Acoustic Pop",
+"v": 4
+},
+{
+"k": "Samba",
+"v": 4
+},
+{
+"k": "Eurodisco",
+"v": 4
+},
+{
+"k": "Reggaeton",
+"v": 4
+},
+{
+"k": "Dungeon Synth",
+"v": 4
+},
+{
+"k": "Forró",
+"v": 4
+},
+{
+"k": "Piano Ballads",
+"v": 4
+},
+{
+"k": "Southern Hip-Hop",
+"v": 4
+},
+{
+"k": "Soft Rock",
+"v": 4
+},
+{
+"k": "Wave",
+"v": 4
+},
+{
+"k": "Synthwave",
+"v": 4
+},
+{
+"k": "French House",
+"v": 4
+},
+{
+"k": "UK Hardcore",
+"v": 4
+},
+{
+"k": "Piseiro",
+"v": 4
+},
+{
+"k": "Industrial Dance",
+"v": 4
+},
+{
+"k": "Drumstep",
+"v": 4
+},
+{
+"k": "Garage House",
+"v": 4
+},
+{
+"k": "New Age",
+"v": 4
+},
+{
+"k": "Instrumental Scores",
+"v": 4
+},
+{
+"k": "Tekstyle",
+"v": 4
+},
+{
+"k": "Electronica",
+"v": 4
+},
+{
+"k": "Freestyle",
+"v": 4
+},
+{
+"k": "Memphis Rap Revival",
+"v": 3
+},
+{
+"k": "Peak Time Techno",
+"v": 3
+},
+{
+"k": "Italian Pop",
+"v": 3
+},
+{
+"k": "Classical Crossover",
+"v": 3
+},
+{
+"k": "Minimal Techno",
+"v": 3
+},
+{
+"k": "Electro Swing",
+"v": 3
+},
+{
+"k": "Alternative Pop",
+"v": 3
+},
+{
+"k": "Pop Techno",
+"v": 3
+},
+{
+"k": "House Classics",
+"v": 3
+},
+{
+"k": "Instrumental Rock",
+"v": 3
+},
+{
+"k": "Classic House",
+"v": 3
+},
+{
+"k": "Complextro",
+"v": 3
+},
+{
+"k": "Vocal Jazz",
+"v": 3
+},
+{
+"k": "UK House",
+"v": 3
+},
+{
+"k": "Slap House",
+"v": 3
+},
+{
+"k": "Traditional Pop",
+"v": 3
+},
+{
+"k": "Salsa",
+"v": 3
+},
+{
+"k": "Ska Punk",
+"v": 3
+},
+{
+"k": "Art Pop",
+"v": 3
+},
+{
+"k": "Future House",
+"v": 3
+},
+{
+"k": "Bolero",
+"v": 3
+},
+{
+"k": "Frenchcore",
+"v": 3
+},
+{
+"k": "Indie Folk",
+"v": 3
+},
+{
+"k": "Power Ballads",
+"v": 3
+},
+{
+"k": "Soul Pop",
+"v": 2
+},
+{
+"k": "Breakbeat",
+"v": 2
+},
+{
+"k": "Reggae Funk",
+"v": 2
+},
+{
+"k": "Psychedelic Rock",
+"v": 2
+},
+{
+"k": "Hi-Tech Psytrance",
+"v": 2
+},
+{
+"k": "Dembow",
+"v": 2
+},
+{
+"k": "Brega Calypso",
+"v": 2
+},
+{
+"k": "Vaportrap",
+"v": 2
+},
+{
+"k": "Semba",
+"v": 2
+},
+{
+"k": "Stutter House",
+"v": 2
+},
+{
+"k": "Chanson",
+"v": 2
+},
+{
+"k": "Neo Rave",
+"v": 2
+},
+{
+"k": "Production Music",
+"v": 2
+},
+{
+"k": "Bassline",
+"v": 2
+},
+{
+"k": "Minimalism",
+"v": 2
+},
+{
+"k": "Uptempo Hardcore",
+"v": 2
+},
+{
+"k": "Street Punk",
+"v": 2
+},
+{
+"k": "Breakcore",
+"v": 2
+},
+{
+"k": "Comedy Rap",
+"v": 2
+},
+{
+"k": "Musical Theatre",
+"v": 2
+},
+{
+"k": "Nordic Folk",
+"v": 2
+},
+{
+"k": "J-Rock",
+"v": 2
+},
+{
+"k": "Industrial",
+"v": 2
+},
+{
+"k": "Medieval Music",
+"v": 2
+},
+{
+"k": "Big Room Techno",
+"v": 2
+},
+{
+"k": "Organic Downtempo",
+"v": 2
+},
+{
+"k": "Instrumental Hip-Hop",
+"v": 2
+},
+{
+"k": "Phonk House",
+"v": 2
+},
+{
+"k": "Italo Disco",
+"v": 2
+},
+{
+"k": "Soul Jazz",
+"v": 2
+},
+{
+"k": "Grunge",
+"v": 2
+},
+{
+"k": "Europop",
+"v": 2
+},
+{
+"k": "Brega",
+"v": 2
+},
+{
+"k": "Progressive Rock",
+"v": 2
+},
+{
+"k": "Synth Funk",
+"v": 2
+},
+{
+"k": "Snap Rap",
+"v": 2
+},
+{
+"k": "Post-Hardcore",
+"v": 2
+},
+{
+"k": "Psychedelic Pop",
+"v": 2
+},
+{
+"k": "Maritime Folk",
+"v": 2
+},
+{
+"k": "Post-Grunge",
+"v": 2
+},
+{
+"k": "Georgian Polyphony",
+"v": 2
+},
+{
+"k": "Acoustic Soul",
+"v": 1
+},
+{
+"k": "Electro",
+"v": 1
+},
+{
+"k": "Contemporary Classical",
+"v": 1
+},
+{
+"k": "Glitch Hop",
+"v": 1
+},
+{
+"k": "Big Room Trance",
+"v": 1
+},
+{
+"k": "Plena",
+"v": 1
+},
+{
+"k": "Puerto Rican Folk",
+"v": 1
+},
+{
+"k": "Latin Trap",
+"v": 1
+},
+{
+"k": "Noise",
+"v": 1
+},
+{
+"k": "Dutch Hip-Hop",
+"v": 1
+},
+{
+"k": "Metalcore",
+"v": 1
+},
+{
+"k": "Italodance",
+"v": 1
+},
+{
+"k": "Electronic Pop",
+"v": 1
+},
+{
+"k": "Midtempo Bass",
+"v": 1
+},
+{
+"k": "Tribal House",
+"v": 1
+},
+{
+"k": "Disco Funk",
+"v": 1
+},
+{
+"k": "Folk Rock",
+"v": 1
+},
+{
+"k": "Ethereal Wave",
+"v": 1
+},
+{
+"k": "Future Funk",
+"v": 1
+},
+{
+"k": "Roots Rock",
+"v": 1
+},
+{
+"k": "Ghetto House",
+"v": 1
+},
+{
+"k": "Chicago House",
+"v": 1
+},
+{
+"k": "Acid House",
+"v": 1
+},
+{
+"k": "Industrial Metal",
+"v": 1
+},
+{
+"k": "Corridos",
+"v": 1
+},
+{
+"k": "Guajira",
+"v": 1
+},
+{
+"k": "Dark Ambient",
+"v": 1
+},
+{
+"k": "Big Beat",
+"v": 1
+},
+{
+"k": "Miami Bass",
+"v": 1
+},
+{
+"k": "Early Hardstyle",
+"v": 1
+},
+{
+"k": "Chillwave",
+"v": 1
+},
+{
+"k": "Dance-Punk",
+"v": 1
+},
+{
+"k": "Nursery Songs",
+"v": 1
+},
+{
+"k": "Korean Hip-Hop",
+"v": 1
+},
+{
+"k": "Gothic Metal",
+"v": 1
+},
+{
+"k": "Orchestral Folk",
+"v": 1
+},
+{
+"k": "Post-Disco",
+"v": 1
+},
+{
+"k": "Melodic Bass",
+"v": 1
+},
+{
+"k": "Contemporary Folk",
+"v": 1
+},
+{
+"k": "Indie Dance",
+"v": 1
+},
+{
+"k": "Samba Rock",
+"v": 1
+},
+{
+"k": "Zambian Pop",
+"v": 1
+},
+{
+"k": "Trap Metal",
+"v": 1
+},
+{
+"k": "Jazz Rap",
+"v": 1
+},
+{
+"k": "Electronic Rock",
+"v": 1
+},
+{
+"k": "Disco",
+"v": 1
+},
+{
+"k": "Jump Up",
+"v": 1
+},
+{
+"k": "Reggae Fusion",
+"v": 1
+},
+{
+"k": "Samba Rap",
+"v": 1
+},
+{
+"k": "J-Core",
+"v": 1
+},
+{
+"k": "Eurobeat",
+"v": 1
+},
+{
+"k": "Proibidão",
+"v": 1
+},
+{
+"k": "Eletrofunk",
+"v": 1
+},
+{
+"k": "Québécois Folk",
+"v": 1
+},
+{
+"k": "Metal Ballads",
+"v": 1
+},
+{
+"k": "TV Scores",
+"v": 1
+},
+{
+"k": "Hardcore",
+"v": 1
+},
+{
+"k": "Industrial Ambient",
+"v": 1
+},
+{
+"k": "Lo-Fi House",
+"v": 1
+},
+{
+"k": "Organic House",
+"v": 1
+},
+{
+"k": "Children’s Music",
+"v": 1
+},
+{
+"k": "Symphonic Metal",
+"v": 1
+},
+{
+"k": "K-Pop",
+"v": 1
+},
+{
+"k": "Ritual",
+"v": 1
+},
+{
+"k": "Melodic Hardcore",
+"v": 1
+},
+{
+"k": "Dream Trance",
+"v": 1
+},
+{
+"k": "Cumbia",
+"v": 1
+},
+{
+"k": "Brazilian Jazz",
+"v": 1
+},
+{
+"k": "Swing Revival",
+"v": 1
+},
+{
+"k": "Sophisti-Pop",
+"v": 1
+},
+{
+"k": "Brazilian Instrumental",
+"v": 1
+},
+{
+"k": "Rap Mashup",
+"v": 1
+},
+{
+"k": "Thrash Metal",
+"v": 1
+},
+{
+"k": "Crossover Thrash",
+"v": 1
+},
+{
+"k": "Post-Rock",
+"v": 1
+},
+{
+"k": "Acid Techno",
+"v": 1
+},
+{
+"k": "Rhythm & Blues",
+"v": 1
+},
+{
+"k": "Sunshine Pop",
+"v": 1
+},
+{
+"k": "French Rap",
+"v": 1
+},
+{
+"k": "New Beat",
+"v": 1
+},
+{
+"k": "Psytrance",
+"v": 1
+},
+{
+"k": "Gospel",
+"v": 1
+},
+{
+"k": "Techno",
+"v": 1
+},
+{
+"k": "Electronic Scores",
+"v": 1
+},
+{
+"k": "Futurepop",
+"v": 1
+},
+{
+"k": "Afropop",
+"v": 1
+},
+{
+"k": "Neo Soul",
+"v": 1
+}
+],
+"humors": [
+{
+"k": "Hardstyle Memories",
+"v": 567
+},
+{
+"k": "Hands in the Air",
+"v": 282
+},
+{
+"k": "Baile Heat",
+"v": 166
+},
+{
+"k": "Bass Impact",
+"v": 164
+},
+{
+"k": "Rolling Groove",
+"v": 135
+},
+{
+"k": "Sing It Back",
+"v": 104
+},
+{
+"k": "Midnight Cruise",
+"v": 101
+},
+{
+"k": "Warehouse Pressure",
+"v": 99
+},
+{
+"k": "Jump Session",
+"v": 95
+},
+{
+"k": "Neon Groove",
+"v": 90
+},
+{
+"k": "Island Calm",
+"v": 90
+},
+{
+"k": "Summer Flashback",
+"v": 87
+},
+{
+"k": "Bittersweet Euphoria",
+"v": 76
+},
+{
+"k": "Festival Lights",
+"v": 75
+},
+{
+"k": "Rush of Nostalgia",
+"v": 69
+},
+{
+"k": "Quiet Longing",
+"v": 69
+},
+{
+"k": "Hypnotic Drive",
+"v": 64
+},
+{
+"k": "Tropical Heat",
+"v": 62
+},
+{
+"k": "Bittersweet Radio",
+"v": 56
+},
+{
+"k": "Street Rhymes",
+"v": 53
+},
+{
+"k": "Real Stories",
+"v": 51
+},
+{
+"k": "Dark Introspection",
+"v": 50
+},
+{
+"k": "Slow Sunday",
+"v": 49
+},
+{
+"k": "Rage Release",
+"v": 49
+},
+{
+"k": "Floating After Dark",
+"v": 46
+},
+{
+"k": "Dark Dancefloor",
+"v": 46
+},
+{
+"k": "Candy Rush",
+"v": 36
+},
+{
+"k": "Breakbeat Rush",
+"v": 35
+},
+{
+"k": "Cold Streets",
+"v": 34
+},
+{
+"k": "After Midnight",
+"v": 33
+},
+{
+"k": "No Brakes",
+"v": 33
+},
+{
+"k": "Neon Melancholy",
+"v": 29
+},
+{
+"k": "Ancient Worlds",
+"v": 29
+},
+{
+"k": "Heavy Heart",
+"v": 26
+},
+{
+"k": "Swing After Dark",
+"v": 25
+},
+{
+"k": "Sunny Afternoon",
+"v": 24
+},
+{
+"k": "Vapor Dreams",
+"v": 23
+},
+{
+"k": "Quiet Focus",
+"v": 23
+},
+{
+"k": "Sacred Circle",
+"v": 23
+},
+{
+"k": "West Coast Ride",
+"v": 22
+},
+{
+"k": "Grand Finale",
+"v": 17
+},
+{
+"k": "Cinematic Escape",
+"v": 16
+},
+{
+"k": "Island Bounce",
+"v": 13
+},
+{
+"k": "Psychedelic Rush",
+"v": 12
+},
+{
+"k": "Deep Dub",
+"v": 12
+},
+{
+"k": "Playful Days",
+"v": 12
+},
+{
+"k": "Open Road",
+"v": 10
+},
+{
+"k": "Sunlit Dancefloor",
+"v": 10
+},
+{
+"k": "Forró Night",
+"v": 8
+},
+{
+"k": "Restless Nights",
+"v": 5
+},
+{
+"k": "Smoky Room",
+"v": 4
+},
+{
+"k": "After the Rave",
+"v": 3
+},
+{
+"k": "Salsa Night",
+"v": 3
+},
+{
+"k": "Stage Lights",
+"v": 2
+}
+],
+"weird": [
+{
+"k": "Georgian Polyphony",
+"why": "Canto polifônico da Geórgia, com séculos de tradição, no mesmo acervo que o rawstyle",
+"v": 2
+},
+{
+"k": "Dungeon Synth",
+"why": "Teclado medieval de porão, trilha de um RPG que nunca existiu",
+"v": 4
+},
+{
+"k": "J-Core",
+"why": "Hardcore japonês acelerado com samples de anime",
+"v": 1
+},
+{
+"k": "Brega Calypso",
+"why": "O calypso paraense, de Belém direto para o baile",
+"v": 2
+},
+{
+"k": "Disco Polo",
+"why": "A disco music dos casamentos poloneses",
+"v": 10
+},
+{
+"k": "Breakcore",
+"why": "Batidas picotadas no limite do caos",
+"v": 2
+},
+{
+"k": "Vaportrap",
+"why": "Vaporwave com 808 e chimbal de trap",
+"v": 2
+},
+{
+"k": "Medieval Music",
+"why": "Música medieval de verdade, não de videogame",
+"v": 2
+},
+{
+"k": "Maritime Folk",
+"why": "Canções de marinheiro para puxar corda no convés",
+"v": 2
+},
+{
+"k": "Québécois Folk",
+"why": "Folk do Quebec, com rabeca e pé batendo no chão",
+"v": 1
+},
+{
+"k": "Witch House",
+"why": "Synth sombrio, vozes arrastadas e triângulos no nome do artista",
+"v": 8
+},
+{
+"k": "Tekstyle",
+"why": "Hardstyle com cara de techno, nicho de quem dança jumpstyle",
+"v": 4
+},
+{
+"k": "New Beat",
+"why": "O EBM belga em câmera lenta do fim dos anos 80",
+"v": 1
+},
+{
+"k": "Industrial Ambient",
+"why": "Barulho de fábrica virando paisagem",
+"v": 1
+},
+{
+"k": "Neo Rave",
+"why": "A rave dos anos 90 revivida por quem nem era nascido",
+"v": 2
+},
+{
+"k": "Montagem",
+"why": "Funk feito de colagem de samples, às vezes de música clássica",
+"v": 12
+},
+{
+"k": "Nursery Songs",
+"why": "Cantiga infantil escondida entre kicks distorcidos",
+"v": 1
+},
+{
+"k": "Memphis Rap Revival",
+"why": "O rap lo-fi de fita cassete de Memphis, revisitado",
+"v": 3
+},
+{
+"k": "Stutter House",
+"why": "House de vocais gaguejados, o microgênero mais recente da lista",
+"v": 2
+},
+{
+"k": "Rap Mashup",
+"why": "Dois raps colados na mesma batida",
+"v": 1
+}
+],
+"decades": [
+{
+"k": "1950s",
+"v": 2
+},
+{
+"k": "1960s",
+"v": 16
+},
+{
+"k": "1970s",
+"v": 22
+},
+{
+"k": "1980s",
+"v": 88
+},
+{
+"k": "1990s",
+"v": 131
+},
+{
+"k": "2000s",
+"v": 620
+},
+{
+"k": "2010s",
+"v": 1544
+},
+{
+"k": "2020s",
+"v": 899
+}
+],
+"bpm": [
+{
+"k": "<90",
+"v": 306
+},
+{
+"k": "90–109",
+"v": 263
+},
+{
+"k": "110–124",
+"v": 304
+},
+{
+"k": "125–134",
+"v": 847
+},
+{
+"k": "135–144",
+"v": 377
+},
+{
+"k": "145–159",
+"v": 1024
+},
+{
+"k": "160–179",
+"v": 155
+},
+{
+"k": "180+",
+"v": 46
+}
+],
+"bpmNote": "Mediana de 132 BPM em 3.322 gravações",
+"artists": [
+{
+"k": "Noisecontrollers",
+"v": 54
+},
+{
+"k": "Headhunterz",
+"v": 51
+},
+{
+"k": "Frontliner",
+"v": 37
+},
+{
+"k": "Brennan Heart",
+"v": 33
+},
+{
+"k": "D-Block & S-te-Fan",
+"v": 33
+},
+{
+"k": "a-ha",
+"v": 28
+},
+{
+"k": "Da Tweekaz",
+"v": 22
+},
+{
+"k": "Wildstylez",
+"v": 18
+},
+{
+"k": "Wasted Penguinz",
+"v": 15
+},
+{
+"k": "Bass Modulators",
+"v": 13
+},
+{
+"k": "Frequencerz",
+"v": 13
+},
+{
+"k": "Bioweapon",
+"v": 12
+},
+{
+"k": "Cloonee",
+"v": 12
+},
+{
+"k": "Zatox",
+"v": 12
+},
+{
+"k": "Black Eyed Peas",
+"v": 11
+}
+],
+"folders": [
+{
+"k": "Humor",
+"v": 3714,
+"note": "22 playlists"
+},
+{
+"k": "Gênero",
+"v": 3139,
+"note": "19 playlists"
+},
+{
+"k": "Subgênero",
+"v": 4483,
+"note": "56 playlists"
+},
+{
+"k": "Especiais",
+"v": 1455,
+"note": "2 playlists"
+}
+],
+"longest": [
+{
+"k": "Hardstyle | Jumpstyle | Hardcore | Tekstyle | for Jumpers",
+"v": 6832,
+"id": "2PU7WY4N0spFjrhv8BKKvC"
+},
+{
+"k": "Peak Energy — Hard Dance, Trance & Techno",
+"v": 5136,
+"id": "2XFMIOopIl0Q21yvQEnq9L"
+},
+{
+"k": "Hard Dance",
+"v": 4552,
+"id": "5RL29a7NDOLL5m9z6jQPKa"
+},
+{
+"k": "Hardstyle & Jumpstyle",
+"v": 4098,
+"id": "7r7YuoWmdqBLC1fm5AqQEy"
+},
+{
+"k": "Classic Hardstyle",
+"v": 2648,
+"id": "7rQOHHhZ8ex5ZDDYDUh97p"
+},
+{
+"k": "Bass Pressure — House, Dubstep & Drum and Bass",
+"v": 2119,
+"id": "4C6X0jfZojf8xZn44dCfMK"
+},
+{
+"k": "House",
+"v": 1751,
+"id": "5VKMNZQciXPt3JefjnEruF"
+},
+{
+"k": "Golden Nostalgia — Pop, R&B & Dance",
+"v": 1072,
+"id": "2hFZCPW1awFY8atPdrl7s1"
+},
+{
+"k": "Baile Heat — Brazilian Funk & Latin Dance",
+"v": 994,
+"id": "4j5DfraYiNATv4h2TIxCEf"
+},
+{
+"k": "Brazilian Funk",
+"v": 892,
+"id": "0kAQUoj3LwsfIS2luPjpPh"
+},
+{
+"k": "Street Poetry — Hip-Hop & Rap",
+"v": 878,
+"id": "6PW2mkaJZdbQS60hLSUIov"
+},
+{
+"k": "Trance & Psytrance",
+"v": 867,
+"id": "6FICTiOGZoF7gKYgnX4mg4"
+}
+],
+"mostPlaced": [
+{
+"k": "Beautiful Things - Radio Edit — Andain",
+"v": 7
+},
+{
+"k": "In My Dreams - Original Mix — Vortex, Impakt",
+"v": 7
+},
+{
+"k": "Calling (Lose My Mind) - Radio Edit — Sebastian Ingrosso, Alesso, Ryan Tedder",
+"v": 7
+},
+{
+"k": "Silver Scrapes (As Featured In League of Legends Season 2 World Championship) — Danny McCarthy",
+"v": 7
+},
+{
+"k": "Take Me Away (Into The Night) - Radio Edit — 4 Strings",
+"v": 6
+},
+{
+"k": "Sun & Moon - Original Mix — Above & Beyond, Richard Bedford",
+"v": 6
+},
+{
+"k": "Atrocious - Kasparov RMX — Alpha², Wildstylez",
+"v": 6
+},
+{
+"k": "Atrocious - Original Mix — Alpha², Wildstylez",
+"v": 6
+},
+{
+"k": "This Light Between Us — Armin van Buuren, Christian Burns",
+"v": 6
+},
+{
+"k": "The Sound Of Goodbye — Armin van Buuren, Perpetuous Dreamer",
+"v": 6
+}
+],
+"counts": {
+"subgenres": 292,
+"catalog": 3322,
+"minutes": 55345
+},
+"facts": [
+{
+"k": "Mais antiga",
+"v": "O Mar — Dorival Caymmi (1957)"
+},
+{
+"k": "Mais recente",
+"v": "VEM DE BOCA (BEAT MAGRÃO) — DJ GUILHERME DUARTE, MC GW, Mc Magrinho (10/12/2026)"
+},
+{
+"k": "Ano mais presente",
+"v": "2010, com 250 gravações; ano mediano 2013"
+},
+{
+"k": "Mais longa",
+"v": "Reggae Hits Collection - Continuous Mix — Barrington Levy, Dennis Brown, John Holt e mais 15 (45:26)"
+},
+{
+"k": "Mais curta",
+"v": "The Prophecy — Pentakill (0:47)"
+},
+{
+"k": "Duração média",
+"v": "4:14 por gravação; mediana 3:50"
+},
+{
+"k": "Versões alternativas",
+"v": "Extended/Original Mix: 251, Remix: 247, Radio Edit: 110, Remaster: 31, Live/Ao vivo: 19, Slowed/Reverb: 5, Sped up: 5, Bootleg: 1"
+},
+{
+"k": "Explícitas",
+"v": "499 gravações (15,0%) têm selo de conteúdo explícito"
+},
+{
+"k": "Outros alfabetos",
+"v": "29 gravações com título ou artista em cirílico, japonês, coreano, chinês ou árabe"
+},
+{
+"k": "Fora do Spotify",
+"v": "787 linhas do inventário sem gravação ativa: 367 só no YouTube, 155 só em arquivos/web, 77 só no HD, 121 sem fonte e 67 no Spotify mas fora das playlists"
+},
+{
+"k": "Antes e depois da revisão",
+"v": "52 playlists e 7.785 posições antes de 17/12/2026; hoje 99 playlists e 12.791 posições"
+}
+],
+"method": [
+"Músicas únicas: as 3.744 linhas do inventário revisado, deduplicadas por artista principal e título normalizados (sem acento nem caixa; remix e bootleg continuam separados), mais 39 gravações do catálogo sem linha correspondente. Vídeos sem título contam pelo ID.",
+"Gêneros, subgêneros e climas vêm do catálogo final por URI (3.322 gravações). Para as 787 de fora do Spotify, o app estima só o gênero amplo pela classificação antiga. Rótulos e playlists são contagens diferentes: há 25 gêneros, 292 subgêneros e 54 climas como rótulo, e 19, 56 e 22 playlists nas pastas auditadas.",
+"Durações e datas de lançamento vêm da página pública de cada faixa no Spotify. A data é a do lançamento daquela gravação, que pode ser uma coletânea ou remasterização.",
+"Posições contam cada aparição numa playlist; gravações contam cada URI uma vez; músicas juntam versões da mesma obra. Os três números não se somam."
+]
+}
