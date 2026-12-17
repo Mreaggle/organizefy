@@ -29,19 +29,21 @@ Atualizado em 17/12/2026. Fontes: `revisao-spotify/Acervo-final.json` (catálogo
 | Nenhuma fonte (não encontrada) | 121 | 3,2% |
 | **Total** | **3.773** | 100% |
 
-3.773 músicas únicas. No Spotify: 2.976 (78,9%). No YouTube, segundo as suas fontes: 1.351 (35,8%).
+3.773 músicas únicas. No Spotify: 2.976 (78,9%). No YouTube, segundo as fontes do dono do acervo: 1.351 (35,8%).
 
-> Cada música entra numa só categoria, pela presença registrada no inventário: Spotify e YouTube; só Spotify (pode estar também no HD ou em arquivo); só YouTube; só arquivos/web; só HD antigo; nenhuma fonte. “YouTube” significa presente nas suas fontes do YouTube, não uma checagem de existência na plataforma.
+> Cada música entra numa só categoria, pela presença registrada no inventário: Spotify e YouTube; só Spotify (pode estar também no HD ou em arquivo); só YouTube; só arquivos/web; só HD antigo; nenhuma fonte. “YouTube” significa presente nas fontes do YouTube do dono do acervo, não uma checagem de existência na plataforma.
 
-## Como eu descreveria você pelo acervo
+## Sobre o dono do acervo
 
-Seu acervo tem cara de pista. Três em cada dez gravações são Hard Dance, e o subgênero mais numeroso, de longe, é o Classic Hardstyle, com 567 títulos. Noisecontrollers, Headhunterz, Frontliner, Brennan Heart e D-Block & S-te-Fan lideram a lista de artistas. Somando house, trance, techno, bass music e o resto da eletrônica, seis em cada dez faixas foram feitas para kick e drop. A mediana é de 132 BPM e quase um terço do catálogo fica entre 145 e 159 BPM, a zona do hardstyle: ritmo de treino e de jump, de quem dança e não só ouve.
+Quem montou este acervo organiza a música por intensidade, não por gênero. As 3.773 músicas vão de um extremo a outro: hardstyle e jumpstyle de um lado, darkwave, coldwave e post-punk do outro. Funk mandelão convive com metal, roots reggae e dub com polifonia georgiana, a discografia do a-ha com Racionais MC's. Não é ecletismo ao acaso. Cada extremo tem lugar e função.
 
-Mas não é monocultura. Depois do hard dance vêm o house (do Romanian House ao tech house), o funk brasileiro de todas as escolas (mandelão, carioca, ostentação, BH, automotivo), o hip-hop dos dois lados do Atlântico e um bloco sólido de roots reggae. A memória pesa: o ano mediano das gravações é 2013, 2010 é o ano mais presente e “Hardstyle Memories” é o clima mais comum. A camada de formação fica entre o fim dos anos 2000 e o começo dos 2010, e o acervo não parou ali: são 899 gravações lançadas nos anos 2020.
+A pista domina. 31,3% das gravações do Spotify são Hard Dance, e o Classic Hardstyle é o subgênero mais numeroso, com 567 títulos. Somando house, trance, techno, bass music e o resto da eletrônica, 60,4% das faixas foram feitas para kick e drop. A mediana é de 134 BPM, ritmo de quem dança jumpstyle e não só escuta. A memória pesa: o ano mediano das gravações é 2013, e “Hardstyle Memories” é o clima mais comum. Mesmo assim, o acervo segue vivo, com 842 gravações lançadas nos anos 2020.
 
-O outro lado é noturno e introspectivo: darkwave, coldwave, post-punk, witch house, vaporwave e as 28 gravações do a-ha que ficaram depois da poda. Há também curiosidade de arqueólogo: polifonia georgiana, folk eslavo e báltico, música medieval, ritual e pagã, dungeon synth. E um cuidado raro com o próprio arquivo: vídeos apagados do YouTube recuperados pelo ID, um HD antigo inventariado faixa a faixa e 121 títulos guardados mesmo sem nenhuma fonte para ouvir.
+A música funciona como regulação de humor. Além de 19 playlists de gênero e 56 de subgênero, há 22 playlists de humor, uma para cada estado: energia de pico, calma de roots e dub, noite melancólica, nostalgia. Os critérios são rígidos. A seleção dos anos 80 só aceita gravações de 1978 a 1989, sem revival moderno, e a playlist espelhada de hardstyle mantém Spotify e YouTube em paralelo.
 
-Em uma frase: é o acervo de quem dança jumpstyle, conhece o baile funk de perto, guarda reggae para os dias calmos e não joga fora nada de que já gostou um dia.
+Há também um perfil de arquivista. Ninguém mantém 3.773 músicas em quatro fontes (Spotify, três contas do YouTube, um HD antigo e arquivos da web) por acaso. 797 títulos (21,1%) estão fora do Spotify. Desses, 357 (9,5% do acervo) só sobrevivem em arquivo da web, no HD antigo ou como registro, sem versão acessível online. Vídeos apagados do YouTube foram recuperados pelo ID, faixas que só restam em sites de MP3 continuam catalogadas e 121 títulos seguem guardados mesmo sem ter onde ouvir.
+
+Em uma frase: alguém que dança jumpstyle, conhece o baile funk de perto, guarda reggae para os dias calmos e darkwave para as noites, e não deixa sumir nada de que já gostou.
 
 ## Os 20 gêneros e subgêneros mais esquisitos
 

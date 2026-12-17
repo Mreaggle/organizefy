@@ -334,6 +334,8 @@ def br(n, d=0):
 def pct(a, b, d=1):
     return br(100 * a / b, d) + '%' if b else '—'
 
+ELETRO = ('Hard Dance', 'House', 'Trance', 'Techno', 'Bass Music', 'Electronic', 'Psytrance', 'Dance')
+
 def stats(data, rows, tracks, playlists, faixas, n_artist_uris):
     ed = json.loads((SITE / 'tools' / 'editorial.json').read_text())
     sp = [t for t in tracks if not t.get('x')]
@@ -423,9 +425,16 @@ def stats(data, rows, tracks, playlists, faixas, n_artist_uris):
         intro=f'{br(n_songs)} músicas únicas reunidas do Spotify, de três contas do YouTube, do HD antigo e de arquivos da web. {br(len(sp))} gravações estão nas playlists do Spotify; {br(len(off))} títulos ficaram fora, mas continuam contados.',
         kpis=kpis,
         coverage=cov_list,
-        coverageNote=f'{br(n_songs)} músicas únicas. No Spotify: {br(sp_any)} ({pct(sp_any, n_songs)}). No YouTube, segundo as suas fontes: {br(yt_any)} ({pct(yt_any, n_songs)}).',
-        coverageMethod='Cada música entra numa só categoria, pela presença registrada no inventário: Spotify e YouTube; só Spotify (pode estar também no HD ou em arquivo); só YouTube; só arquivos/web; só HD antigo; nenhuma fonte. “YouTube” significa presente nas suas fontes do YouTube, não uma checagem de existência na plataforma.',
-        portrait=ed['portrait'],
+        coverageNote=f'{br(n_songs)} músicas únicas. No Spotify: {br(sp_any)} ({pct(sp_any, n_songs)}). No YouTube, segundo as fontes do dono do acervo: {br(yt_any)} ({pct(yt_any, n_songs)}).',
+        coverageMethod='Cada música entra numa só categoria, pela presença registrada no inventário: Spotify e YouTube; só Spotify (pode estar também no HD ou em arquivo); só YouTube; só arquivos/web; só HD antigo; nenhuma fonte. “YouTube” significa presente nas fontes do YouTube do dono do acervo, não uma checagem de existência na plataforma.',
+        portrait=[p.format(**dict(
+            musicas=br(n_songs), hard_pct=pct(gen['Hard Dance'], len(sp)), classic=br(sub.get('Classic Hardstyle', 0)),
+            eletro_pct=pct(sum(1 for t in sp if (t.get('g') or '').split(' + ')[0] in ELETRO), len(sp)),
+            bpm=br(statistics.median(bpms)), ano=int(med_year), clima=hum.most_common(1)[0][0], anos2020=br(dec.get('2020s', 0)),
+            pl_g=folders['Gênero'], pl_s=folders['Subgênero'], pl_h=folders['Humor'],
+            fora=br(n_songs - sp_any), fora_pct=pct(n_songs - sp_any, n_songs),
+            preserva=br(cov['a'] + cov['h'] + cov['n']), preserva_pct=pct(cov['a'] + cov['h'] + cov['n'], n_songs), nenhuma=br(cov['n'])))
+            for p in ed['portrait']],
         genres=[dict(k=k, v=v) for k, v in gen.most_common()],
         subgenres=[dict(k=k, v=v) for k, v in sub.most_common()],
         humors=[dict(k=k, v=v) for k, v in hum.most_common()],
@@ -486,7 +495,7 @@ def write_md(S, gen, sub, hum, gen_off, n_songs, cov, n_sp, off, folders, positi
     w(f'| **Total** | **{br(n_songs)}** | 100% |\n')
     w(S['coverageNote'] + '\n')
     w('> ' + S['coverageMethod'] + '\n')
-    w('## Como eu descreveria você pelo acervo\n')
+    w('## Sobre o dono do acervo\n')
     for p in S['portrait']: w(p + '\n')
     w('## Os 20 gêneros e subgêneros mais esquisitos\n')
     w('| # | Rótulo | Títulos | Por quê |\n|---:|---|---:|---|')

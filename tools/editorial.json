@@ -1,90 +1,91 @@
 {
-  "portrait": [
-    "Seu acervo tem cara de pista. Três em cada dez gravações são Hard Dance, e o subgênero mais numeroso, de longe, é o Classic Hardstyle, com 567 títulos. Noisecontrollers, Headhunterz, Frontliner, Brennan Heart e D-Block & S-te-Fan lideram a lista de artistas. Somando house, trance, techno, bass music e o resto da eletrônica, seis em cada dez faixas foram feitas para kick e drop. A mediana é de 132 BPM e quase um terço do catálogo fica entre 145 e 159 BPM, a zona do hardstyle: ritmo de treino e de jump, de quem dança e não só ouve.",
-    "Mas não é monocultura. Depois do hard dance vêm o house (do Romanian House ao tech house), o funk brasileiro de todas as escolas (mandelão, carioca, ostentação, BH, automotivo), o hip-hop dos dois lados do Atlântico e um bloco sólido de roots reggae. A memória pesa: o ano mediano das gravações é 2013, 2010 é o ano mais presente e “Hardstyle Memories” é o clima mais comum. A camada de formação fica entre o fim dos anos 2000 e o começo dos 2010, e o acervo não parou ali: são 899 gravações lançadas nos anos 2020.",
-    "O outro lado é noturno e introspectivo: darkwave, coldwave, post-punk, witch house, vaporwave e as 28 gravações do a-ha que ficaram depois da poda. Há também curiosidade de arqueólogo: polifonia georgiana, folk eslavo e báltico, música medieval, ritual e pagã, dungeon synth. E um cuidado raro com o próprio arquivo: vídeos apagados do YouTube recuperados pelo ID, um HD antigo inventariado faixa a faixa e 121 títulos guardados mesmo sem nenhuma fonte para ouvir.",
-    "Em uma frase: é o acervo de quem dança jumpstyle, conhece o baile funk de perto, guarda reggae para os dias calmos e não joga fora nada de que já gostou um dia."
-  ],
-  "weird": [
-    {
-      "k": "Georgian Polyphony",
-      "why": "Canto polifônico da Geórgia, com séculos de tradição, no mesmo acervo que o rawstyle"
-    },
-    {
-      "k": "Dungeon Synth",
-      "why": "Teclado medieval de porão, trilha de um RPG que nunca existiu"
-    },
-    {
-      "k": "J-Core",
-      "why": "Hardcore japonês acelerado com samples de anime"
-    },
-    {
-      "k": "Brega Calypso",
-      "why": "O calypso paraense, de Belém direto para o baile"
-    },
-    {
-      "k": "Disco Polo",
-      "why": "A disco music dos casamentos poloneses"
-    },
-    {
-      "k": "Breakcore",
-      "why": "Batidas picotadas no limite do caos"
-    },
-    {
-      "k": "Vaportrap",
-      "why": "Vaporwave com 808 e chimbal de trap"
-    },
-    {
-      "k": "Medieval Music",
-      "why": "Música medieval de verdade, não de videogame"
-    },
-    {
-      "k": "Maritime Folk",
-      "why": "Canções de marinheiro para puxar corda no convés"
-    },
-    {
-      "k": "Québécois Folk",
-      "why": "Folk do Quebec, com rabeca e pé batendo no chão"
-    },
-    {
-      "k": "Witch House",
-      "why": "Synth sombrio, vozes arrastadas e triângulos no nome do artista"
-    },
-    {
-      "k": "Tekstyle",
-      "why": "Hardstyle com cara de techno, nicho de quem dança jumpstyle"
-    },
-    {
-      "k": "New Beat",
-      "why": "O EBM belga em câmera lenta do fim dos anos 80"
-    },
-    {
-      "k": "Industrial Ambient",
-      "why": "Barulho de fábrica virando paisagem"
-    },
-    {
-      "k": "Neo Rave",
-      "why": "A rave dos anos 90 revivida por quem nem era nascido"
-    },
-    {
-      "k": "Montagem",
-      "why": "Funk feito de colagem de samples, às vezes de música clássica"
-    },
-    {
-      "k": "Nursery Songs",
-      "why": "Cantiga infantil escondida entre kicks distorcidos"
-    },
-    {
-      "k": "Memphis Rap Revival",
-      "why": "O rap lo-fi de fita cassete de Memphis, revisitado"
-    },
-    {
-      "k": "Stutter House",
-      "why": "House de vocais gaguejados, o microgênero mais recente da lista"
-    },
-    {
-      "k": "Rap Mashup",
-      "why": "Dois raps colados na mesma batida"
-    }
-  ]
+ "portrait": [
+  "Quem montou este acervo organiza a música por intensidade, não por gênero. As {musicas} músicas vão de um extremo a outro: hardstyle e jumpstyle de um lado, darkwave, coldwave e post-punk do outro. Funk mandelão convive com metal, roots reggae e dub com polifonia georgiana, a discografia do a-ha com Racionais MC's. Não é ecletismo ao acaso. Cada extremo tem lugar e função.",
+  "A pista domina. {hard_pct} das gravações do Spotify são Hard Dance, e o Classic Hardstyle é o subgênero mais numeroso, com {classic} títulos. Somando house, trance, techno, bass music e o resto da eletrônica, {eletro_pct} das faixas foram feitas para kick e drop. A mediana é de {bpm} BPM, ritmo de quem dança jumpstyle e não só escuta. A memória pesa: o ano mediano das gravações é {ano}, e “{clima}” é o clima mais comum. Mesmo assim, o acervo segue vivo, com {anos2020} gravações lançadas nos anos 2020.",
+  "A música funciona como regulação de humor. Além de {pl_g} playlists de gênero e {pl_s} de subgênero, há {pl_h} playlists de humor, uma para cada estado: energia de pico, calma de roots e dub, noite melancólica, nostalgia. Os critérios são rígidos. A seleção dos anos 80 só aceita gravações de 1978 a 1989, sem revival moderno, e a playlist espelhada de hardstyle mantém Spotify e YouTube em paralelo.",
+  "Há também um perfil de arquivista. Ninguém mantém {musicas} músicas em quatro fontes (Spotify, três contas do YouTube, um HD antigo e arquivos da web) por acaso. {fora} títulos ({fora_pct}) estão fora do Spotify. Desses, {preserva} ({preserva_pct} do acervo) só sobrevivem em arquivo da web, no HD antigo ou como registro, sem versão acessível online. Vídeos apagados do YouTube foram recuperados pelo ID, faixas que só restam em sites de MP3 continuam catalogadas e {nenhuma} títulos seguem guardados mesmo sem ter onde ouvir.",
+  "Em uma frase: alguém que dança jumpstyle, conhece o baile funk de perto, guarda reggae para os dias calmos e darkwave para as noites, e não deixa sumir nada de que já gostou."
+ ],
+ "weird": [
+  {
+   "k": "Georgian Polyphony",
+   "why": "Canto polifônico da Geórgia, com séculos de tradição, no mesmo acervo que o rawstyle"
+  },
+  {
+   "k": "Dungeon Synth",
+   "why": "Teclado medieval de porão, trilha de um RPG que nunca existiu"
+  },
+  {
+   "k": "J-Core",
+   "why": "Hardcore japonês acelerado com samples de anime"
+  },
+  {
+   "k": "Brega Calypso",
+   "why": "O calypso paraense, de Belém direto para o baile"
+  },
+  {
+   "k": "Disco Polo",
+   "why": "A disco music dos casamentos poloneses"
+  },
+  {
+   "k": "Breakcore",
+   "why": "Batidas picotadas no limite do caos"
+  },
+  {
+   "k": "Vaportrap",
+   "why": "Vaporwave com 808 e chimbal de trap"
+  },
+  {
+   "k": "Medieval Music",
+   "why": "Música medieval de verdade, não de videogame"
+  },
+  {
+   "k": "Maritime Folk",
+   "why": "Canções de marinheiro para puxar corda no convés"
+  },
+  {
+   "k": "Québécois Folk",
+   "why": "Folk do Quebec, com rabeca e pé batendo no chão"
+  },
+  {
+   "k": "Witch House",
+   "why": "Synth sombrio, vozes arrastadas e triângulos no nome do artista"
+  },
+  {
+   "k": "Tekstyle",
+   "why": "Hardstyle com cara de techno, nicho de quem dança jumpstyle"
+  },
+  {
+   "k": "New Beat",
+   "why": "O EBM belga em câmera lenta do fim dos anos 80"
+  },
+  {
+   "k": "Industrial Ambient",
+   "why": "Barulho de fábrica virando paisagem"
+  },
+  {
+   "k": "Neo Rave",
+   "why": "A rave dos anos 90 revivida por quem nem era nascido"
+  },
+  {
+   "k": "Montagem",
+   "why": "Funk feito de colagem de samples, às vezes de música clássica"
+  },
+  {
+   "k": "Nursery Songs",
+   "why": "Cantiga infantil escondida entre kicks distorcidos"
+  },
+  {
+   "k": "Memphis Rap Revival",
+   "why": "O rap lo-fi de fita cassete de Memphis, revisitado"
+  },
+  {
+   "k": "Stutter House",
+   "why": "House de vocais gaguejados, o microgênero mais recente da lista"
+  },
+  {
+   "k": "Rap Mashup",
+   "why": "Dois raps colados na mesma batida"
+  }
+ ]
 }

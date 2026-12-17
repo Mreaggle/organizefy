@@ -508,7 +508,7 @@ async function stats() {
       <div class="legend">${cov.map((x) => `<a href="#/o/${x.code}"><i style="background:${ORIGINS[x.code].color}"></i>${esc(ORIGINS[x.code].label)} <b>${nf(x.v)}</b> (${pct(x.v, covTotal)})</a>`).join('')}</div>
       ${table('tcov', ['Origem', 'Músicas', '%'], cov.map((x) => [ORIGINS[x.code].label, nf(x.v), pct(x.v, covTotal)]))}
       <p class="note" style="margin-top:10px">${esc(S.coverageMethod)}</p></section>
-    <section class="panel"><h2>Como eu descreveria você pelo acervo</h2><div class="portrait">${S.portrait.map((p) => `<p>${esc(p)}</p>`).join('')}</div></section>
+    <section class="panel"><h2>Sobre o dono do acervo</h2><div class="portrait">${S.portrait.map((p) => `<p>${esc(p)}</p>`).join('')}</div></section>
     <div class="panels">
       ${listPanel('Gêneros', 'Gravações do Spotify por gênero do catálogo (cada URI conta uma vez)', S.genres.map((x) => ({ ...x, href: `#/g/${enc(x.k)}` })), { col: 'Gênero' })}
       ${listPanel('Climas (humor)', 'Rótulo de humor de cada gravação', S.humors.map((x) => ({ ...x, href: `#/h/${enc(x.k)}` })), { col: 'Humor', limit: 20 })}
@@ -805,7 +805,7 @@ function bind() {
   $('#plOpen').addEventListener('click', (e) => { e.stopPropagation(); openOrigin(T(player.cur())); });
   $('#plInfo').addEventListener('click', () => detail(player.cur()));
   $('#plShare').addEventListener('click', () => story(player.cur()));
-  $('#plLike').addEventListener('click', (e) => { e.stopPropagation(); toast(T(player.cur()).lk ? 'Está nas suas curtidas do Spotify' : 'Não está nas curtidas do Spotify'); });
+  $('#plLike').addEventListener('click', (e) => { e.stopPropagation(); toast(T(player.cur()).lk ? 'Está nas curtidas do dono do acervo' : 'Não está nas curtidas do Spotify'); });
   $('#plTrack').addEventListener('click', () => { if (matchMedia('(max-width: 860px)').matches) openNow(); else detail(player.cur()); });
   $('#player').addEventListener('click', (e) => { if (matchMedia('(max-width: 860px)').matches && !e.target.closest('button')) openNow(); });
   const seekFrom = (el, ev) => { const r = el.getBoundingClientRect(); player.seek(Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width))); };
