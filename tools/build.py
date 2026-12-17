@@ -142,7 +142,8 @@ def coverage(sp, yt, hd, ar):
 
 def yes(v): return str(v).strip() == 'Sim'
 
-CONFIRMED = ('Na(s) playlist(s)', 'Sem URI ativa', 'No Spotify (match confirmado', 'Substituto plausível', 'Confirmado na revisão')
+CONFIRMED = ('Na(s) playlist(s)', 'Sem URI ativa', 'No Spotify (match confirmado', 'No Spotify (provável', 'Substituto plausível', 'Confirmado na revisão')
+FORA = ('Match incorreto', 'Não é música')  # linhas que não entram no app nem nas contagens
 
 def main():
     data = final()
@@ -236,7 +237,7 @@ def main():
 
     # ---------- linhas fora do Spotify
     for r in off_rows:
-        if str(r[7] or '').startswith('Match incorreto'): continue  # duplicada de outra linha de origem
+        if str(r[7] or '').startswith(FORA): continue  # duplicada de outra linha de origem ou vídeo sem música
         num = str(r[0])
         res = off_res.get(num, {})
         sp_flag, yt_flag, hd_flag, ar_flag = (yes(x) for x in r[13:17])
@@ -287,6 +288,8 @@ def main():
         if YTID.fullmatch(ytid):
             t['yt'] = ytid
             if res.get('kind') == 'youtube': t['ytok'] = 1
+        if not t.get('ytok') and res.get('kind') == 'youtube-busca' and res.get('yt_search_vid'):
+            t['yt'], t['yb'] = res['yt_search_vid'], 1  # vídeo achado na busca do YouTube, conferido por título e artista
         if yt_flag and not t.get('ytok'): t['ys'] = 1
         if ar: t['ar'] = ar
         tracks.append(t)
@@ -347,6 +350,7 @@ def stats(data, rows, tracks, playlists, faixas, n_artist_uris):
             return ('', norm(t), str(r[4] or ''))
         return (norm(a.split(',')[0]), norm(t))
     songs = {}
+    rows = [r for r in rows if not str(r[7] or '').startswith(FORA)]
     for r in rows:
         k = key(r)
         f = [yes(x) for x in r[13:17]]

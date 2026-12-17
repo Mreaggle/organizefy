@@ -147,9 +147,17 @@ i[data-icon] svg { width: 100%; height: 100%; fill: currentColor; }
 
 /* ---------- track list ---------- */
 .tl { display: flex; flex-direction: column; }
-.sec-jump { margin: 0 0 12px; }
+.sec-bar { display: flex; gap: 10px; align-items: center; margin: 0 0 12px; }
+.sec-bar .sec-jump { flex: 1; min-width: 0; margin: 0; }
+.sec-all { flex: none; }
+.tl-group { scroll-margin-top: 110px; }
+.tl-group.collapsed .tl-body { display: none; }
+.tl-group .tl-sec { width: 100%; background: none; border: 0; border-bottom: 1px solid var(--line); color: inherit; cursor: pointer; text-align: left; font: inherit; }
+.tl-sec .chev { display: inline-grid; place-items: center; width: 22px; color: var(--muted); transition: transform .15s; align-self: center; }
+.tl-group.collapsed .chev { transform: rotate(-90deg); }
+.tl-sec:hover h2 { text-decoration: underline; }
 .sec-jump .chip small { color: var(--muted); font-weight: 600; margin-left: 4px; }
-.tl-sec { display: flex; align-items: baseline; gap: 10px; padding: 26px 12px 8px; scroll-margin-top: 110px; border-bottom: 1px solid var(--line); margin-bottom: 6px; }
+.tl-sec { display: flex; align-items: baseline; gap: 10px; padding: 22px 12px 8px; margin-bottom: 6px; }
 .tl-sec h2 { margin: 0; font-size: 22px; letter-spacing: -.02em; }
 .tl-sec small { color: var(--muted); font-size: 13px; }
 .tl-head, .tr { display: grid; grid-template-columns: 34px minmax(0, 1.6fr) minmax(0, 1fr) 92px 64px 36px; gap: 14px; align-items: center; padding: 0 12px; }

@@ -1,10 +1,10 @@
 {
 "date": "2026-12-17",
-"intro": "3.779 músicas únicas reunidas do Spotify, de três contas do YouTube, do HD antigo e de arquivos da web. 3.237 gravações estão nas playlists do Spotify; 871 títulos ficaram fora, mas continuam contados.",
+"intro": "3.744 músicas únicas reunidas do Spotify, de três contas do YouTube, do HD antigo e de arquivos da web. 3.237 gravações estão nas playlists do Spotify; 770 títulos ficaram fora, mas continuam contados.",
 "kpis": [
 {
 "label": "Músicas únicas",
-"value": "3.779",
+"value": "3.744",
 "note": "todas as origens, sem repetir versões"
 },
 {
@@ -14,8 +14,8 @@
 },
 {
 "label": "Artistas",
-"value": "2.143",
-"note": "2.940 perfis de artista no Spotify"
+"value": "2.152",
+"note": "2.943 perfis de artista no Spotify"
 },
 {
 "label": "Playlists",
@@ -34,13 +34,13 @@
 },
 {
 "label": "Climas (humor)",
-"value": "54",
+"value": "55",
 "note": "rótulos de humor do catálogo"
 },
 {
 "label": "Horas de música",
-"value": "229,1",
-"note": "13.748 minutos, cada gravação uma vez"
+"value": "229,2",
+"note": "13.749 minutos, cada gravação uma vez"
 },
 {
 "label": "Posições nas playlists",
@@ -56,36 +56,36 @@
 "coverage": [
 {
 "code": "sy",
-"v": 911
+"v": 998
 },
 {
 "code": "s",
-"v": 2071
+"v": 2084
 },
 {
 "code": "y",
-"v": 440
+"v": 347
 },
 {
 "code": "a",
-"v": 154
+"v": 120
 },
 {
 "code": "h",
-"v": 82
+"v": 75
 },
 {
 "code": "n",
-"v": 121
+"v": 120
 }
 ],
-"coverageNote": "3.779 músicas únicas. No Spotify: 2.982 (78,9%). No YouTube, segundo as fontes do dono do acervo: 1.351 (35,8%).",
+"coverageNote": "3.744 músicas únicas. No Spotify: 3.082 (82,3%). No YouTube, segundo as fontes do dono do acervo: 1.345 (35,9%).",
 "coverageMethod": "Cada música entra numa só categoria, pela presença registrada no inventário: Spotify e YouTube; só Spotify (pode estar também no HD ou em arquivo); só YouTube; só arquivos/web; só HD antigo; nenhuma fonte. “YouTube” significa presente nas fontes do YouTube do dono do acervo, não uma checagem de existência na plataforma.",
 "portrait": [
-"Quem montou este acervo organiza a música por intensidade, não por gênero. As 3.779 músicas vão de um extremo a outro: hardstyle e jumpstyle de um lado, darkwave, coldwave e post-punk do outro. Funk mandelão convive com metal, roots reggae e dub com polifonia georgiana, a discografia do a-ha com Racionais MC's. Não é ecletismo ao acaso. Cada extremo tem lugar e função.",
-"A pista domina. 31,3% das gravações do Spotify são Hard Dance, e o Classic Hardstyle é o subgênero mais numeroso, com 567 títulos. Somando house, trance, techno, bass music e o resto da eletrônica, 60,3% das faixas foram feitas para kick e drop. A mediana é de 134 BPM, ritmo de quem dança jumpstyle e não só escuta. A memória pesa: o ano mediano das gravações é 2013, e “Hardstyle Memories” é o clima mais comum. Mesmo assim, o acervo segue vivo, com 842 gravações lançadas nos anos 2020.",
+"Quem montou este acervo organiza a música por intensidade, não por gênero. As 3.744 músicas vão de um extremo a outro: hardstyle e jumpstyle de um lado, darkwave, coldwave e post-punk do outro. Funk mandelão convive com metal, roots reggae e dub com polifonia georgiana, a discografia do a-ha com Racionais MC's. Não é ecletismo ao acaso. Cada extremo tem lugar e função.",
+"A pista domina. 31,3% das gravações do Spotify são Hard Dance, e o Classic Hardstyle é o subgênero mais numeroso, com 567 títulos. Somando house, trance, techno, bass music e o resto da eletrônica, 60,4% das faixas foram feitas para kick e drop. A mediana é de 134 BPM, ritmo de quem dança jumpstyle e não só escuta. A memória pesa: o ano mediano das gravações é 2013, e “Hardstyle Memories” é o clima mais comum. Mesmo assim, o acervo segue vivo, com 843 gravações lançadas nos anos 2020.",
 "A música funciona como regulação de humor. Além de 19 playlists de gênero e 56 de subgênero, há 22 playlists de humor, uma para cada estado: energia de pico, calma de roots e dub, noite melancólica, nostalgia. Os critérios são rígidos. A seleção dos anos 80 só aceita gravações de 1978 a 1989, sem revival moderno, e a playlist espelhada de hardstyle mantém Spotify e YouTube em paralelo.",
-"Há também um perfil de arquivista. Ninguém mantém 3.779 músicas em quatro fontes (Spotify, três contas do YouTube, um HD antigo e arquivos da web) por acaso. 797 títulos (21,1%) estão fora do Spotify. Desses, 357 (9,4% do acervo) só sobrevivem em arquivo da web, no HD antigo ou como registro, sem versão acessível online. Vídeos apagados do YouTube foram recuperados pelo ID, faixas que só restam em sites de MP3 continuam catalogadas e 121 títulos seguem guardados mesmo sem ter onde ouvir.",
+"Há também um perfil de arquivista. Ninguém mantém 3.744 músicas em quatro fontes (Spotify, três contas do YouTube, um HD antigo e arquivos da web) por acaso. 662 títulos (17,7%) estão fora do Spotify. Desses, 315 (8,4% do acervo) só sobrevivem em arquivo da web, no HD antigo ou como registro, sem versão acessível online. Vídeos apagados do YouTube foram recuperados pelo ID, faixas que só restam em sites de MP3 continuam catalogadas e 120 títulos seguem guardados mesmo sem ter onde ouvir.",
 "Em uma frase: alguém que dança jumpstyle, conhece o baile funk de perto, guarda reggae para os dias calmos e darkwave para as noites, e não deixa sumir nada de que já gostou."
 ],
 "genres": [
@@ -95,7 +95,7 @@
 },
 {
 "k": "House",
-"v": 437
+"v": 438
 },
 {
 "k": "Funk BR",
@@ -183,7 +183,7 @@
 },
 {
 "k": "African Music",
-"v": 3
+"v": 2
 },
 {
 "k": "Children’s Music",
@@ -237,7 +237,7 @@
 },
 {
 "k": "Funk Carioca",
-"v": 50
+"v": 51
 },
 {
 "k": "Dance-Pop",
@@ -257,7 +257,7 @@
 },
 {
 "k": "Funk Ostentação",
-"v": 39
+"v": 38
 },
 {
 "k": "Latin House",
@@ -556,6 +556,10 @@
 "v": 7
 },
 {
+"k": "Afro House",
+"v": 6
+},
+{
 "k": "Trap",
 "v": 6
 },
@@ -581,10 +585,6 @@
 },
 {
 "k": "Dark Trap",
-"v": 5
-},
-{
-"k": "Afro House",
 "v": 5
 },
 {
@@ -872,10 +872,6 @@
 "v": 2
 },
 {
-"k": "Semba",
-"v": 2
-},
-{
 "k": "Stutter House",
 "v": 2
 },
@@ -1037,6 +1033,10 @@
 },
 {
 "k": "Dutch Hip-Hop",
+"v": 1
+},
+{
+"k": "Semba",
 "v": 1
 },
 {
@@ -1370,11 +1370,11 @@
 "v": 68
 },
 {
-"k": "Quiet Longing",
-"v": 63
+"k": "Tropical Heat",
+"v": 62
 },
 {
-"k": "Tropical Heat",
+"k": "Quiet Longing",
 "v": 62
 },
 {
@@ -1524,6 +1524,10 @@
 {
 "k": "Stage Lights",
 "v": 2
+},
+{
+"k": "Bass Pressure",
+"v": 1
 }
 ],
 "weird": [
@@ -1639,7 +1643,7 @@
 },
 {
 "k": "1970s",
-"v": 21
+"v": 20
 },
 {
 "k": "1980s",
@@ -1659,7 +1663,7 @@
 },
 {
 "k": "2020s",
-"v": 842
+"v": 843
 }
 ],
 "bpm": [
@@ -1669,7 +1673,7 @@
 },
 {
 "k": "90–109",
-"v": 253
+"v": 252
 },
 {
 "k": "110–124",
@@ -1677,7 +1681,7 @@
 },
 {
 "k": "125–134",
-"v": 825
+"v": 824
 },
 {
 "k": "135–144",
@@ -1696,7 +1700,7 @@
 "v": 43
 }
 ],
-"bpmNote": "Mediana de 134 BPM em 3.231 gravações",
+"bpmNote": "Mediana de 134 BPM em 3.229 gravações",
 "artists": [
 {
 "k": "Noisecontrollers",
@@ -1809,7 +1813,7 @@
 },
 {
 "k": "Bass Pressure — House, Dubstep & Drum and Bass",
-"v": 2036,
+"v": 2037,
 "id": "4C6X0jfZojf8xZn44dCfMK"
 },
 {
@@ -1888,7 +1892,7 @@
 "counts": {
 "subgenres": 279,
 "catalog": 3237,
-"minutes": 54033
+"minutes": 54036
 },
 "facts": [
 {
@@ -1917,11 +1921,11 @@
 },
 {
 "k": "Versões alternativas",
-"v": "Extended/Original Mix: 250, Remix: 245, Radio Edit: 110, Remaster: 31, Live/Ao vivo: 19, Slowed/Reverb: 5, Sped up: 5, Bootleg: 1"
+"v": "Extended/Original Mix: 250, Remix: 246, Radio Edit: 110, Remaster: 31, Live/Ao vivo: 19, Slowed/Reverb: 5, Sped up: 5, Bootleg: 1"
 },
 {
 "k": "Explícitas",
-"v": "483 gravações (14,9%) têm selo de conteúdo explícito"
+"v": "482 gravações (14,9%) têm selo de conteúdo explícito"
 },
 {
 "k": "Outros alfabetos",
@@ -1929,7 +1933,7 @@
 },
 {
 "k": "Fora do Spotify",
-"v": "871 linhas do inventário sem gravação ativa: 443 só no YouTube, 155 só em arquivos/web, 82 só no HD, 121 sem fonte e 70 no Spotify mas fora das playlists"
+"v": "770 linhas do inventário sem gravação ativa: 352 só no YouTube, 123 só em arquivos/web, 76 só no HD, 120 sem fonte e 99 no Spotify mas fora das playlists"
 },
 {
 "k": "Antes e depois da revisão",
@@ -1937,8 +1941,8 @@
 }
 ],
 "method": [
-"Músicas únicas: as 3.744 linhas do inventário revisado, deduplicadas por artista principal e título normalizados (sem acento nem caixa; remix e bootleg continuam separados), mais 45 gravações do catálogo sem linha correspondente. Vídeos sem título contam pelo ID.",
-"Gêneros, subgêneros e climas vêm do catálogo final por URI (3.237 gravações). Para as 871 de fora do Spotify, o app estima só o gênero amplo pela classificação antiga. Rótulos e playlists são contagens diferentes: há 25 gêneros, 279 subgêneros e 54 climas como rótulo, e 19, 56 e 22 playlists nas pastas auditadas.",
+"Músicas únicas: as 3.717 linhas do inventário revisado, deduplicadas por artista principal e título normalizados (sem acento nem caixa; remix e bootleg continuam separados), mais 43 gravações do catálogo sem linha correspondente. Vídeos sem título contam pelo ID.",
+"Gêneros, subgêneros e climas vêm do catálogo final por URI (3.237 gravações). Para as 770 de fora do Spotify, o app estima só o gênero amplo pela classificação antiga. Rótulos e playlists são contagens diferentes: há 25 gêneros, 279 subgêneros e 55 climas como rótulo, e 19, 56 e 22 playlists nas pastas auditadas.",
 "Durações e datas de lançamento vêm da página pública de cada faixa no Spotify. A data é a do lançamento daquela gravação, que pode ser uma coletânea ou remasterização.",
 "Posições contam cada aparição numa playlist; gravações contam cada URI uma vez; músicas juntam versões da mesma obra. Os três números não se somam."
 ]

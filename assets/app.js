@@ -97,14 +97,14 @@ const img = (t) => t.i || 'assets/blank.svg';
 function links(t) {
   const L = [];
   if (t.sp) L.push({ k: 'sp', label: 'Spotify', url: `https://open.spotify.com/track/${t.sp}` });
-  if (t.yt && t.ytok) L.push({ k: 'yt', label: 'YouTube', url: `https://www.youtube.com/watch?v=${t.yt}` });
+  if (t.yt && (t.ytok || t.yb)) L.push({ k: 'yt', label: t.yb ? 'YouTube (vídeo encontrado)' : 'YouTube', url: `https://www.youtube.com/watch?v=${t.yt}` });
   if (t.ar) L.push({ k: 'ar', label: 'Arquivo', url: t.ar });
   if (t.ys && !L.some((l) => l.k === 'yt')) L.push({ k: 'yt', label: 'Buscar no YouTube', url: `https://www.youtube.com/results?search_query=${enc(`${t.a || ''} ${t.t}`.trim())}` });
   return L;
 }
 const srcBadge = (t) => {
   if (t.sp) return '<span class="src sp" title="Abre no Spotify">SPOTIFY</span>';
-  if (t.yt && t.ytok) return '<span class="src yt" title="Abre no YouTube">YOUTUBE</span>';
+  if (t.yt && (t.ytok || t.yb)) return '<span class="src yt" title="Abre no YouTube">YOUTUBE</span>';
   if (t.ar) return '<span class="src ar" title="Abre o registro em arquivo/web">ARQUIVO</span>';
   if (t.ys) return '<span class="src yt" title="Busca no YouTube">YOUTUBE</span>';
   if (t.o === 'h') return '<span class="src hd" title="Só no HD antigo">HD</span>';
@@ -230,19 +230,38 @@ function collection({ kind, title, desc, meta, art, color, ids, ctx, extra = '',
       <div class="meta"><b>Mreaggle</b> · ${nf(ids.length)} músicas${dur ? `, ${hours(dur)}` : ''}${meta ? ` · ${meta}` : ''}</div></div>
     </div>
     <div class="coll-actions" style="--hc:${color || '#4a4a55'}"><button class="big-play" data-play-ctx="${esc(ctx)}" aria-label="Tocar">${ic('play')}</button><button class="icon-btn" data-shuffle-ctx="${esc(ctx)}" aria-label="Tocar em ordem aleatória">${ic('shuffle')}</button>${extra}</div>
-    ${sections ? `<nav class="sec-jump chips scroll" aria-label="Ir para o gênero">${sections.map(([g, s], k) => `<button class="chip" data-sec="${k}">${esc(g)} <small>${nf(s.length)}</small></button>`).join('')}</nav>` : ''}
+    ${sections ? `<div class="sec-bar"><nav class="sec-jump chips scroll" aria-label="Ir para o gênero">${sections.map(([g, s], k) => `<button class="chip" data-sec="${k}">${esc(g)} <small>${nf(s.length)}</small></button>`).join('')}</nav><button class="btn ghost sec-all" data-secall aria-pressed="false">Recolher todos</button></div>` : ''}
     <div class="tl"><div class="tl-head"><span class="n">#</span><span>Título</span><span class="al">Álbum</span><span>Origem</span><span class="d">${ic('clock')}</span><span></span></div><div id="tl"></div></div>`;
   $('#topTitle').textContent = title;
   // com seções, a lista intercala cabeçalhos ({sec}) e faixas; a numeração recomeça em cada seção
-  const items = sections ? sections.flatMap(([g, s], k) => [{ sec: k, g, n: s.length }, ...s.map((i, j) => ({ i, j }))]) : ids;
-  const io = progressive($('#tl'), items, sections
-    ? (x) => (x.sec !== undefined ? `<div class="tl-sec" id="sec-${x.sec}"><h2>${esc(x.g)}</h2><small>${nf(x.n)} músicas</small></div>` : trackRow(T(x.i), x.j + 1, ctx))
-    : (i, k) => trackRow(T(i), k + 1, ctx));
-  if (sections) view().querySelectorAll('[data-sec]').forEach((b) => b.addEventListener('click', () => {
-    const id = `sec-${b.dataset.sec}`; io.until(() => document.getElementById(id));
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  if (!sections) {
+    const io = progressive($('#tl'), ids, (i, k) => trackRow(T(i), k + 1, ctx));
+    cleanup.push(() => io.disconnect());
+    return;
+  }
+  // seções recolhíveis (abertas por padrão); as faixas de cada seção só são montadas quando ela se aproxima da tela
+  $('#tl').innerHTML = sections.map(([g, s], k) => `<section class="tl-group" id="sec-${k}"><button class="tl-sec" aria-expanded="true"><span class="chev">${ic('down')}</span><h2>${esc(g)}</h2><small>${nf(s.length)} músicas</small></button><div class="tl-body"></div></section>`).join('');
+  const groups = [...view().querySelectorAll('.tl-group')];
+  const ios = [];
+  const lazy = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    const k = +e.target.id.slice(4); lazy.unobserve(e.target);
+    ios.push(progressive(e.target.querySelector('.tl-body'), sections[k][1], (i, j) => trackRow(T(i), j + 1, ctx), 60));
+  }), { rootMargin: '800px' });
+  groups.forEach((el) => lazy.observe(el));
+  const setOpen = (el, open) => { el.classList.toggle('collapsed', !open); el.querySelector('.tl-sec').setAttribute('aria-expanded', String(open)); };
+  groups.forEach((el) => el.querySelector('.tl-sec').addEventListener('click', () => setOpen(el, el.classList.contains('collapsed'))));
+  const all = view().querySelector('[data-secall]');
+  all.addEventListener('click', () => {
+    const collapse = all.getAttribute('aria-pressed') !== 'true';
+    groups.forEach((el) => setOpen(el, !collapse));
+    all.setAttribute('aria-pressed', String(collapse)); all.textContent = collapse ? 'Expandir todos' : 'Recolher todos';
+  });
+  view().querySelectorAll('[data-sec]').forEach((b) => b.addEventListener('click', () => {
+    const el = document.getElementById(`sec-${b.dataset.sec}`); setOpen(el, true);
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }));
-  cleanup.push(() => io.disconnect());
+  cleanup.push(() => { lazy.disconnect(); ios.forEach((io) => io.disconnect()); });
 }
 function ctxIds(ctx) {
   const [k, ...r] = ctx.split(':'); const v = r.join(':');
@@ -370,7 +389,7 @@ const SORTS = {
   s: ['Subgênero', (t) => norm(t.s)],
   h: ['Humor', (t) => norm(t.h)],
 };
-const srcKey = (t) => (t.sp ? 'Spotify' : t.yt && t.ytok ? 'YouTube' : t.ar ? 'Arquivo/web' : t.ys ? 'YouTube (busca)' : t.o === 'h' ? 'HD antigo' : 'Sem fonte');
+const srcKey = (t) => (t.sp ? 'Spotify' : t.yt && (t.ytok || t.yb) ? 'YouTube' : t.ar ? 'Arquivo/web' : t.ys ? 'YouTube (busca)' : t.o === 'h' ? 'HD antigo' : 'Sem fonte');
 const GROUPS = {
   none: ['Sem agrupar', null],
   g: ['Gênero', (t) => [t.g || 'Sem gênero']],
