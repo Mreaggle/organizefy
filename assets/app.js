@@ -76,7 +76,13 @@ async function load() {
   T.forEach((t, i) => { t.id = i; t.pl = []; t.key = norm(`${t.t} ${t.a} ${t.al || ''} ${t.g || ''} ${t.s || ''} ${t.h || ''}`); });
   D.playlists.forEach((p, pi) => { p.idx = pi; p.dur = 0; new Set(p.t).forEach((ti) => T[ti].pl.push(pi)); p.t.forEach((ti) => { p.dur += T[ti].d || 0; }); });
   IDX.byPl = Object.fromEntries(D.playlists.map((p) => [p.id, p]));
-  IDX.liked = T.filter((t) => t.lk).map((t) => t.id);
+  // "Músicas curtidas" no app = o catálogo inteiro, em seções por gênero (não espelha as curtidas do Spotify)
+  const coll = new Intl.Collator('pt-BR', { sensitivity: 'base', numeric: true });
+  const secs = new Map();
+  T.forEach((t) => { const g = (t.g || 'Sem gênero').split(' + ')[0]; if (!secs.has(g)) secs.set(g, []); secs.get(g).push(t); });
+  IDX.likedSec = [...secs.entries()].sort((a, b) => (a[0] === 'Sem gênero') - (b[0] === 'Sem gênero') || coll.compare(a[0], b[0]))
+    .map(([g, ts]) => [g, ts.sort((x, y) => (!x.a) - (!y.a) || coll.compare(x.a || '', y.a || '') || coll.compare(x.t || '', y.t || '')).map((t) => t.id)]);
+  IDX.liked = IDX.likedSec.flatMap(([, ids]) => ids);
   IDX.off = T.filter((t) => t.x).map((t) => t.id);
   const group = (fn) => { const m = new Map(); T.forEach((t) => { const k = fn(t); if (!k) return; if (!m.has(k)) m.set(k, []); m.get(k).push(t.id); }); return m; };
   IDX.g = group((t) => t.g); IDX.s = group((t) => t.s); IDX.h = group((t) => t.h);
@@ -154,6 +160,7 @@ function progressive(container, items, render, step = 120) {
   container.appendChild(sentinel);
   const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) more(); }, { rootMargin: '1200px' });
   more(); if (pos < items.length) io.observe(sentinel);
+  io.until = (done) => { while (pos < items.length && !done()) more(); };
   return io;
 }
 
@@ -215,7 +222,7 @@ function home() {
 }
 
 // ---------------------------------------------------------------- coleções
-function collection({ kind, title, desc, meta, art, color, ids, ctx, extra = '', round = false, prev = '' }) {
+function collection({ kind, title, desc, meta, art, color, ids, ctx, extra = '', round = false, prev = '', sections = null }) {
   const dur = ids.reduce((s, i) => s + (T(i).d || 0), 0);
   view().innerHTML = `<div class="coll-head${round ? ' round' : ''}" style="--hc:${color || '#4a4a55'}">
       <div class="art">${art}</div>
@@ -223,9 +230,18 @@ function collection({ kind, title, desc, meta, art, color, ids, ctx, extra = '',
       <div class="meta"><b>Mreaggle</b> · ${nf(ids.length)} músicas${dur ? `, ${hours(dur)}` : ''}${meta ? ` · ${meta}` : ''}</div></div>
     </div>
     <div class="coll-actions" style="--hc:${color || '#4a4a55'}"><button class="big-play" data-play-ctx="${esc(ctx)}" aria-label="Tocar">${ic('play')}</button><button class="icon-btn" data-shuffle-ctx="${esc(ctx)}" aria-label="Tocar em ordem aleatória">${ic('shuffle')}</button>${extra}</div>
+    ${sections ? `<nav class="sec-jump chips scroll" aria-label="Ir para o gênero">${sections.map(([g, s], k) => `<button class="chip" data-sec="${k}">${esc(g)} <small>${nf(s.length)}</small></button>`).join('')}</nav>` : ''}
     <div class="tl"><div class="tl-head"><span class="n">#</span><span>Título</span><span class="al">Álbum</span><span>Origem</span><span class="d">${ic('clock')}</span><span></span></div><div id="tl"></div></div>`;
   $('#topTitle').textContent = title;
-  const io = progressive($('#tl'), ids, (i, k) => trackRow(T(i), k + 1, ctx));
+  // com seções, a lista intercala cabeçalhos ({sec}) e faixas; a numeração recomeça em cada seção
+  const items = sections ? sections.flatMap(([g, s], k) => [{ sec: k, g, n: s.length }, ...s.map((i, j) => ({ i, j }))]) : ids;
+  const io = progressive($('#tl'), items, sections
+    ? (x) => (x.sec !== undefined ? `<div class="tl-sec" id="sec-${x.sec}"><h2>${esc(x.g)}</h2><small>${nf(x.n)} músicas</small></div>` : trackRow(T(x.i), x.j + 1, ctx))
+    : (i, k) => trackRow(T(i), k + 1, ctx));
+  if (sections) view().querySelectorAll('[data-sec]').forEach((b) => b.addEventListener('click', () => {
+    const id = `sec-${b.dataset.sec}`; io.until(() => document.getElementById(id));
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }));
   cleanup.push(() => io.disconnect());
 }
 function ctxIds(ctx) {
@@ -245,7 +261,8 @@ function playlistView(id) {
     meta: p.pub ? 'pública' : '', extra: `<a class="btn ghost" href="${url}" target="_blank" rel="noopener">${ic('external')}Abrir no Spotify</a>` });
 }
 function likedView() {
-  collection({ kind: 'Coleção', title: 'Músicas curtidas', desc: 'As curtidas do Spotify contempladas no acervo.', art: '<img src="assets/liked.svg" alt="">', color: '#5038a0', ids: IDX.liked, ctx: 'liked' });
+  collection({ kind: 'Coleção', title: 'Músicas curtidas', desc: 'Todo o catálogo, do Spotify ao YouTube, arquivos e HD, separado por gênero.', art: '<img src="assets/liked.svg" alt="">', color: '#5038a0', ids: IDX.liked, ctx: 'liked',
+    meta: `${nf(IDX.likedSec.length)} gêneros`, sections: IDX.likedSec });
 }
 const LABEL_KIND = { g: 'Gênero do catálogo', s: 'Subgênero do catálogo', h: 'Clima (humor) do catálogo' };
 function labelView(k, v) {
