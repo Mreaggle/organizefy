@@ -6,42 +6,42 @@ Atualizado em 17/12/2026. Fontes: `revisao-spotify/Acervo-final.json` (catálogo
 
 | Indicador | Valor | Observação |
 |---|---:|---|
-| Músicas únicas | 3.773 | todas as origens, sem repetir versões |
-| Gravações no Spotify | 3.231 | URIs distintas nas playlists |
-| Artistas | 2.143 | 2.939 perfis de artista no Spotify |
+| Músicas únicas | 3.779 | todas as origens, sem repetir versões |
+| Gravações no Spotify | 3.237 | URIs distintas nas playlists |
+| Artistas | 2.143 | 2.940 perfis de artista no Spotify |
 | Playlists | 99 | 19 gênero · 56 subgênero · 22 humor · 2 especiais |
 | Gêneros | 25 | rótulos amplos do catálogo |
 | Subgêneros | 279 | rótulos finos do catálogo |
 | Climas (humor) | 54 | rótulos de humor do catálogo |
-| Horas de música | 228,7 | 13.723 minutos, cada gravação uma vez |
-| Posições nas playlists | 12.417 | 899 horas somando repetições |
-| Curtidas | 1.464 | 45,3% das gravações |
+| Horas de música | 229,1 | 13.748 minutos, cada gravação uma vez |
+| Posições nas playlists | 12.435 | 901 horas somando repetições |
+| Curtidas | 1.470 | 45,4% das gravações |
 
 ## Onde cada música existe
 
 | Origem | Músicas | % |
 |---|---:|---:|
 | Spotify e YouTube | 911 | 24,1% |
-| Só Spotify | 2.065 | 54,7% |
-| Só YouTube | 440 | 11,7% |
+| Só Spotify | 2.071 | 54,8% |
+| Só YouTube | 440 | 11,6% |
 | Só arquivos/web | 154 | 4,1% |
 | Só HD antigo | 82 | 2,2% |
 | Nenhuma fonte (não encontrada) | 121 | 3,2% |
-| **Total** | **3.773** | 100% |
+| **Total** | **3.779** | 100% |
 
-3.773 músicas únicas. No Spotify: 2.976 (78,9%). No YouTube, segundo as fontes do dono do acervo: 1.351 (35,8%).
+3.779 músicas únicas. No Spotify: 2.982 (78,9%). No YouTube, segundo as fontes do dono do acervo: 1.351 (35,8%).
 
 > Cada música entra numa só categoria, pela presença registrada no inventário: Spotify e YouTube; só Spotify (pode estar também no HD ou em arquivo); só YouTube; só arquivos/web; só HD antigo; nenhuma fonte. “YouTube” significa presente nas fontes do YouTube do dono do acervo, não uma checagem de existência na plataforma.
 
 ## Sobre o dono do acervo
 
-Quem montou este acervo organiza a música por intensidade, não por gênero. As 3.773 músicas vão de um extremo a outro: hardstyle e jumpstyle de um lado, darkwave, coldwave e post-punk do outro. Funk mandelão convive com metal, roots reggae e dub com polifonia georgiana, a discografia do a-ha com Racionais MC's. Não é ecletismo ao acaso. Cada extremo tem lugar e função.
+Quem montou este acervo organiza a música por intensidade, não por gênero. As 3.779 músicas vão de um extremo a outro: hardstyle e jumpstyle de um lado, darkwave, coldwave e post-punk do outro. Funk mandelão convive com metal, roots reggae e dub com polifonia georgiana, a discografia do a-ha com Racionais MC's. Não é ecletismo ao acaso. Cada extremo tem lugar e função.
 
-A pista domina. 31,3% das gravações do Spotify são Hard Dance, e o Classic Hardstyle é o subgênero mais numeroso, com 567 títulos. Somando house, trance, techno, bass music e o resto da eletrônica, 60,4% das faixas foram feitas para kick e drop. A mediana é de 134 BPM, ritmo de quem dança jumpstyle e não só escuta. A memória pesa: o ano mediano das gravações é 2013, e “Hardstyle Memories” é o clima mais comum. Mesmo assim, o acervo segue vivo, com 842 gravações lançadas nos anos 2020.
+A pista domina. 31,3% das gravações do Spotify são Hard Dance, e o Classic Hardstyle é o subgênero mais numeroso, com 567 títulos. Somando house, trance, techno, bass music e o resto da eletrônica, 60,3% das faixas foram feitas para kick e drop. A mediana é de 134 BPM, ritmo de quem dança jumpstyle e não só escuta. A memória pesa: o ano mediano das gravações é 2013, e “Hardstyle Memories” é o clima mais comum. Mesmo assim, o acervo segue vivo, com 842 gravações lançadas nos anos 2020.
 
 A música funciona como regulação de humor. Além de 19 playlists de gênero e 56 de subgênero, há 22 playlists de humor, uma para cada estado: energia de pico, calma de roots e dub, noite melancólica, nostalgia. Os critérios são rígidos. A seleção dos anos 80 só aceita gravações de 1978 a 1989, sem revival moderno, e a playlist espelhada de hardstyle mantém Spotify e YouTube em paralelo.
 
-Há também um perfil de arquivista. Ninguém mantém 3.773 músicas em quatro fontes (Spotify, três contas do YouTube, um HD antigo e arquivos da web) por acaso. 797 títulos (21,1%) estão fora do Spotify. Desses, 357 (9,5% do acervo) só sobrevivem em arquivo da web, no HD antigo ou como registro, sem versão acessível online. Vídeos apagados do YouTube foram recuperados pelo ID, faixas que só restam em sites de MP3 continuam catalogadas e 121 títulos seguem guardados mesmo sem ter onde ouvir.
+Há também um perfil de arquivista. Ninguém mantém 3.779 músicas em quatro fontes (Spotify, três contas do YouTube, um HD antigo e arquivos da web) por acaso. 797 títulos (21,1%) estão fora do Spotify. Desses, 357 (9,4% do acervo) só sobrevivem em arquivo da web, no HD antigo ou como registro, sem versão acessível online. Vídeos apagados do YouTube foram recuperados pelo ID, faixas que só restam em sites de MP3 continuam catalogadas e 121 títulos seguem guardados mesmo sem ter onde ouvir.
 
 Em uma frase: alguém que dança jumpstyle, conhece o baile funk de perto, guarda reggae para os dias calmos e darkwave para as noites, e não deixa sumir nada de que já gostou.
 
@@ -72,7 +72,7 @@ Em uma frase: alguém que dança jumpstyle, conhece o baile funk de perto, guard
 
 ## Cobertura por gênero
 
-Gravações do Spotify por gênero amplo (3.231 URIs). A coluna “fora do Spotify” estima o gênero das 871 linhas sem gravação ativa, pela classificação antiga.
+Gravações do Spotify por gênero amplo (3.237 URIs). A coluna “fora do Spotify” estima o gênero das 871 linhas sem gravação ativa, pela classificação antiga.
 
 | Gênero | Gravações | % | Fora do Spotify (estimado) |
 |---|---:|---:|---:|
@@ -80,7 +80,7 @@ Gravações do Spotify por gênero amplo (3.231 URIs). A coluna “fora do Spoti
 | House | 437 | 13,5% | 15 |
 | Funk BR | 284 | 8,8% | 35 |
 | Hip-Hop | 218 | 6,7% | 15 |
-| Pop | 174 | 5,4% | 60 |
+| Pop | 180 | 5,6% | 60 |
 | Trance | 164 | 5,1% | 7 |
 | Reggae & Dub | 129 | 4,0% | 2 |
 | Bass Music | 107 | 3,3% | 23 |
@@ -108,15 +108,15 @@ Gravações do Spotify por gênero amplo (3.231 URIs). A coluna “fora do Spoti
 | Clima | Gravações | % |
 |---|---:|---:|
 | Hardstyle Memories | 567 | 17,5% |
-| Hands in the Air | 280 | 8,7% |
+| Hands in the Air | 280 | 8,6% |
 | Baile Heat | 163 | 5,0% |
 | Bass Impact | 159 | 4,9% |
 | Rolling Groove | 129 | 4,0% |
-| Sing It Back | 104 | 3,2% |
+| Sing It Back | 110 | 3,4% |
 | Warehouse Pressure | 99 | 3,1% |
 | Jump Session | 95 | 2,9% |
 | Midnight Cruise | 93 | 2,9% |
-| Island Calm | 89 | 2,8% |
+| Island Calm | 89 | 2,7% |
 | Summer Flashback | 86 | 2,7% |
 | Neon Groove | 85 | 2,6% |
 | Bittersweet Euphoria | 75 | 2,3% |
@@ -166,9 +166,9 @@ Gravações do Spotify por gênero amplo (3.231 URIs). A coluna “fora do Spoti
 
 | Subgênero | Gravações | % |
 |---|---:|---:|
-| Classic Hardstyle | 567 | 17,55% |
-| Euphoric Hardstyle | 177 | 5,48% |
-| Tech House | 125 | 3,87% |
+| Classic Hardstyle | 567 | 17,52% |
+| Euphoric Hardstyle | 177 | 5,47% |
+| Tech House | 125 | 3,86% |
 | Jumpstyle | 87 | 2,69% |
 | Roots Reggae | 78 | 2,41% |
 | Rawstyle | 76 | 2,35% |
@@ -177,20 +177,20 @@ Gravações do Spotify por gênero amplo (3.231 URIs). A coluna “fora do Spoti
 | Romanian House | 62 | 1,92% |
 | Mandelão | 54 | 1,67% |
 | Vocal Trance | 52 | 1,61% |
-| Funk Carioca | 50 | 1,55% |
+| Funk Carioca | 50 | 1,54% |
+| Dance-Pop | 43 | 1,33% |
 | Progressive Trance | 42 | 1,30% |
 | Synthpop | 40 | 1,24% |
 | Darkwave | 40 | 1,24% |
-| Funk Ostentação | 39 | 1,21% |
-| Latin House | 37 | 1,15% |
-| Dance-Pop | 37 | 1,15% |
+| Funk Ostentação | 39 | 1,20% |
+| Latin House | 37 | 1,14% |
 | Progressive House | 36 | 1,11% |
 | Eurodance | 32 | 0,99% |
 | Dubstep | 32 | 0,99% |
 | Pop Rap | 32 | 0,99% |
-| Classic Trance | 28 | 0,87% |
-| Drum & Bass | 28 | 0,87% |
-| Funk BH | 28 | 0,87% |
+| Classic Trance | 28 | 0,86% |
+| Drum & Bass | 28 | 0,86% |
+| Funk BH | 28 | 0,86% |
 | Rap | 26 | 0,80% |
 | Funk Paulista | 26 | 0,80% |
 | Uplifting Trance | 25 | 0,77% |
@@ -209,7 +209,7 @@ Gravações do Spotify por gênero amplo (3.231 URIs). A coluna “fora do Spoti
 | Mega Funk | 17 | 0,53% |
 | Historical Music | 17 | 0,53% |
 | Funk Pop | 17 | 0,53% |
-| Brazilian Conscious Rap | 16 | 0,50% |
+| Brazilian Conscious Rap | 16 | 0,49% |
 | Brazilian Rap | 15 | 0,46% |
 | Hip-Hop Soul | 15 | 0,46% |
 | Indie Pop | 15 | 0,46% |
@@ -448,8 +448,8 @@ Gravações do Spotify por gênero amplo (3.231 URIs). A coluna “fora do Spoti
 
 ## Tempo de música
 
-- Catálogo do Spotify, cada gravação uma vez: **13.723 minutos ≈ 228,7 horas ≈ 9,5 dias** sem parar.
-- Somando todas as 12.417 posições das 99 playlists: **53.957 minutos ≈ 899,3 horas**.
+- Catálogo do Spotify, cada gravação uma vez: **13.748 minutos ≈ 229,1 horas ≈ 9,5 dias** sem parar.
+- Somando todas as 12.435 posições das 99 playlists: **54.033 minutos ≈ 900,6 horas**.
 - Fora do Spotify, só 137 títulos têm duração registrada (548 minutos). O restante não entra na soma.
 
 ## Por década de lançamento
@@ -461,8 +461,8 @@ Gravações do Spotify por gênero amplo (3.231 URIs). A coluna “fora do Spoti
 | 1970s | 21 |
 | 1980s | 87 |
 | 1990s | 130 |
-| 2000s | 613 |
-| 2010s | 1.520 |
+| 2000s | 618 |
+| 2010s | 1.521 |
 | 2020s | 842 |
 
 ## Andamento
@@ -504,12 +504,12 @@ Mediana de 134 BPM em 3.231 gravações.
 
 | Pasta | Playlists | Posições |
 |---|---:|---:|
-| Humor | 22 | 3.601 |
-| Gênero | 19 | 3.057 |
-| Subgênero | 56 | 4.378 |
+| Humor | 22 | 3.607 |
+| Gênero | 19 | 3.063 |
+| Subgênero | 56 | 4.384 |
 | Especiais | 2 | 1.381 |
 
-**Mais longas (minutos):** Hardstyle | Jumpstyle | Hardcore | Tekstyle | for Jumpers (6.556); Peak Energy — Hard Dance, Trance & Techno (5.052); Hard Dance (4.540); Hardstyle & Jumpstyle (4.048); Classic Hardstyle (2.648); Bass Pressure — House, Dubstep & Drum and Bass (2.036); House (1.668); Golden Nostalgia — Pop, R&B & Dance (1.037).
+**Mais longas (minutos):** Hardstyle | Jumpstyle | Hardcore | Tekstyle | for Jumpers (6.556); Peak Energy — Hard Dance, Trance & Techno (5.052); Hard Dance (4.540); Hardstyle & Jumpstyle (4.048); Classic Hardstyle (2.648); Bass Pressure — House, Dubstep & Drum and Bass (2.036); House (1.668); Golden Nostalgia — Pop, R&B & Dance (1.062).
 
 **Gravações em mais playlists:** Beautiful Things - Radio Edit — Andain (7); In My Dreams - Original Mix — Vortex, Impakt (7); Calling (Lose My Mind) - Radio Edit — Sebastian Ingrosso, Alesso, Ryan Tedder (7); Silver Scrapes (As Featured In League of Legends Season 2 World Championship) — Danny McCarthy (7); Take Me Away (Into The Night) - Radio Edit — 4 Strings (6); Sun & Moon - Original Mix — Above & Beyond, Richard Bedford (6); Atrocious - Kasparov RMX — Alpha², Wildstylez (6); Atrocious - Original Mix — Alpha², Wildstylez (6).
 
@@ -522,15 +522,15 @@ Mediana de 134 BPM em 3.231 gravações.
 - **Mais curta:** The Prophecy — Pentakill (0:47)
 - **Duração média:** 4:15 por gravação; mediana 3:50
 - **Versões alternativas:** Extended/Original Mix: 250, Remix: 245, Radio Edit: 110, Remaster: 31, Live/Ao vivo: 19, Slowed/Reverb: 5, Sped up: 5, Bootleg: 1
-- **Explícitas:** 481 gravações (14,9%) têm selo de conteúdo explícito
+- **Explícitas:** 483 gravações (14,9%) têm selo de conteúdo explícito
 - **Outros alfabetos:** 29 gravações com título ou artista em cirílico, japonês, coreano, chinês ou árabe
 - **Fora do Spotify:** 871 linhas do inventário sem gravação ativa: 443 só no YouTube, 155 só em arquivos/web, 82 só no HD, 121 sem fonte e 70 no Spotify mas fora das playlists
-- **Antes e depois da revisão:** 52 playlists e 7.785 posições antes de 17/12/2026; hoje 99 playlists e 12.417 posições
+- **Antes e depois da revisão:** 52 playlists e 7.785 posições antes de 17/12/2026; hoje 99 playlists e 12.435 posições
 
 ## Metodologia e ressalvas
 
-- Músicas únicas: as 3.744 linhas do inventário revisado, deduplicadas por artista principal e título normalizados (sem acento nem caixa; remix e bootleg continuam separados), mais 39 gravações do catálogo sem linha correspondente. Vídeos sem título contam pelo ID.
-- Gêneros, subgêneros e climas vêm do catálogo final por URI (3.231 gravações). Para as 871 de fora do Spotify, o app estima só o gênero amplo pela classificação antiga. Rótulos e playlists são contagens diferentes: há 25 gêneros, 279 subgêneros e 54 climas como rótulo, e 19, 56 e 22 playlists nas pastas auditadas.
+- Músicas únicas: as 3.744 linhas do inventário revisado, deduplicadas por artista principal e título normalizados (sem acento nem caixa; remix e bootleg continuam separados), mais 45 gravações do catálogo sem linha correspondente. Vídeos sem título contam pelo ID.
+- Gêneros, subgêneros e climas vêm do catálogo final por URI (3.237 gravações). Para as 871 de fora do Spotify, o app estima só o gênero amplo pela classificação antiga. Rótulos e playlists são contagens diferentes: há 25 gêneros, 279 subgêneros e 54 climas como rótulo, e 19, 56 e 22 playlists nas pastas auditadas.
 - Durações e datas de lançamento vêm da página pública de cada faixa no Spotify. A data é a do lançamento daquela gravação, que pode ser uma coletânea ou remasterização.
 - Posições contam cada aparição numa playlist; gravações contam cada URI uma vez; músicas juntam versões da mesma obra. Os três números não se somam.
 - Quando chegar o histórico ampliado de streams do Spotify, dá para trocar “quanto existe” por “quanto foi ouvido” em cada gênero, subgênero e clima.
