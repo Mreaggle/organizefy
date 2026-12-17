@@ -1,6 +1,6 @@
 {
-  "name": "Acervo · Mreaggle",
-  "short_name": "Acervo",
+  "name": "Organizefy · Mreaggle",
+  "short_name": "Organizefy",
   "description": "O acervo musical do Mreaggle: playlists, faixas e estatísticas.",
   "start_url": "./",
   "scope": "./",

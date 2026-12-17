@@ -1,4 +1,4 @@
-/* Acervo · Mreaggle — app estático (sem build). Dados em data/acervo.json e data/stats.json. */
+/* Organizefy · Mreaggle — app estático (sem build). Dados em data/acervo.json e data/stats.json. */
 (() => {
 'use strict';
 
@@ -592,9 +592,9 @@ async function renderStory(t) {
   // marca
   const mx = 96, my = 150;
   const cg = ctx.createConicGradient ? ctx.createConicGradient(3.6, mx + 26, my + 26) : null;
-  if (cg) { cg.addColorStop(0, '#ff6a3d'); cg.addColorStop(0.35, '#ffb347'); cg.addColorStop(0.7, '#ff3d77'); cg.addColorStop(1, '#ff6a3d'); ctx.fillStyle = cg; } else ctx.fillStyle = '#ff6a3d';
+  if (cg) { cg.addColorStop(0, '#1ed760'); cg.addColorStop(0.35, '#8af5a8'); cg.addColorStop(0.7, '#12a150'); cg.addColorStop(1, '#1ed760'); ctx.fillStyle = cg; } else ctx.fillStyle = '#1ed760';
   rr(ctx, mx, my, 52, 52, 14); ctx.fill(); ctx.fillStyle = 'rgba(12,12,14,.9)'; ctx.beginPath(); ctx.arc(mx + 26, my + 26, 12, 0, Math.PI * 2); ctx.fill();
-  ctx.fillStyle = '#fff'; ctx.font = `800 34px ${F}`; ctx.textBaseline = 'middle'; ctx.fillText('Acervo', mx + 72, my + 18);
+  ctx.fillStyle = '#fff'; ctx.font = `800 34px ${F}`; ctx.textBaseline = 'middle'; ctx.fillText('Organizefy', mx + 72, my + 18);
   ctx.fillStyle = 'rgba(255,255,255,.7)'; ctx.font = `500 24px ${F}`; ctx.fillText('por Mreaggle', mx + 72, my + 46);
   // capa
   const cs = 820, cx = (W - cs) / 2, cy = 300;
@@ -614,7 +614,7 @@ async function renderStory(t) {
   const by = H - 250;
   ctx.fillStyle = 'rgba(255,255,255,.16)'; ctx.fillRect(mx, by - 64, W - 2 * mx, 2);
   ctx.fillStyle = 'rgba(255,255,255,.85)'; ctx.font = `500 38px ${F}`; ctx.fillText('Vi esse título no acervo do', mx, by);
-  const lg = ctx.createLinearGradient(mx, 0, mx + 560, 0); lg.addColorStop(0, '#ff6a3d'); lg.addColorStop(1, '#ffb347');
+  const lg = ctx.createLinearGradient(mx, 0, mx + 560, 0); lg.addColorStop(0, '#1ed760'); lg.addColorStop(1, '#8af5a8');
   ctx.fillStyle = lg; ctx.font = `900 92px ${F}`; ctx.fillText('mreaggle.com', mx, by + 104);
   return c;
 }
@@ -692,7 +692,7 @@ const player = (() => {
     if (changed) {
       document.querySelectorAll('.tr.current').forEach((el) => { el.classList.remove('current'); const n = el.querySelector('.n'); if (n && n.dataset.n) n.textContent = n.dataset.n; });
       document.querySelectorAll(`.tr[data-track="${t.id}"]`).forEach((el) => { el.classList.add('current'); const n = el.querySelector('.n'); if (n) { n.dataset.n = n.dataset.n || n.textContent; n.innerHTML = '<span class="eq"><span></span><span></span><span></span></span>'; } });
-      document.title = `${t.t} · ${t.a || ''} — Acervo`;
+      document.title = `${t.t} · ${t.a || ''} — Organizefy`;
       localStorage.setItem('acervo:last', t.id);
     }
     if (!$('#now').hidden) nowRender();
@@ -709,7 +709,7 @@ const player = (() => {
 function nowRender() {
   const t = T(player.cur()); const el = $('#now'); const l = links(t)[0];
   el.style.setProperty('--nc', t.c || '#3b2a4a');
-  el.innerHTML = `<div class="now-top"><button class="icon-btn" data-nowclose aria-label="Fechar">${ic('down')}</button><div><small>Tocando do acervo · simulação</small><b>${esc(t.g || 'Acervo')}</b></div><button class="icon-btn" data-info="${t.id}" aria-label="Detalhes">${ic('info')}</button></div>
+  el.innerHTML = `<div class="now-top"><button class="icon-btn" data-nowclose aria-label="Fechar">${ic('down')}</button><div><small>Tocando do acervo · simulação</small><b>${esc(t.g || 'Organizefy')}</b></div><button class="icon-btn" data-info="${t.id}" aria-label="Detalhes">${ic('info')}</button></div>
     <div class="now-art"><img src="${esc(t.b || img(t))}" alt="" onerror="this.onerror=null;this.src='${esc(img(t))}'"></div>
     <div class="now-info"><div><b>${esc(t.t)}</b><a href="#/a/${enc(primaryArtist(t.a))}" data-nowclose>${esc(t.a || '—')}</a></div><span class="icon-btn${t.lk ? ' on' : ''}" title="${t.lk ? 'Nas curtidas do Spotify' : 'Fora das curtidas'}">${ic(t.lk ? 'heartFill' : 'heart')}</span></div>
     <div class="pl-bar"><div class="range" id="nowRange"><span id="nowFill"></span></div><div class="times"><span id="nowCur">0:00</span><span id="nowDur">0:00</span></div></div>

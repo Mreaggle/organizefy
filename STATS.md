@@ -6,30 +6,30 @@ Atualizado em 17/12/2026. Fontes: `revisao-spotify/Acervo-final.json` (catálogo
 
 | Indicador | Valor | Observação |
 |---|---:|---|
-| Músicas únicas | 3.780 | todas as origens, sem repetir versões |
-| Gravações no Spotify | 3.322 | URIs distintas nas playlists |
-| Artistas | 2.176 | 3.040 perfis de artista no Spotify |
+| Músicas únicas | 3.773 | todas as origens, sem repetir versões |
+| Gravações no Spotify | 3.231 | URIs distintas nas playlists |
+| Artistas | 2.143 | 2.939 perfis de artista no Spotify |
 | Playlists | 99 | 19 gênero · 56 subgênero · 22 humor · 2 especiais |
 | Gêneros | 25 | rótulos amplos do catálogo |
-| Subgêneros | 292 | rótulos finos do catálogo |
+| Subgêneros | 279 | rótulos finos do catálogo |
 | Climas (humor) | 54 | rótulos de humor do catálogo |
-| Horas de música | 234,3 | 14.061 minutos, cada gravação uma vez |
-| Posições nas playlists | 12.791 | 922 horas somando repetições |
-| Curtidas | 1.464 | 44,1% das gravações |
+| Horas de música | 228,7 | 13.723 minutos, cada gravação uma vez |
+| Posições nas playlists | 12.417 | 899 horas somando repetições |
+| Curtidas | 1.464 | 45,3% das gravações |
 
 ## Onde cada música existe
 
 | Origem | Músicas | % |
 |---|---:|---:|
-| Spotify e YouTube | 986 | 26,1% |
-| Só Spotify | 2.075 | 54,9% |
-| Só YouTube | 366 | 9,7% |
-| Só arquivos/web | 155 | 4,1% |
-| Só HD antigo | 77 | 2,0% |
+| Spotify e YouTube | 911 | 24,1% |
+| Só Spotify | 2.065 | 54,7% |
+| Só YouTube | 440 | 11,7% |
+| Só arquivos/web | 154 | 4,1% |
+| Só HD antigo | 82 | 2,2% |
 | Nenhuma fonte (não encontrada) | 121 | 3,2% |
-| **Total** | **3.780** | 100% |
+| **Total** | **3.773** | 100% |
 
-3.780 músicas únicas. No Spotify: 3.061 (81,0%). No YouTube, segundo as suas fontes: 1.352 (35,8%).
+3.773 músicas únicas. No Spotify: 2.976 (78,9%). No YouTube, segundo as suas fontes: 1.351 (35,8%).
 
 > Cada música entra numa só categoria, pela presença registrada no inventário: Spotify e YouTube; só Spotify (pode estar também no HD ou em arquivo); só YouTube; só arquivos/web; só HD antigo; nenhuma fonte. “YouTube” significa presente nas suas fontes do YouTube, não uma checagem de existência na plataforma.
 
@@ -60,7 +60,7 @@ Em uma frase: é o acervo de quem dança jumpstyle, conhece o baile funk de pert
 | 11 | Witch House | 8 | Synth sombrio, vozes arrastadas e triângulos no nome do artista |
 | 12 | Tekstyle | 4 | Hardstyle com cara de techno, nicho de quem dança jumpstyle |
 | 13 | New Beat | 1 | O EBM belga em câmera lenta do fim dos anos 80 |
-| 14 | Industrial Ambient | 1 | Barulho de fábrica virando paisagem |
+| 14 | Industrial Ambient | 0 | Barulho de fábrica virando paisagem |
 | 15 | Neo Rave | 2 | A rave dos anos 90 revivida por quem nem era nascido |
 | 16 | Montagem | 12 | Funk feito de colagem de samples, às vezes de música clássica |
 | 17 | Nursery Songs | 1 | Cantiga infantil escondida entre kicks distorcidos |
@@ -70,32 +70,32 @@ Em uma frase: é o acervo de quem dança jumpstyle, conhece o baile funk de pert
 
 ## Cobertura por gênero
 
-Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spotify” estima o gênero das 787 linhas sem gravação ativa, pela classificação antiga.
+Gravações do Spotify por gênero amplo (3.231 URIs). A coluna “fora do Spotify” estima o gênero das 871 linhas sem gravação ativa, pela classificação antiga.
 
 | Gênero | Gravações | % | Fora do Spotify (estimado) |
 |---|---:|---:|---:|
-| Hard Dance | 1.014 | 30,5% | 453 |
-| House | 459 | 13,8% | 13 |
-| Funk BR | 288 | 8,7% | 29 |
-| Hip-Hop | 233 | 7,0% | 15 |
-| Pop | 182 | 5,5% | 60 |
-| Trance | 164 | 4,9% | 5 |
-| Reggae & Dub | 131 | 3,9% | 2 |
-| Electronic | 115 | 3,5% | 0 |
-| Bass Music | 109 | 3,3% | 19 |
-| Gothic & Wave | 93 | 2,8% | 0 |
-| Dance | 83 | 2,5% | 2 |
-| Rock | 68 | 2,0% | 0 |
-| Indie | 66 | 2,0% | 0 |
-| Metal | 48 | 1,4% | 1 |
+| Hard Dance | 1.012 | 31,3% | 523 |
+| House | 437 | 13,5% | 15 |
+| Funk BR | 284 | 8,8% | 35 |
+| Hip-Hop | 218 | 6,7% | 15 |
+| Pop | 174 | 5,4% | 60 |
+| Trance | 164 | 5,1% | 7 |
+| Reggae & Dub | 129 | 4,0% | 2 |
+| Bass Music | 107 | 3,3% | 23 |
+| Electronic | 101 | 3,1% | 0 |
+| Gothic & Wave | 92 | 2,8% | 0 |
+| Dance | 83 | 2,6% | 2 |
+| Rock | 67 | 2,1% | 0 |
+| Indie | 62 | 1,9% | 0 |
+| Metal | 48 | 1,5% | 1 |
 | Folk & Traditions | 46 | 1,4% | 0 |
-| R&B & Soul | 44 | 1,3% | 1 |
-| Techno | 36 | 1,1% | 0 |
-| Classical & Scores | 35 | 1,1% | 8 |
-| Brazilian Music | 35 | 1,1% | 1 |
+| R&B & Soul | 43 | 1,3% | 1 |
+| Techno | 35 | 1,1% | 0 |
+| Brazilian Music | 33 | 1,0% | 1 |
+| Classical & Scores | 32 | 1,0% | 8 |
 | Latin | 21 | 0,6% | 1 |
-| Jazz & Blues | 20 | 0,6% | 0 |
-| Psytrance | 19 | 0,6% | 1 |
+| Jazz & Blues | 18 | 0,6% | 0 |
+| Psytrance | 14 | 0,4% | 1 |
 | Disco & Funk | 5 | 0,2% | 0 |
 | African Music | 3 | 0,1% | 0 |
 | Children’s Music | 1 | 0,0% | 0 |
@@ -105,54 +105,54 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 
 | Clima | Gravações | % |
 |---|---:|---:|
-| Hardstyle Memories | 567 | 17,1% |
-| Hands in the Air | 282 | 8,5% |
-| Baile Heat | 166 | 5,0% |
-| Bass Impact | 164 | 4,9% |
-| Rolling Groove | 135 | 4,1% |
-| Sing It Back | 104 | 3,1% |
-| Midnight Cruise | 101 | 3,0% |
-| Warehouse Pressure | 99 | 3,0% |
+| Hardstyle Memories | 567 | 17,5% |
+| Hands in the Air | 280 | 8,7% |
+| Baile Heat | 163 | 5,0% |
+| Bass Impact | 159 | 4,9% |
+| Rolling Groove | 129 | 4,0% |
+| Sing It Back | 104 | 3,2% |
+| Warehouse Pressure | 99 | 3,1% |
 | Jump Session | 95 | 2,9% |
-| Neon Groove | 90 | 2,7% |
-| Island Calm | 90 | 2,7% |
-| Summer Flashback | 87 | 2,6% |
-| Bittersweet Euphoria | 76 | 2,3% |
-| Festival Lights | 75 | 2,3% |
-| Rush of Nostalgia | 69 | 2,1% |
-| Quiet Longing | 69 | 2,1% |
-| Hypnotic Drive | 64 | 1,9% |
+| Midnight Cruise | 93 | 2,9% |
+| Island Calm | 89 | 2,8% |
+| Summer Flashback | 86 | 2,7% |
+| Neon Groove | 85 | 2,6% |
+| Bittersweet Euphoria | 75 | 2,3% |
+| Festival Lights | 71 | 2,2% |
+| Rush of Nostalgia | 68 | 2,1% |
+| Quiet Longing | 63 | 1,9% |
 | Tropical Heat | 62 | 1,9% |
-| Bittersweet Radio | 56 | 1,7% |
-| Street Rhymes | 53 | 1,6% |
-| Real Stories | 51 | 1,5% |
-| Dark Introspection | 50 | 1,5% |
-| Slow Sunday | 49 | 1,5% |
-| Rage Release | 49 | 1,5% |
-| Floating After Dark | 46 | 1,4% |
-| Dark Dancefloor | 46 | 1,4% |
+| Hypnotic Drive | 62 | 1,9% |
+| Bittersweet Radio | 55 | 1,7% |
+| Street Rhymes | 51 | 1,6% |
+| Dark Introspection | 49 | 1,5% |
+| Real Stories | 49 | 1,5% |
+| Rage Release | 48 | 1,5% |
+| Slow Sunday | 46 | 1,4% |
+| Dark Dancefloor | 43 | 1,3% |
+| Floating After Dark | 41 | 1,3% |
 | Candy Rush | 36 | 1,1% |
 | Breakbeat Rush | 35 | 1,1% |
-| Cold Streets | 34 | 1,0% |
-| After Midnight | 33 | 1,0% |
+| Cold Streets | 34 | 1,1% |
 | No Brakes | 33 | 1,0% |
-| Neon Melancholy | 29 | 0,9% |
 | Ancient Worlds | 29 | 0,9% |
-| Heavy Heart | 26 | 0,8% |
+| Neon Melancholy | 28 | 0,9% |
+| After Midnight | 27 | 0,8% |
 | Swing After Dark | 25 | 0,8% |
-| Sunny Afternoon | 24 | 0,7% |
+| Heavy Heart | 24 | 0,7% |
 | Vapor Dreams | 23 | 0,7% |
-| Quiet Focus | 23 | 0,7% |
 | Sacred Circle | 23 | 0,7% |
-| West Coast Ride | 22 | 0,7% |
+| Sunny Afternoon | 23 | 0,7% |
+| West Coast Ride | 21 | 0,6% |
 | Grand Finale | 17 | 0,5% |
-| Cinematic Escape | 16 | 0,5% |
+| Cinematic Escape | 15 | 0,5% |
 | Island Bounce | 13 | 0,4% |
-| Psychedelic Rush | 12 | 0,4% |
+| Quiet Focus | 13 | 0,4% |
 | Deep Dub | 12 | 0,4% |
 | Playful Days | 12 | 0,4% |
 | Open Road | 10 | 0,3% |
 | Sunlit Dancefloor | 10 | 0,3% |
+| Psychedelic Rush | 8 | 0,2% |
 | Forró Night | 8 | 0,2% |
 | Restless Nights | 5 | 0,2% |
 | Smoky Room | 4 | 0,1% |
@@ -160,140 +160,134 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 | Salsa Night | 3 | 0,1% |
 | Stage Lights | 2 | 0,1% |
 
-## Cobertura por subgênero (292 rótulos)
+## Cobertura por subgênero (279 rótulos)
 
 | Subgênero | Gravações | % |
 |---|---:|---:|
-| Classic Hardstyle | 567 | 17,07% |
-| Euphoric Hardstyle | 177 | 5,33% |
-| Tech House | 130 | 3,91% |
-| Jumpstyle | 87 | 2,62% |
-| Roots Reggae | 79 | 2,38% |
-| Rawstyle | 76 | 2,29% |
-| Hardstyle | 67 | 2,02% |
-| Electro House | 66 | 1,99% |
-| Romanian House | 62 | 1,87% |
-| Mandelão | 55 | 1,66% |
-| Vocal Trance | 52 | 1,57% |
-| Funk Carioca | 50 | 1,51% |
-| Progressive Trance | 42 | 1,26% |
-| Synthpop | 41 | 1,23% |
-| Funk Ostentação | 41 | 1,23% |
-| Dance-Pop | 41 | 1,23% |
-| Darkwave | 40 | 1,20% |
-| Progressive House | 39 | 1,17% |
-| Latin House | 37 | 1,11% |
-| Eurodance | 32 | 0,96% |
-| Dubstep | 32 | 0,96% |
-| Pop Rap | 32 | 0,96% |
-| Classic Trance | 28 | 0,84% |
-| Drum & Bass | 28 | 0,84% |
-| Funk BH | 28 | 0,84% |
-| Funk Paulista | 27 | 0,81% |
-| Rap | 26 | 0,78% |
-| Deep House | 26 | 0,78% |
-| Uplifting Trance | 25 | 0,75% |
-| Hands Up | 25 | 0,75% |
-| Cloud Rap | 25 | 0,75% |
-| Nu Metal | 23 | 0,69% |
-| West Coast Hip-Hop | 22 | 0,66% |
-| Post-Punk | 22 | 0,66% |
-| Pop Rock | 21 | 0,63% |
-| Festival Trap | 20 | 0,60% |
-| Indie Rock | 20 | 0,60% |
-| Indietronica | 19 | 0,57% |
-| Contemporary R&B | 18 | 0,54% |
-| Vaporwave | 17 | 0,51% |
-| Mega Funk | 17 | 0,51% |
-| Historical Music | 17 | 0,51% |
-| Funk Pop | 17 | 0,51% |
-| Indie Pop | 16 | 0,48% |
-| Brazilian Conscious Rap | 16 | 0,48% |
-| Brazilian Rap | 15 | 0,45% |
-| Hip-Hop Soul | 15 | 0,45% |
-| Funk Consciente | 15 | 0,45% |
-| Electroclash | 14 | 0,42% |
-| Brazilian Bass | 14 | 0,42% |
-| Conscious Rap | 14 | 0,42% |
-| Brazilian Boom Bap | 13 | 0,39% |
-| Electropop | 13 | 0,39% |
-| Coldwave | 13 | 0,39% |
-| Slavic & Baltic Folk | 13 | 0,39% |
-| Wave Phonk | 13 | 0,39% |
-| New Wave | 12 | 0,36% |
-| Film Scores | 12 | 0,36% |
-| Mainstream Hardcore | 12 | 0,36% |
-| UK Garage | 12 | 0,36% |
-| Dub | 12 | 0,36% |
-| Montagem | 12 | 0,36% |
-| Hard Techno | 12 | 0,36% |
-| Full-On | 11 | 0,33% |
-| Funk Automotivo | 11 | 0,33% |
-| Alternative Rock | 11 | 0,33% |
-| Dancehall | 11 | 0,33% |
-| Bass House | 11 | 0,33% |
-| Hard Rock | 11 | 0,33% |
-| Reggae Revival | 11 | 0,33% |
-| Downtempo | 10 | 0,30% |
-| Disco Polo | 10 | 0,30% |
-| Melodic Techno | 10 | 0,30% |
-| Alternative Metal | 10 | 0,30% |
-| Trap | 9 | 0,27% |
-| MPB | 9 | 0,27% |
-| Dark Pop | 9 | 0,27% |
-| Heavy Metal | 9 | 0,27% |
-| Pop Ballads | 9 | 0,27% |
-| Guaracha | 9 | 0,27% |
-| Ambient | 9 | 0,27% |
-| Reggae Rock | 9 | 0,27% |
-| Witch House | 8 | 0,24% |
-| Lo-Fi Beats | 8 | 0,24% |
-| Lovers Rock | 8 | 0,24% |
-| Pop Punk | 8 | 0,24% |
-| Melodic House | 8 | 0,24% |
-| Tech Trance | 8 | 0,24% |
-| Big Room House | 8 | 0,24% |
-| Latin Pop | 8 | 0,24% |
-| Disco House | 7 | 0,21% |
-| Swing | 7 | 0,21% |
-| Boom Bap | 7 | 0,21% |
-| Hard Trance | 7 | 0,21% |
-| Funk 150 BPM | 6 | 0,18% |
-| Reggae Pop | 6 | 0,18% |
-| Dream Pop | 6 | 0,18% |
-| Sertanejo | 6 | 0,18% |
-| Happy Hardcore | 6 | 0,18% |
-| Alternative Hip-Hop | 6 | 0,18% |
-| Gothic Rock | 6 | 0,18% |
+| Classic Hardstyle | 567 | 17,55% |
+| Euphoric Hardstyle | 177 | 5,48% |
+| Tech House | 125 | 3,87% |
+| Jumpstyle | 87 | 2,69% |
+| Roots Reggae | 78 | 2,41% |
+| Rawstyle | 76 | 2,35% |
+| Hardstyle | 65 | 2,01% |
+| Electro House | 63 | 1,95% |
+| Romanian House | 62 | 1,92% |
+| Mandelão | 54 | 1,67% |
+| Vocal Trance | 52 | 1,61% |
+| Funk Carioca | 50 | 1,55% |
+| Progressive Trance | 42 | 1,30% |
+| Synthpop | 40 | 1,24% |
+| Darkwave | 40 | 1,24% |
+| Funk Ostentação | 39 | 1,21% |
+| Latin House | 37 | 1,15% |
+| Dance-Pop | 37 | 1,15% |
+| Progressive House | 36 | 1,11% |
+| Eurodance | 32 | 0,99% |
+| Dubstep | 32 | 0,99% |
+| Pop Rap | 32 | 0,99% |
+| Classic Trance | 28 | 0,87% |
+| Drum & Bass | 28 | 0,87% |
+| Funk BH | 28 | 0,87% |
+| Rap | 26 | 0,80% |
+| Funk Paulista | 26 | 0,80% |
+| Uplifting Trance | 25 | 0,77% |
+| Hands Up | 25 | 0,77% |
+| Cloud Rap | 25 | 0,77% |
+| Nu Metal | 23 | 0,71% |
+| Post-Punk | 22 | 0,68% |
+| West Coast Hip-Hop | 21 | 0,65% |
+| Pop Rock | 20 | 0,62% |
+| Deep House | 20 | 0,62% |
+| Indie Rock | 20 | 0,62% |
+| Indietronica | 19 | 0,59% |
+| Festival Trap | 19 | 0,59% |
+| Contemporary R&B | 18 | 0,56% |
+| Vaporwave | 17 | 0,53% |
+| Mega Funk | 17 | 0,53% |
+| Historical Music | 17 | 0,53% |
+| Funk Pop | 17 | 0,53% |
+| Brazilian Conscious Rap | 16 | 0,50% |
+| Brazilian Rap | 15 | 0,46% |
+| Hip-Hop Soul | 15 | 0,46% |
+| Indie Pop | 15 | 0,46% |
+| Funk Consciente | 15 | 0,46% |
+| Brazilian Boom Bap | 13 | 0,40% |
+| Electroclash | 13 | 0,40% |
+| Electropop | 13 | 0,40% |
+| Coldwave | 13 | 0,40% |
+| Slavic & Baltic Folk | 13 | 0,40% |
+| Wave Phonk | 13 | 0,40% |
+| New Wave | 12 | 0,37% |
+| Mainstream Hardcore | 12 | 0,37% |
+| UK Garage | 12 | 0,37% |
+| Dub | 12 | 0,37% |
+| Montagem | 12 | 0,37% |
+| Hard Techno | 12 | 0,37% |
+| Conscious Rap | 12 | 0,37% |
+| Funk Automotivo | 11 | 0,34% |
+| Film Scores | 11 | 0,34% |
+| Bass House | 11 | 0,34% |
+| Hard Rock | 11 | 0,34% |
+| Brazilian Bass | 11 | 0,34% |
+| Reggae Revival | 11 | 0,34% |
+| Disco Polo | 10 | 0,31% |
+| Melodic Techno | 10 | 0,31% |
+| Alternative Rock | 10 | 0,31% |
+| Dancehall | 10 | 0,31% |
+| Alternative Metal | 10 | 0,31% |
+| Heavy Metal | 9 | 0,28% |
+| Pop Ballads | 9 | 0,28% |
+| Guaracha | 9 | 0,28% |
+| Reggae Rock | 9 | 0,28% |
+| Full-On | 8 | 0,25% |
+| Witch House | 8 | 0,25% |
+| Downtempo | 8 | 0,25% |
+| MPB | 8 | 0,25% |
+| Dark Pop | 8 | 0,25% |
+| Lovers Rock | 8 | 0,25% |
+| Pop Punk | 8 | 0,25% |
+| Melodic House | 8 | 0,25% |
+| Tech Trance | 8 | 0,25% |
+| Latin Pop | 8 | 0,25% |
+| Disco House | 7 | 0,22% |
+| Swing | 7 | 0,22% |
+| Boom Bap | 7 | 0,22% |
+| Hard Trance | 7 | 0,22% |
+| Big Room House | 7 | 0,22% |
+| Trap | 6 | 0,19% |
+| Funk 150 BPM | 6 | 0,19% |
+| Reggae Pop | 6 | 0,19% |
+| Happy Hardcore | 6 | 0,19% |
+| Alternative Hip-Hop | 6 | 0,19% |
+| Gothic Rock | 6 | 0,19% |
 | Dark Trap | 5 | 0,15% |
 | Afro House | 5 | 0,15% |
 | Storytelling Rap | 5 | 0,15% |
-| Alternative R&B | 5 | 0,15% |
+| Lo-Fi Beats | 5 | 0,15% |
 | Hard House | 5 | 0,15% |
 | Ritual Folk | 5 | 0,15% |
-| Progressive Psytrance | 5 | 0,15% |
+| Dream Pop | 5 | 0,15% |
 | Future Bass | 5 | 0,15% |
+| Sertanejo | 5 | 0,15% |
 | Italo Dance | 5 | 0,15% |
 | Rap Rock | 5 | 0,15% |
 | Brazilian Phonk | 5 | 0,15% |
-| Brazilian Trap | 5 | 0,15% |
-| Bossa Nova | 5 | 0,15% |
-| Video Game Music | 4 | 0,12% |
 | Skate Punk | 4 | 0,12% |
+| Alternative R&B | 4 | 0,12% |
 | Tropical House | 4 | 0,12% |
 | EBM | 4 | 0,12% |
 | Acoustic Pop | 4 | 0,12% |
 | Samba | 4 | 0,12% |
+| Progressive Psytrance | 4 | 0,12% |
 | Eurodisco | 4 | 0,12% |
 | Reggaeton | 4 | 0,12% |
 | Dungeon Synth | 4 | 0,12% |
 | Forró | 4 | 0,12% |
-| Piano Ballads | 4 | 0,12% |
 | Southern Hip-Hop | 4 | 0,12% |
 | Soft Rock | 4 | 0,12% |
 | Wave | 4 | 0,12% |
 | Synthwave | 4 | 0,12% |
-| French House | 4 | 0,12% |
 | UK Hardcore | 4 | 0,12% |
 | Piseiro | 4 | 0,12% |
 | Industrial Dance | 4 | 0,12% |
@@ -302,19 +296,22 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 | New Age | 4 | 0,12% |
 | Instrumental Scores | 4 | 0,12% |
 | Tekstyle | 4 | 0,12% |
-| Electronica | 4 | 0,12% |
 | Freestyle | 4 | 0,12% |
+| Bossa Nova | 4 | 0,12% |
+| Video Game Music | 3 | 0,09% |
 | Memphis Rap Revival | 3 | 0,09% |
 | Peak Time Techno | 3 | 0,09% |
 | Italian Pop | 3 | 0,09% |
 | Classical Crossover | 3 | 0,09% |
 | Minimal Techno | 3 | 0,09% |
 | Electro Swing | 3 | 0,09% |
-| Alternative Pop | 3 | 0,09% |
 | Pop Techno | 3 | 0,09% |
 | House Classics | 3 | 0,09% |
+| Piano Ballads | 3 | 0,09% |
 | Instrumental Rock | 3 | 0,09% |
 | Classic House | 3 | 0,09% |
+| French House | 3 | 0,09% |
+| Ambient | 3 | 0,09% |
 | Complextro | 3 | 0,09% |
 | Vocal Jazz | 3 | 0,09% |
 | UK House | 3 | 0,09% |
@@ -325,6 +322,7 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 | Art Pop | 3 | 0,09% |
 | Future House | 3 | 0,09% |
 | Bolero | 3 | 0,09% |
+| Brazilian Trap | 3 | 0,09% |
 | Frenchcore | 3 | 0,09% |
 | Indie Folk | 3 | 0,09% |
 | Power Ballads | 3 | 0,09% |
@@ -346,6 +344,7 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 | Uptempo Hardcore | 2 | 0,06% |
 | Street Punk | 2 | 0,06% |
 | Breakcore | 2 | 0,06% |
+| Alternative Pop | 2 | 0,06% |
 | Comedy Rap | 2 | 0,06% |
 | Musical Theatre | 2 | 0,06% |
 | Nordic Folk | 2 | 0,06% |
@@ -354,7 +353,6 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 | Medieval Music | 2 | 0,06% |
 | Big Room Techno | 2 | 0,06% |
 | Organic Downtempo | 2 | 0,06% |
-| Instrumental Hip-Hop | 2 | 0,06% |
 | Phonk House | 2 | 0,06% |
 | Italo Disco | 2 | 0,06% |
 | Soul Jazz | 2 | 0,06% |
@@ -364,6 +362,7 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 | Progressive Rock | 2 | 0,06% |
 | Synth Funk | 2 | 0,06% |
 | Snap Rap | 2 | 0,06% |
+| Electronica | 2 | 0,06% |
 | Post-Hardcore | 2 | 0,06% |
 | Psychedelic Pop | 2 | 0,06% |
 | Maritime Folk | 2 | 0,06% |
@@ -371,18 +370,15 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 | Georgian Polyphony | 2 | 0,06% |
 | Acoustic Soul | 1 | 0,03% |
 | Electro | 1 | 0,03% |
-| Contemporary Classical | 1 | 0,03% |
 | Glitch Hop | 1 | 0,03% |
 | Big Room Trance | 1 | 0,03% |
 | Plena | 1 | 0,03% |
 | Puerto Rican Folk | 1 | 0,03% |
 | Latin Trap | 1 | 0,03% |
-| Noise | 1 | 0,03% |
 | Dutch Hip-Hop | 1 | 0,03% |
 | Metalcore | 1 | 0,03% |
 | Italodance | 1 | 0,03% |
 | Electronic Pop | 1 | 0,03% |
-| Midtempo Bass | 1 | 0,03% |
 | Tribal House | 1 | 0,03% |
 | Disco Funk | 1 | 0,03% |
 | Folk Rock | 1 | 0,03% |
@@ -402,16 +398,13 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 | Chillwave | 1 | 0,03% |
 | Dance-Punk | 1 | 0,03% |
 | Nursery Songs | 1 | 0,03% |
-| Korean Hip-Hop | 1 | 0,03% |
 | Gothic Metal | 1 | 0,03% |
 | Orchestral Folk | 1 | 0,03% |
 | Post-Disco | 1 | 0,03% |
-| Melodic Bass | 1 | 0,03% |
 | Contemporary Folk | 1 | 0,03% |
 | Indie Dance | 1 | 0,03% |
 | Samba Rock | 1 | 0,03% |
 | Zambian Pop | 1 | 0,03% |
-| Trap Metal | 1 | 0,03% |
 | Jazz Rap | 1 | 0,03% |
 | Electronic Rock | 1 | 0,03% |
 | Disco | 1 | 0,03% |
@@ -426,17 +419,16 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 | Metal Ballads | 1 | 0,03% |
 | TV Scores | 1 | 0,03% |
 | Hardcore | 1 | 0,03% |
-| Industrial Ambient | 1 | 0,03% |
 | Lo-Fi House | 1 | 0,03% |
 | Organic House | 1 | 0,03% |
 | Children’s Music | 1 | 0,03% |
 | Symphonic Metal | 1 | 0,03% |
 | K-Pop | 1 | 0,03% |
+| Instrumental Hip-Hop | 1 | 0,03% |
 | Ritual | 1 | 0,03% |
 | Melodic Hardcore | 1 | 0,03% |
 | Dream Trance | 1 | 0,03% |
 | Cumbia | 1 | 0,03% |
-| Brazilian Jazz | 1 | 0,03% |
 | Swing Revival | 1 | 0,03% |
 | Sophisti-Pop | 1 | 0,03% |
 | Brazilian Instrumental | 1 | 0,03% |
@@ -447,21 +439,16 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 | Acid Techno | 1 | 0,03% |
 | Rhythm & Blues | 1 | 0,03% |
 | Sunshine Pop | 1 | 0,03% |
-| French Rap | 1 | 0,03% |
 | New Beat | 1 | 0,03% |
-| Psytrance | 1 | 0,03% |
 | Gospel | 1 | 0,03% |
-| Techno | 1 | 0,03% |
 | Electronic Scores | 1 | 0,03% |
-| Futurepop | 1 | 0,03% |
-| Afropop | 1 | 0,03% |
 | Neo Soul | 1 | 0,03% |
 
 ## Tempo de música
 
-- Catálogo do Spotify, cada gravação uma vez: **14.061 minutos ≈ 234,3 horas ≈ 9,8 dias** sem parar.
-- Somando todas as 12.791 posições das 99 playlists: **55.345 minutos ≈ 922,4 horas**.
-- Fora do Spotify, só 57 títulos têm duração registrada (242 minutos). O restante não entra na soma.
+- Catálogo do Spotify, cada gravação uma vez: **13.723 minutos ≈ 228,7 horas ≈ 9,5 dias** sem parar.
+- Somando todas as 12.417 posições das 99 playlists: **53.957 minutos ≈ 899,3 horas**.
+- Fora do Spotify, só 137 títulos têm duração registrada (548 minutos). O restante não entra na soma.
 
 ## Por década de lançamento
 
@@ -469,27 +456,27 @@ Gravações do Spotify por gênero amplo (3.322 URIs). A coluna “fora do Spoti
 |---|---:|
 | 1950s | 2 |
 | 1960s | 16 |
-| 1970s | 22 |
-| 1980s | 88 |
-| 1990s | 131 |
-| 2000s | 620 |
-| 2010s | 1.544 |
-| 2020s | 899 |
+| 1970s | 21 |
+| 1980s | 87 |
+| 1990s | 130 |
+| 2000s | 613 |
+| 2010s | 1.520 |
+| 2020s | 842 |
 
 ## Andamento
 
-Mediana de 132 BPM em 3.322 gravações.
+Mediana de 134 BPM em 3.231 gravações.
 
 | BPM | Gravações |
 |---|---:|
-| <90 | 306 |
-| 90–109 | 263 |
-| 110–124 | 304 |
-| 125–134 | 847 |
-| 135–144 | 377 |
-| 145–159 | 1.024 |
-| 160–179 | 155 |
-| 180+ | 46 |
+| <90 | 280 |
+| 90–109 | 253 |
+| 110–124 | 287 |
+| 125–134 | 825 |
+| 135–144 | 373 |
+| 145–159 | 1.017 |
+| 160–179 | 153 |
+| 180+ | 43 |
 
 ## Artistas com mais gravações
 
@@ -515,12 +502,12 @@ Mediana de 132 BPM em 3.322 gravações.
 
 | Pasta | Playlists | Posições |
 |---|---:|---:|
-| Humor | 22 | 3.714 |
-| Gênero | 19 | 3.139 |
-| Subgênero | 56 | 4.483 |
-| Especiais | 2 | 1.455 |
+| Humor | 22 | 3.601 |
+| Gênero | 19 | 3.057 |
+| Subgênero | 56 | 4.378 |
+| Especiais | 2 | 1.381 |
 
-**Mais longas (minutos):** Hardstyle | Jumpstyle | Hardcore | Tekstyle | for Jumpers (6.832); Peak Energy — Hard Dance, Trance & Techno (5.136); Hard Dance (4.552); Hardstyle & Jumpstyle (4.098); Classic Hardstyle (2.648); Bass Pressure — House, Dubstep & Drum and Bass (2.119); House (1.751); Golden Nostalgia — Pop, R&B & Dance (1.072).
+**Mais longas (minutos):** Hardstyle | Jumpstyle | Hardcore | Tekstyle | for Jumpers (6.556); Peak Energy — Hard Dance, Trance & Techno (5.052); Hard Dance (4.540); Hardstyle & Jumpstyle (4.048); Classic Hardstyle (2.648); Bass Pressure — House, Dubstep & Drum and Bass (2.036); House (1.668); Golden Nostalgia — Pop, R&B & Dance (1.037).
 
 **Gravações em mais playlists:** Beautiful Things - Radio Edit — Andain (7); In My Dreams - Original Mix — Vortex, Impakt (7); Calling (Lose My Mind) - Radio Edit — Sebastian Ingrosso, Alesso, Ryan Tedder (7); Silver Scrapes (As Featured In League of Legends Season 2 World Championship) — Danny McCarthy (7); Take Me Away (Into The Night) - Radio Edit — 4 Strings (6); Sun & Moon - Original Mix — Above & Beyond, Richard Bedford (6); Atrocious - Kasparov RMX — Alpha², Wildstylez (6); Atrocious - Original Mix — Alpha², Wildstylez (6).
 
@@ -528,20 +515,20 @@ Mediana de 132 BPM em 3.322 gravações.
 
 - **Mais antiga:** O Mar — Dorival Caymmi (1957)
 - **Mais recente:** VEM DE BOCA (BEAT MAGRÃO) — DJ GUILHERME DUARTE, MC GW, Mc Magrinho (10/12/2026)
-- **Ano mais presente:** 2010, com 250 gravações; ano mediano 2013
+- **Ano mais presente:** 2010, com 247 gravações; ano mediano 2013
 - **Mais longa:** Reggae Hits Collection - Continuous Mix — Barrington Levy, Dennis Brown, John Holt e mais 15 (45:26)
 - **Mais curta:** The Prophecy — Pentakill (0:47)
-- **Duração média:** 4:14 por gravação; mediana 3:50
-- **Versões alternativas:** Extended/Original Mix: 251, Remix: 247, Radio Edit: 110, Remaster: 31, Live/Ao vivo: 19, Slowed/Reverb: 5, Sped up: 5, Bootleg: 1
-- **Explícitas:** 499 gravações (15,0%) têm selo de conteúdo explícito
+- **Duração média:** 4:15 por gravação; mediana 3:50
+- **Versões alternativas:** Extended/Original Mix: 250, Remix: 245, Radio Edit: 110, Remaster: 31, Live/Ao vivo: 19, Slowed/Reverb: 5, Sped up: 5, Bootleg: 1
+- **Explícitas:** 481 gravações (14,9%) têm selo de conteúdo explícito
 - **Outros alfabetos:** 29 gravações com título ou artista em cirílico, japonês, coreano, chinês ou árabe
-- **Fora do Spotify:** 787 linhas do inventário sem gravação ativa: 367 só no YouTube, 155 só em arquivos/web, 77 só no HD, 121 sem fonte e 67 no Spotify mas fora das playlists
-- **Antes e depois da revisão:** 52 playlists e 7.785 posições antes de 17/12/2026; hoje 99 playlists e 12.791 posições
+- **Fora do Spotify:** 871 linhas do inventário sem gravação ativa: 443 só no YouTube, 155 só em arquivos/web, 82 só no HD, 121 sem fonte e 70 no Spotify mas fora das playlists
+- **Antes e depois da revisão:** 52 playlists e 7.785 posições antes de 17/12/2026; hoje 99 playlists e 12.417 posições
 
 ## Metodologia e ressalvas
 
 - Músicas únicas: as 3.744 linhas do inventário revisado, deduplicadas por artista principal e título normalizados (sem acento nem caixa; remix e bootleg continuam separados), mais 39 gravações do catálogo sem linha correspondente. Vídeos sem título contam pelo ID.
-- Gêneros, subgêneros e climas vêm do catálogo final por URI (3.322 gravações). Para as 787 de fora do Spotify, o app estima só o gênero amplo pela classificação antiga. Rótulos e playlists são contagens diferentes: há 25 gêneros, 292 subgêneros e 54 climas como rótulo, e 19, 56 e 22 playlists nas pastas auditadas.
+- Gêneros, subgêneros e climas vêm do catálogo final por URI (3.231 gravações). Para as 871 de fora do Spotify, o app estima só o gênero amplo pela classificação antiga. Rótulos e playlists são contagens diferentes: há 25 gêneros, 279 subgêneros e 54 climas como rótulo, e 19, 56 e 22 playlists nas pastas auditadas.
 - Durações e datas de lançamento vêm da página pública de cada faixa no Spotify. A data é a do lançamento daquela gravação, que pode ser uma coletânea ou remasterização.
 - Posições contam cada aparição numa playlist; gravações contam cada URI uma vez; músicas juntam versões da mesma obra. Os três números não se somam.
 - Quando chegar o histórico ampliado de streams do Spotify, dá para trocar “quanto existe” por “quanto foi ouvido” em cada gênero, subgênero e clima.

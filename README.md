@@ -1,4 +1,4 @@
-# Acervo · Mreaggle
+# Organizefy · Mreaggle
 
 App estático (GitHub Pages) que mostra o acervo musical do Mreaggle como um app de música: feed inicial, playlists por pasta (Gênero, Subgênero, Humor, Especiais), busca, biblioteca, a guia **Faixas** (lista, tabela ou grade, com filtros, ordenação e agrupamento) e **Estatísticas**. O player do rodapé simula a reprodução aleatória, sem áudio. Tocar numa música abre a origem (Spotify, YouTube ou arquivo) numa nova guia e mostra o card de detalhes, com o botão que gera o card para stories.
 

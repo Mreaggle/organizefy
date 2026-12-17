@@ -87,7 +87,7 @@ def generated_art(key, title, artist, genre):
     """Arte gerada (último recurso, quando não há imagem real relacionada)."""
     name = 'gen-' + hashlib.sha1(f'{title}|{artist}|{genre}'.encode()).hexdigest()[:16]
     out = IMG / f'{name}.webp'
-    c1, c2 = GENRE_HUES.get(genre, ('#ff6a3d', '#241a3a'))
+    c1, c2 = GENRE_HUES.get(genre, ('#1ed760', '#0f2a1a'))
     if not out.exists():
         S = SIZE * 2
         im = Image.new('RGB', (S, S), c2)
@@ -236,6 +236,7 @@ def main():
 
     # ---------- linhas fora do Spotify
     for r in off_rows:
+        if str(r[7] or '').startswith('Match incorreto'): continue  # duplicada de outra linha de origem
         num = str(r[0])
         res = off_res.get(num, {})
         sp_flag, yt_flag, hd_flag, ar_flag = (yes(x) for x in r[13:17])
