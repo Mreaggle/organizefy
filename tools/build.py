@@ -323,8 +323,7 @@ def main():
 
     artists_uris = {u for t in tracks for u in t.pop('_artists', [])}
     clean = [{k: v for k, v in t.items() if v not in (None, '', [])} for t in tracks]
-    out = dict(gerado=data['data'], playlists=playlists, tracks=clean,
-               likedCount=len(liked), likedOrder=[uri_index[u] for u in data['curtidas'] if u in uri_index])
+    out = dict(gerado=data['data'], playlists=playlists, tracks=clean)
     (DATA / 'acervo.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
     print('faixas', len(clean), 'playlists', len(playlists), 'imagens', len(list(IMG.glob('*.webp'))))
     stats(data, rows, tracks=clean, playlists=playlists, faixas=faixas, n_artist_uris=len(artists_uris))

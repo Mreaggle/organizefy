@@ -44,7 +44,7 @@ O gerador confere as URIs e a sequência de cada playlist de `Acervo-final.json`
 
 ### Conferência de 18/12/2026
 
-O lote 13 acrescentou 11 curtidas e incorporou ao catálogo outras 3 músicas que já estavam em Metal. As 99 playlists somam 12.482 posições. [Curtidas no Spotify](https://mreaggle.com/organizefy/#/liked/spotify) segue a ordem da biblioteca no retrato da conta. Foram conferidas 1.482 curtidas, das quais 1.481 têm a mesma URI nas playlists. Uma segunda edição de Paparazzi ficou só nas curtidas para evitar repetir a gravação nas listas. A coleção anterior, com o acervo inteiro por gênero, continua disponível.
+O lote 13 acrescentou 11 curtidas e incorporou ao catálogo outras 3 músicas que já estavam em Metal. As 99 playlists somam 12.482 posições. **Músicas curtidas** reúne todo o acervo por gênero, inclusive YouTube, arquivos e HD. Atualizações da biblioteca devem manter essa organização e omitir a ordem das curtidas no aplicativo. Foram conferidas 1.482 curtidas, das quais 1.481 têm a mesma URI nas playlists. Uma segunda edição de Paparazzi ficou só nas curtidas para evitar repetir a gravação nas listas.
 
 - São 14 arquivos de áudio e vídeo, de 28/02/2018 a 17/12/2026. Em 2022, só há registros em janeiro e fevereiro. As datas seguem o término em São Paulo, com as regras de horário de verão da época.
 - Das 52.456 linhas, foram descontadas 881 cópias integrais e 484 registros sem tempo. Os 144.219 minutos somam o tempo informado, inclusive podcasts e sessões privadas. Reproduções sobrepostas e transições podem elevar a soma acima do tempo corrido.

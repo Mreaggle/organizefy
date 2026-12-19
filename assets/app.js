@@ -87,7 +87,6 @@ async function load() {
   IDX.likedSec = [...secs.entries()].sort((a, b) => (a[0] === 'Sem gênero') - (b[0] === 'Sem gênero') || coll.compare(a[0], b[0]))
     .map(([g, ts]) => [g, ts.sort((x, y) => (!x.a) - (!y.a) || coll.compare(x.a || '', y.a || '') || coll.compare(x.t || '', y.t || '')).map((t) => t.id)]);
   IDX.liked = IDX.likedSec.flatMap(([, ids]) => ids);
-  IDX.saved = D.likedOrder || T.filter(t => t.lk).map(t => t.id);
   IDX.off = T.filter((t) => t.x).map((t) => t.id);
   const group = (fn) => { const m = new Map(); T.forEach((t) => { const k = fn(t); if (!k) return; if (!m.has(k)) m.set(k, []); m.get(k).push(t.id); }); return m; };
   IDX.g = group((t) => t.g); IDX.s = group((t) => t.s); IDX.h = group((t) => t.h);
@@ -208,7 +207,6 @@ function home() {
   if (f === 'Tudo') {
     const popular = D.tracks.filter(t => historyOf(t, 'all')?.plays)
       .sort((a,b) => historyOf(b,'all').plays-historyOf(a,'all').plays || historyOf(b,'all').ms-historyOf(a,'all').ms);
-    sections.push(shelf('Curtidas recentes', 'Do Spotify para o acervo, da mais recente à mais antiga', '#/liked/spotify', IDX.saved.slice(0,12).map(i => tileTrack(T(i)))));
     sections.push(shelf('Mais ouvidas do acervo', 'Histórico do Spotify desde 2018 · Mostrar tudo inclui faixas de fora das playlists', '#/stats/all/tops/songs', popular.slice(0,12).map(tileTrack)));
   }
   if (show('Humor')) sections.push(shelf('Para cada humor', 'Sensação ou ocasião, com os gêneros que sustentam o clima', '#/library/Humor', byF('Humor').map(tilePl)));
@@ -282,7 +280,6 @@ function ctxIds(ctx) {
   const [k, ...r] = ctx.split(':'); const v = r.join(':');
   if (k === 'p') return IDX.byPl[v]?.t || [];
   if (k === 'liked') return IDX.liked;
-  if (k === 'saved') return IDX.saved;
   if (k === 'all') return D.tracks.map((t) => t.id);
   if (k === 'off') return v ? IDX.off.filter((i) => T(i).o === v) : IDX.off;
   if (k === 'list') return v.split(',').map(Number);
@@ -295,17 +292,8 @@ function playlistView(id) {
   collection({ kind: `Playlist · ${p.f}`, title: p.n, desc: p.d, art: plArt(p), color: p.c, ids: p.t, ctx: `p:${p.id}`, prev: p.ant,
     meta: p.pub ? 'pública' : '', extra: `<a class="btn ghost" href="${url}" target="_blank" rel="noopener">${ic('external')}Abrir no Spotify</a>` });
 }
-function likedView(mode) {
-  if (mode === 'spotify') {
-    const count = D.likedCount || IDX.saved.length;
-    const note = count === IDX.saved.length ? '' : ' Abaixo, apenas as edições presentes nas playlists do acervo, sem repetir uma música por causa de outra edição nas curtidas.';
-    return collection({ kind: 'Spotify', title: 'Curtidas no Spotify',
-      desc: `${nf(count)} curtidas na conta em ${listenDate(D.gerado)}, da mais recente à mais antiga.${note}`,
-      art: '<img src="assets/liked.svg" alt="">', color: '#5038a0', ids: IDX.saved, ctx: 'saved',
-      extra: '<a class="btn ghost" href="#/liked">Acervo por gênero</a>' });
-  }
+function likedView() {
   collection({ kind: 'Coleção', title: 'Músicas curtidas', desc: 'Todo o catálogo, do Spotify ao YouTube, arquivos e HD, separado por gênero.', art: '<img src="assets/liked.svg" alt="">', color: '#5038a0', ids: IDX.liked, ctx: 'liked',
-    extra: '<a class="btn ghost" href="#/liked/spotify">Curtidas no Spotify</a>',
     meta: `${nf(IDX.likedSec.length)} gêneros`, sections: IDX.likedSec });
 }
 const LABEL_KIND = { g: 'Gênero do catálogo', s: 'Subgênero do catálogo', h: 'Clima (humor) do catálogo' };
