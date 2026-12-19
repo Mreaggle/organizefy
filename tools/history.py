@@ -16,6 +16,11 @@ from common import SITE, final
 ZONE = ZoneInfo("America/Sao_Paulo")
 DATA = SITE / "data"
 MINUTE = 60_000
+# Gravações retiradas a pedido do dono do acervo: não entram em nenhum número nem na planilha.
+EXCLUDED = {
+    "01JcpKgIvI4FF9HSearxjy",  # Montagem Pega no Cipo
+    "4HoKE4LH3JvLqLCHi0u32I",  # Montagem Vem Com a Boca
+}
 
 
 @dataclass
@@ -71,6 +76,8 @@ def read_zip(path):
                 continue
             files += 1
             for x in json.loads(z.read(name)):
+                if (x["spotify_track_uri"] or "").removeprefix("spotify:track:") in EXCLUDED:
+                    continue
                 count += 1
                 # Apenas cópias integrais. O ano do nome do arquivo não é confiável.
                 key = tuple(sorted(x.items()))
