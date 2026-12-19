@@ -1,4 +1,4 @@
-/* Organizefy · Mreaggle — app estático (sem build). Dados em data/acervo.json e data/stats.json. */
+/* Organizefy · Mreaggle — app estático (sem build). Dados estáticos e histórico agregado em data/. */
 (() => {
 'use strict';
 
@@ -60,6 +60,7 @@ const ORIGINS = {
 const FOLDERS = ['Gênero', 'Subgênero', 'Humor', 'Especiais'];
 
 let D = null;      // dados
+let streams, report;
 let STATS = null;  // estatísticas
 const IDX = {};    // índices derivados
 
@@ -70,8 +71,11 @@ function toast(msg) {
 
 // ---------------------------------------------------------------- dados
 async function load() {
-  const res = await fetch('data/acervo.json', { cache: 'no-cache' });
-  D = await res.json();
+  [D, streams] = await Promise.all(['acervo','streams'].map(async name => {
+    const res = await fetch(`data/${name}.json`, { cache: 'no-cache' });
+    if (!res.ok) throw Error(name);
+    return res.json();
+  }));
   const T = D.tracks;
   T.forEach((t, i) => { t.id = i; t.pl = []; t.key = norm(`${t.t} ${t.a} ${t.al || ''} ${t.g || ''} ${t.s || ''} ${t.h || ''}`); });
   D.playlists.forEach((p, pi) => { p.idx = pi; p.dur = 0; new Set(p.t).forEach((ti) => T[ti].pl.push(pi)); p.t.forEach((ti) => { p.dur += T[ti].d || 0; }); });
@@ -200,6 +204,11 @@ function home() {
   if (f === 'Tudo') {
     sections.push(`<div class="hero-card" style="--hc:${feat.c || '#3a2a5a'}"><img src="${esc(img(feat))}" alt=""><div><div class="k">Do acervo, ao acaso</div><h3>${esc(feat.t)}</h3><p>${esc(feat.a)}${feat.r ? ` · ${year(feat)}` : ''}${feat.g ? ` · ${esc(feat.g)}` : ''}</p><div class="chips">${feat.s ? `<a class="chip" href="#/s/${enc(feat.s)}">${esc(feat.s)}</a>` : ''}${feat.h ? `<a class="chip" href="#/h/${enc(feat.h)}">${esc(feat.h)}</a>` : ''}</div><button class="btn primary" data-track="${feat.id}">${ic('play')}Tocar e abrir</button> <button class="btn ghost" data-info="${feat.id}">Detalhes</button></div></div>`);
   }
+  if (f === 'Tudo') {
+    const popular = D.tracks.filter(t => historyOf(t, 'all')?.plays)
+      .sort((a,b) => historyOf(b,'all').plays-historyOf(a,'all').plays || historyOf(b,'all').ms-historyOf(a,'all').ms);
+    sections.push(shelf('Mais ouvidas do acervo', 'Histórico do Spotify desde 2018 · Mostrar tudo inclui faixas de fora das playlists', '#/stats/all/tops/songs', popular.slice(0,12).map(tileTrack)));
+  }
   if (show('Humor')) sections.push(shelf('Para cada humor', 'Sensação ou ocasião, com os gêneros que sustentam o clima', '#/library/Humor', byF('Humor').map(tilePl)));
   if (show('Gênero')) sections.push(shelf('Gêneros', 'Famílias musicais inteiras', '#/library/Gênero', byF('Gênero').map(tilePl)));
   if (f === 'Tudo') sections.push(shelf('Redescubra', 'Doze títulos sorteados agora. Toque para abrir na origem.', '#/tracks', pick(IDX.playable, 12).map((i) => tileTrack(T(i)))));
@@ -224,10 +233,14 @@ function home() {
 // ---------------------------------------------------------------- coleções
 function collection({ kind, title, desc, meta, art, color, ids, ctx, extra = '', round = false, prev = '', sections = null }) {
   const dur = ids.reduce((s, i) => s + (T(i).d || 0), 0);
+  const heard = [...new Set(ids)].map(i => historyOf(T(i),'all')).filter(Boolean);
+  const plays = heard.reduce((a,v) => a+v.plays,0);
+  const playedMs = heard.reduce((a,v) => a+v.ms,0);
   view().innerHTML = `<div class="coll-head${round ? ' round' : ''}" style="--hc:${color || '#4a4a55'}">
       <div class="art">${art}</div>
       <div><div class="k">${esc(kind)}</div><h1>${esc(title)}</h1>${desc ? `<p>${esc(desc)}</p>` : ''}${prev ? `<div class="prev-name">Antes: ${esc(prev)}</div>` : ''}
-      <div class="meta"><b>Mreaggle</b> · ${nf(ids.length)} músicas${dur ? `, ${hours(dur)}` : ''}${meta ? ` · ${meta}` : ''}</div></div>
+      <div class="meta"><b>Mreaggle</b> · ${nf(ids.length)} músicas${dur ? `, ${hours(dur)}` : ''}${meta ? ` · ${meta}` : ''}</div>
+      ${plays ? `<p class="coll-history">Histórico das faixas desde 2018 · ${nf(plays)} escutas · ${listenTime(playedMs)} · ${nf(heard.filter(v=>v.plays).length)} gravações ouvidas</p>` : ''}</div>
     </div>
     <div class="coll-actions" style="--hc:${color || '#4a4a55'}"><button class="big-play" data-play-ctx="${esc(ctx)}" aria-label="Tocar">${ic('play')}</button><button class="icon-btn" data-shuffle-ctx="${esc(ctx)}" aria-label="Tocar em ordem aleatória">${ic('shuffle')}</button>${extra}</div>
     ${sections ? `<div class="sec-bar"><nav class="sec-jump chips scroll" aria-label="Ir para o gênero">${sections.map(([g, s], k) => `<button class="chip" data-sec="${k}">${esc(g)} <small>${nf(s.length)}</small></button>`).join('')}</nav><button class="btn ghost sec-all" data-secall aria-pressed="false">Recolher todos</button></div>` : ''}
@@ -373,7 +386,12 @@ function sideList() {
 }
 
 // ---------------------------------------------------------------- faixas (explorador)
-const EX_DEFAULT = { q: '', view: 'list', sort: 'acervo', dir: 1, group: 'none', o: '', src: '', g: '', s: '', h: '', dec: '', pl: '', lk: '', collapsed: [] };
+const historyOf = (t,key=EX.period) => !t.x && streams[key]?.[t.sp] || null;
+const listenDate = v => v ? v.split('-').reverse().join('/') : '—';
+const listenTime = ms => ms && ms < 30000 ? '<1 min' : nf(Math.round(ms/60000))+' min';
+const periodName = k => k==='all' ? 'Desde 2018' : k==='wrapped' ? 'Até 15/11/2026' : k;
+const periodOptions = () => ['all',...Object.keys(streams).filter(k=>/^\d{4}$/.test(k)).reverse(),...(streams.wrapped?['wrapped']:[])];
+const EX_DEFAULT = { q: '', period:'all', heard:'', view: 'list', sort: 'acervo', dir: 1, group: 'none', o: '', src: '', g: '', s: '', h: '', dec: '', pl: '', lk: '', collapsed: [] };
 let EX = { ...EX_DEFAULT, ...JSON.parse(localStorage.getItem('acervo:ex') || '{}') };
 const saveEx = () => localStorage.setItem('acervo:ex', JSON.stringify({ ...EX, collapsed: [] }));
 const SORTS = {
@@ -384,6 +402,12 @@ const SORTS = {
   r: ['Lançamento', (t) => t.r || ''],
   d: ['Duração', (t) => t.d ?? -1],
   bpm: ['BPM', (t) => t.bpm ?? -1],
+  plays: ['Escutas', t => historyOf(t)?.plays ?? (t.x?-1:0)],
+  ms: ['Tempo ouvido', t => historyOf(t)?.ms ?? (t.x?-1:0)],
+  days: ['Dias ouvidos', t => historyOf(t)?.days ?? (t.x?-1:0)],
+  first: ['Primeira escuta', t => historyOf(t)?.first || ''],
+  last: ['Última escuta', t => historyOf(t)?.last || ''],
+  skips: ['Pulos', t => historyOf(t)?.skips ?? (t.x?-1:0)],
   pl: ['Nº de playlists', (t) => t.pl.length],
   g: ['Gênero', (t) => norm(t.g)],
   s: ['Subgênero', (t) => norm(t.s)],
@@ -403,6 +427,7 @@ const GROUPS = {
   src: ['Fonte para abrir', (t) => [srcKey(t)]],
   pl: ['Playlist', (t) => (t.pl.length ? t.pl.map((i) => D.playlists[i].n) : ['Em nenhuma playlist'])],
   f: ['Pasta', (t) => (t.pl.length ? [...new Set(t.pl.map((i) => D.playlists[i].f))] : ['Fora das playlists'])],
+  heard: ['Histórico', t => [t.x?'Fora das playlists':historyOf(t)?.plays?'Com escuta':'Sem escuta']],
   lk: ['Curtida', (t) => [t.lk ? 'Curtidas' : 'Não curtidas']],
 };
 function exFiltered() {
@@ -412,6 +437,7 @@ function exFiltered() {
     && (!EX.g || t.g === EX.g) && (!EX.s || t.s === EX.s) && (!EX.h || t.h === EX.h)
     && (!EX.dec || (decade(t) || 'Sem data') === EX.dec)
     && (!EX.pl || (EX.pl === '-' ? !t.pl.length : t.pl.includes(+EX.pl)))
+    && (!EX.heard || (!t.x && (EX.heard==='sim' ? historyOf(t)?.plays : !historyOf(t)?.plays)))
     && (!EX.lk || (EX.lk === 'sim' ? t.lk : !t.lk)));
 }
 function exSorted(list) {
@@ -422,13 +448,15 @@ function exSorted(list) {
 function opt(v, label, cur) { return `<option value="${esc(v)}"${String(v) === String(cur) ? ' selected' : ''}>${esc(label)}</option>`; }
 function selectBox(name, label, options, cur) { return `<label class="sel"><span>${label}</span><select data-ex="${name}">${options.map(([v, l]) => opt(v, l, cur)).join('')}</select></label>`; }
 function explorer(arg) {
-  if (arg) { const p = new URLSearchParams(arg); for (const [k, v] of p) if (k in EX_DEFAULT) EX[k] = k === 'dir' ? +v : v; }
+  if (arg) { EX = {...EX_DEFAULT}; const p = new URLSearchParams(arg); for (const [k, v] of p) if (k in EX_DEFAULT) EX[k] = k === 'dir' ? +v : v; }
+  if (!Object.hasOwn(streams,EX.period)) EX.period='all';
   const keysSorted = (m) => [...m.keys()].sort((a, b) => a.localeCompare(b, 'pt-BR'));
   const subOpts = EX.g ? keysSorted(new Map([...IDX.s.entries()].filter(([, ids]) => ids.some((i) => T(i).g === EX.g)))) : keysSorted(IDX.s);
-  view().innerHTML = `<div class="ex-top"><h1>Faixas</h1><p class="ex-sub">Todos os títulos do acervo, dentro e fora do Spotify. Filtre, ordene, agrupe e troque a visualização.</p></div>
+  view().innerHTML = `<div class="ex-top"><h1>Faixas</h1><p class="ex-sub">A tabela cruza as playlists atuais com o histórico do Spotify. Uma escuta exige mais de 30 s. Traço indica dado indisponível.</p></div>
     <div class="ex-bar">
       <label class="search-box">${ic('search')}<input id="exq" type="search" placeholder="Filtrar por título, artista, álbum ou rótulo" value="${esc(EX.q)}" autocomplete="off"></label>
       <div class="ex-ctrls"><div class="seg" role="group" aria-label="Visualização">${[['list', 'Lista', 'list'], ['table', 'Tabela', 'table'], ['grid', 'Grade', 'grid']].map(([v, l, i]) => `<button data-exview="${v}" class="${EX.view === v ? 'on' : ''}">${ic(i)}<span>${l}</span></button>`).join('')}</div>
+      ${selectBox('period','Histórico',periodOptions().map(k=>[k,periodName(k)]),EX.period)}
       ${selectBox('sort', 'Ordenar', Object.entries(SORTS).map(([k, [l]]) => [k, l]), EX.sort)}
       <button class="chip" data-exdir title="Inverter ordem">${EX.dir === 1 ? '↑ Crescente' : '↓ Decrescente'}</button>
       ${selectBox('group', 'Agrupar', Object.entries(GROUPS).map(([k, [l]]) => [k, l]), EX.group)}
@@ -442,6 +470,7 @@ function explorer(arg) {
       ${selectBox('h', 'Humor', [['', 'Todos'], ...keysSorted(IDX.h).map((x) => [x, x])], EX.h)}
       ${selectBox('dec', 'Década', [['', 'Todas'], ...keysSorted(IDX.d).map((x) => [x, x]), ['Sem data', 'Sem data']], EX.dec)}
       ${selectBox('pl', 'Playlist', [['', 'Todas'], ['-', 'Em nenhuma playlist'], ...D.playlists.map((p) => [p.idx, p.n])], EX.pl)}
+      ${selectBox('heard','Escutas',[['','Todas'],['sim','Com escuta'],['zero','Sem escuta']],EX.heard)}
       ${selectBox('lk', 'Curtidas', [['', 'Todas'], ['sim', 'Só curtidas'], ['nao', 'Não curtidas']], EX.lk)}
     </div>
     <div class="active-filters" id="exActive"></div>
@@ -452,17 +481,19 @@ function explorer(arg) {
   renderExplorer();
   $('#topTitle').textContent = 'Faixas';
 }
-function exActiveCount() { return ['o', 'src', 'g', 's', 'h', 'dec', 'pl', 'lk'].filter((k) => EX[k]).length; }
+function exActiveCount() { return ['o', 'src', 'g', 's', 'h', 'dec', 'pl', 'lk', 'heard'].filter((k) => EX[k]).length; }
 let exFOpen = null;
 function exFiltersOpen() { if (exFOpen === null) exFOpen = matchMedia('(min-width: 861px)').matches; return exFOpen; }
 function renderExplorer() {
   const fb = $('[data-exfilters]'); if (fb) fb.textContent = `Filtros${exActiveCount() ? ` (${exActiveCount()})` : ''}`;
   const list = exSorted(exFiltered());
-  const labels = { o: 'Origem', src: 'Abre em', g: 'Gênero', s: 'Subgênero', h: 'Humor', dec: 'Década', pl: 'Playlist', lk: 'Curtidas', q: 'Texto' };
-  const act = Object.keys(labels).filter((k) => EX[k]).map((k) => { let v = EX[k]; if (k === 'o') v = ORIGINS[v]?.label; if (k === 'pl') v = v === '-' ? 'nenhuma' : D.playlists[+v]?.n; if (k === 'lk') v = v === 'sim' ? 'só curtidas' : 'não curtidas'; return `<button class="chip" data-exclear="${k}">${labels[k]}: ${esc(v)}</button>`; });
+  const labels = { o: 'Origem', src: 'Abre em', g: 'Gênero', s: 'Subgênero', h: 'Humor', dec: 'Década', pl: 'Playlist', lk: 'Curtidas', heard:'Histórico', q: 'Texto' };
+  const act = Object.keys(labels).filter((k) => EX[k]).map((k) => { let v = EX[k]; if (k === 'o') v = ORIGINS[v]?.label; if (k === 'pl') v = v === '-' ? 'nenhuma' : D.playlists[+v]?.n; if (k === 'heard') v = v === 'sim' ? 'com escuta' : 'sem escuta'; if (k === 'lk') v = v === 'sim' ? 'só curtidas' : 'não curtidas'; return `<button class="chip" data-exclear="${k}">${labels[k]}: ${esc(v)}</button>`; });
   $('#exActive').innerHTML = act.length ? act.join('') + '<button class="chip" data-exclear="*">Limpar tudo</button>' : '';
   const dur = list.reduce((s, t) => s + (t.d || 0), 0);
-  $('#exCount').textContent = `${nf(list.length)} títulos · ${hours(dur)} com duração conhecida`;
+  const plays = list.reduce((n,t)=> n + (historyOf(t)?.plays||0),0);
+  const ms = list.reduce((n,t)=> n + (historyOf(t)?.ms||0),0);
+  $('#exCount').textContent = `${nf(list.length)} títulos · ${hours(dur)} de catálogo · ${nf(plays)} escutas · ${listenTime(ms)} ouvidos`;
   const out = $('#exOut');
   // linhas planas: cabeçalhos de grupo + faixas
   let rows = [];
@@ -481,11 +512,16 @@ function renderExplorer() {
   const head = (r) => `<div class="group-head${r.col ? ' collapsed' : ''}" data-exgroup="${esc(r.head)}"><span class="chev">${ic('down')}</span><b>${esc(r.head)}</b><small>${nf(r.n)} · ${(r.share * 100).toLocaleString('pt-BR', { maximumFractionDigits: 1 })}%</small><span class="bar"><span style="width:${(r.pct * 100).toFixed(1)}%"></span></span></div>`;
   let num = 0;
   if (EX.view === 'table') {
-    const cols = [['', ''], ['t', 'Título'], ['a', 'Artista'], ['al', 'Álbum'], ['r', 'Lançamento'], ['d', 'Duração'], ['bpm', 'BPM'], ['g', 'Gênero'], ['s', 'Subgênero'], ['h', 'Humor'], ['pl', 'Playlists'], ['', 'Origem'], ['', 'Abre em']];
+    const cols = [['', ''], ['t', 'Título'], ['a', 'Artista'], ['plays','Escutas'], ['ms','Tempo ouvido'], ['days','Dias'], ['first','Primeira escuta'], ['last','Última escuta'], ['skips','Pulos'], ['al', 'Álbum'], ['r', 'Lançamento'], ['d', 'Duração'], ['bpm', 'BPM'], ['g', 'Gênero'], ['s', 'Subgênero'], ['h', 'Humor'], ['pl', 'Playlists'], ['', 'Origem'], ['', 'Abre em']];
     out.innerHTML = `<div class="tbl-wrap"><table class="tbl"><thead><tr>${cols.map(([k, l]) => `<th${k ? ` data-exsort="${k}"` : ''} class="${EX.sort === k ? 'sorted' : ''}">${l}${EX.sort === k ? (EX.dir === 1 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead><tbody id="exBody"></tbody></table></div>`;
+    const streamCells = t => {
+      const v = historyOf(t);
+      const values = t.x ? Array(6).fill('—') : [nf(v?.plays||0),listenTime(v?.ms||0),nf(v?.days||0),listenDate(v?.first),listenDate(v?.last),nf(v?.skips||0)];
+      return values.map(x=>`<td class="num">${esc(x)}</td>`).join('');
+    };
     const body = $('#exBody');
     const io = progressive(body, rows, (r) => r.head ? `<tr><td colspan="${cols.length}" style="padding:0">${head(r)}</td></tr>`
-      : `<tr class="r" data-track="${r.t.id}" data-ctx="${ctx}"><td><img src="${esc(img(r.t))}" alt="" loading="lazy"></td><td title="${esc(r.t.t)}"><b>${esc(r.t.t)}</b></td><td>${esc(r.t.a || '—')}</td><td>${esc(r.t.al || '—')}</td><td class="num">${fdate(r.t.r)}</td><td class="num">${mmss(r.t.d)}</td><td class="num">${r.t.bpm ? Math.round(r.t.bpm) : '—'}</td><td>${esc(r.t.g || '—')}</td><td>${esc(r.t.s || '—')}</td><td>${esc(r.t.h || '—')}</td><td class="num">${r.t.pl.length}</td><td>${esc(ORIGINS[r.t.o]?.short || '—')}</td><td>${srcBadge(r.t)}</td></tr>`, 150);
+      : `<tr class="r" data-track="${r.t.id}" data-ctx="${ctx}"><td><img src="${esc(img(r.t))}" alt="" loading="lazy"></td><td title="${esc(r.t.t)}"><b>${esc(r.t.t)}</b></td><td>${esc(r.t.a || '—')}</td>${streamCells(r.t)}<td>${esc(r.t.al || '—')}</td><td class="num">${fdate(r.t.r)}</td><td class="num">${mmss(r.t.d)}</td><td class="num">${r.t.bpm ? Math.round(r.t.bpm) : '—'}</td><td>${esc(r.t.g || '—')}</td><td>${esc(r.t.s || '—')}</td><td>${esc(r.t.h || '—')}</td><td class="num">${r.t.pl.length}</td><td>${esc(ORIGINS[r.t.o]?.short || '—')}</td><td>${srcBadge(r.t)}</td></tr>`, 150);
     cleanup.push(() => io.disconnect());
   } else if (EX.view === 'grid') {
     out.innerHTML = '<div class="grid-cards" id="exBody"></div>';
@@ -501,9 +537,12 @@ function renderExplorer() {
 }
 
 // ---------------------------------------------------------------- estatísticas
-async function stats() {
-  view().innerHTML = '<div class="st-top"><h1>Estatísticas</h1><p>Carregando…</p></div>';
+function stats(arg) {
   $('#topTitle').textContent = 'Estatísticas';
+  report ||= window.listeningReport({D, streams, esc, nf, enc, ic, view, toast, catalogHTML});
+  return report(arg);
+}
+async function catalogHTML() {
   if (!STATS) STATS = await (await fetch('data/stats.json', { cache: 'no-cache' })).json();
   const S = STATS;
   const pct = (v, t) => `${(100 * v / t).toLocaleString('pt-BR', { maximumFractionDigits: 1 })}%`;
@@ -520,7 +559,7 @@ async function stats() {
   const cov = S.coverage;
   const covTotal = cov.reduce((s, x) => s + x.v, 0);
   const vb = (items, key = 'v') => { const max = Math.max(...items.map((x) => x[key]), 1); return `<div class="vbars">${items.map((x) => `<div class="vb" data-tip="<b>${esc(x.k)}</b><br>${nf(x[key])} títulos"><em style="bottom:calc(${(100 * x[key] / max).toFixed(1)}% + 4px)">${nf(x[key])}</em><span style="height:${(100 * x[key] / max).toFixed(1)}%"></span></div>`).join('')}</div><div class="vlabels">${items.map((x) => `<span>${esc(x.k)}</span>`).join('')}</div>`; };
-  view().innerHTML = `<div class="st-top"><h1>Estatísticas</h1><p>${esc(S.intro)}</p></div>
+  return `<p class="rec-caption">${esc(S.intro)}</p>
     <div class="kpis">${S.kpis.map((k) => `<div class="kpi"><small>${esc(k.label)}</small><b>${esc(k.value)}</b>${k.note ? `<span>${esc(k.note)}</span>` : ''}</div>`).join('')}</div>
     <section class="panel"><h2>Onde cada música existe</h2><p class="sub">${esc(S.coverageNote)}</p>
       <div class="seg-bar">${cov.map((x) => `<span style="flex:${x.v};background:${ORIGINS[x.code].color}" data-tip="<b>${esc(ORIGINS[x.code].label)}</b><br>${nf(x.v)} músicas · ${pct(x.v, covTotal)}">${x.v / covTotal > 0.07 ? pct(x.v, covTotal) : ''}</span>`).join('')}</div>
@@ -574,7 +613,12 @@ function detail(i) {
     ['Gênero', t.g ? `${t.g}${t.e ? ' (estimado)' : ''}` : '—'], ['Subgênero', t.s || '—'], ['Humor', t.h || '—'],
     ['Onde existe', where], ['Curtida no Spotify', t.lk ? 'Sim' : 'Não'], ['Em playlists', nf(t.pl.length)],
   ];
-  sheet(`<div class="d-hero" style="--dc:${t.c || '#3a3a44'}">
+  const v = historyOf(t,'all');
+  const years = periodOptions().filter(k=>/^\d{4}$/.test(k) && historyOf(t,k)?.plays);
+  const listening = t.x ? '' : `<div class="d-sec"><h4>Histórico do Spotify · desde 2018</h4>
+      ${v ? `<p class="rec-caption">${nf(v.plays)} escutas acima de 30 s · ${esc(listenTime(v.ms))} · ${v.days} dias · ${v.skips} pulos${v.first?`<br>Primeira em ${listenDate(v.first)} · Última em ${listenDate(v.last)}`:''}</p>
+      <div class="chips small">${years.reverse().map(y=>`<a class="chip" href="#/stats/${y}/resumo" data-close>${y} · ${historyOf(t,y).plays}×</a>`).join('')}</div>`:'<p class="rec-caption">Sem reprodução identificada por URI fora do modo privado.</p>'}</div>`;
+  sheet(`<div class="d-hero"  style="--dc:${t.c || '#3a3a44'}">
       <div class="d-art"><img src="${esc(big)}" alt="" onerror="this.onerror=null;this.src='${esc(img(t))}'">${t.im ? `<span class="imgsrc">${esc(t.im)}</span>` : ''}</div>
       <div class="d-main"><div class="k">${t.x ? 'Fora do Spotify' : 'Música'}</div><h2>${esc(t.t)}</h2>
         <div class="artist">${t.a ? `<a href="#/a/${enc(primaryArtist(t.a))}" data-close>${esc(t.a)}</a>` : '—'}</div>
@@ -586,6 +630,7 @@ function detail(i) {
         </div></div></div>
     <div class="d-body">
       <div class="facts">${facts.map(([k, v]) => `<div class="fact"><small>${k}</small><b>${esc(v)}</b></div>`).join('')}</div>
+      ${listening}
       ${L.length > 1 ? `<div class="d-sec"><h4>Outras fontes</h4><div class="d-links">${L.slice(1).map((l) => `<a class="btn ghost" href="${esc(l.url)}" target="_blank" rel="noopener">${ic('external')}${esc(l.label)}</a>`).join('')}</div></div>` : ''}
       ${pls.length ? `<div class="d-sec"><h4>Nas playlists</h4><div class="d-pls">${pls.map((p) => `<a href="#/p/${p.id}" data-close>${p.i ? `<img src="${esc(p.i)}" alt="">` : ''}<span>${esc(p.n)}</span></a>`).join('')}</div></div>` : ''}
       ${t.st ? `<div class="d-sec"><h4>Situação no inventário</h4><div class="d-raw">${esc(t.st)}</div></div>` : ''}
@@ -789,7 +834,7 @@ function bind() {
     if (d.exview) { EX.view = d.exview; saveEx(); document.querySelectorAll('[data-exview]').forEach((b) => b.classList.toggle('on', b.dataset.exview === EX.view)); renderExplorer(); return; }
     if (d.exfilters != null) { exFOpen = !exFiltersOpen(); $('#exFilters').hidden = !exFOpen; el.classList.toggle('on', exFOpen); return; }
     if (d.exdir != null) { EX.dir = -EX.dir; saveEx(); el.textContent = EX.dir === 1 ? '↑ Crescente' : '↓ Decrescente'; renderExplorer(); return; }
-    if (d.exsort) { if (EX.sort === d.exsort) EX.dir = -EX.dir; else { EX.sort = d.exsort; EX.dir = 1; } saveEx(); const s = $('select[data-ex="sort"]'); if (s) s.value = EX.sort; const b = $('[data-exdir]'); if (b) b.textContent = EX.dir === 1 ? '↑ Crescente' : '↓ Decrescente'; renderExplorer(); return; }
+    if (d.exsort) { if (EX.sort === d.exsort) EX.dir = -EX.dir; else { EX.sort = d.exsort; EX.dir = ['plays','ms','days','last','skips'].includes(EX.sort)?-1:1; } saveEx(); const s = $('select[data-ex="sort"]'); if (s) s.value = EX.sort; const b = $('[data-exdir]'); if (b) b.textContent = EX.dir === 1 ? '↑ Crescente' : '↓ Decrescente'; renderExplorer(); return; }
     if (d.exclear) { if (d.exclear === '*') Object.assign(EX, { ...EX_DEFAULT, view: EX.view, sort: EX.sort, dir: EX.dir, group: EX.group }); else EX[d.exclear] = ''; saveEx(); explorer(); paintIcons(view()); return; }
     if (d.exgroup != null) { const k = d.exgroup; EX.collapsed = EX.collapsed.includes(k) ? EX.collapsed.filter((x) => x !== k) : [...EX.collapsed, k]; renderExplorer(); return; }
     if (d.exploreQ != null) { EX = { ...EX_DEFAULT, view: EX.view, q: d.exploreQ }; saveEx(); return; }
@@ -801,11 +846,15 @@ function bind() {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') { if (!$('#sheetWrap').hidden) closeSheet(); else if (!$('#now').hidden) closeNow(); else closeDrawer(); }
     if (e.key === 'Enter' && e.target.matches('.tr[data-track]')) e.target.click();
-    if (e.key === ' ' && !e.target.matches('input,select,textarea,button,a')) { e.preventDefault(); player.toggle(); }
+    if (e.key === ' ' && !e.target.matches('input,select,textarea,button,a,summary')) { e.preventDefault(); player.toggle(); }
   });
   document.addEventListener('change', (e) => {
     const s = e.target.closest('select[data-ex]'); if (!s) return;
-    EX[s.dataset.ex] = s.value; if (s.dataset.ex === 'g') EX.s = ''; if (s.dataset.ex === 'group') EX.collapsed = [];
+    EX[s.dataset.ex] = s.value;
+    if (s.dataset.ex==='sort' && ['plays','ms','days','last','skips'].includes(s.value)) {
+      EX.dir = -1; $('[data-exdir]').textContent = '↓ Decrescente';
+    }
+    if (s.dataset.ex === 'g') EX.s = ''; if (s.dataset.ex === 'group') EX.collapsed = [];
     saveEx(); if (s.dataset.ex === 'g') { explorer(); paintIcons(view()); } else renderExplorer();
   });
   $('#sheetWrap').addEventListener('click', (e) => { if (e.target.id === 'sheetWrap') closeSheet(); });

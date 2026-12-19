@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+
+# Exportações pessoais
+my_spotify_data*.zip
+Streaming_History_*.json
+Organizefy-Streaming-*.xlsx

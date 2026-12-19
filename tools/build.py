@@ -537,7 +537,7 @@ def write_md(S, gen, sub, hum, gen_off, n_songs, cov, n_sp, off, folders, positi
     for f in S['facts']: w(f"- **{f['k']}:** {f['v']}")
     w('\n## Metodologia e ressalvas\n')
     for m in S['method']: w(f'- {m}')
-    w('- Quando chegar o histórico ampliado de streams do Spotify, dá para trocar “quanto existe” por “quanto foi ouvido” em cada gênero, subgênero e clima.')
+    w('- O [histórico de streaming](https://mreaggle.com/organizefy/#/stats) reúne as retrospectivas desde 2018. Em [Cruzamentos](https://mreaggle.com/organizefy/#/stats/all/cruzamentos/s), compare os minutos registrados por subgênero com o número de gravações no catálogo.')
     (ROOT / 'STATS.md').write_text('\n'.join(L) + '\n')
     (SITE / 'STATS.md').write_text('\n'.join(L) + '\n')
     print('STATS.md escrito')

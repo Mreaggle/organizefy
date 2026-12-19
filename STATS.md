@@ -534,4 +534,4 @@ Mediana de 134 BPM em 3.229 gravações.
 - Gêneros, subgêneros e climas vêm do catálogo final por URI (3.237 gravações). Para as 770 de fora do Spotify, o app estima só o gênero amplo pela classificação antiga. Rótulos e playlists são contagens diferentes: há 25 gêneros, 279 subgêneros e 55 climas como rótulo, e 19, 56 e 22 playlists nas pastas auditadas.
 - Durações e datas de lançamento vêm da página pública de cada faixa no Spotify. A data é a do lançamento daquela gravação, que pode ser uma coletânea ou remasterização.
 - Posições contam cada aparição numa playlist; gravações contam cada URI uma vez; músicas juntam versões da mesma obra. Os três números não se somam.
-- Quando chegar o histórico ampliado de streams do Spotify, dá para trocar “quanto existe” por “quanto foi ouvido” em cada gênero, subgênero e clima.
+- O [histórico de streaming](https://mreaggle.com/organizefy/#/stats) reúne as retrospectivas desde 2018. Em [Cruzamentos](https://mreaggle.com/organizefy/#/stats/all/cruzamentos/s), compare os minutos registrados por subgênero com o número de gravações no catálogo.
