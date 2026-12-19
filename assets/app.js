@@ -252,16 +252,33 @@ function collection({ kind, title, desc, meta, art, color, ids, ctx, extra = '',
     cleanup.push(() => io.disconnect());
     return;
   }
-  // seções recolhíveis (abertas por padrão); as faixas de cada seção só são montadas quando ela se aproxima da tela
+  // Reservar a altura de cada lote mantém os atalhos dos gêneros no lugar durante a rolagem.
   $('#tl').innerHTML = sections.map(([g, s], k) => `<section class="tl-group" id="sec-${k}"><button class="tl-sec" aria-expanded="true"><span class="chev">${ic('down')}</span><h2>${esc(g)}</h2><small>${nf(s.length)} músicas</small></button><div class="tl-body"></div></section>`).join('');
   const groups = [...view().querySelectorAll('.tl-group')];
-  const ios = [];
-  const lazy = new IntersectionObserver((es) => es.forEach((e) => {
-    if (!e.isIntersecting) return;
-    const k = +e.target.id.slice(4); lazy.unobserve(e.target);
-    ios.push(progressive(e.target.querySelector('.tl-body'), sections[k][1], (i, j) => trackRow(T(i), j + 1, ctx), 60));
-  }), { rootMargin: '800px' });
-  groups.forEach((el) => lazy.observe(el));
+  const batchSize = 60;
+  const lazy = new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      lazy.unobserve(target);
+      const tracks = sections[+target.dataset.group][1];
+      const start = +target.dataset.start;
+      target.innerHTML = tracks.slice(start, start + batchSize)
+        .map((id, j) => trackRow(T(id), start + j + 1, ctx)).join('');
+    }
+  }, { rootMargin: '800px' });
+  groups.forEach((group, k) => {
+    const body = group.querySelector('.tl-body');
+    const count = sections[k][1].length;
+    for (let start = 0; start < count; start += batchSize) {
+      const batch = document.createElement('div');
+      batch.className = 'tl-batch';
+      batch.dataset.group = k;
+      batch.dataset.start = start;
+      batch.style.setProperty('--rows', Math.min(batchSize, count - start));
+      body.appendChild(batch);
+      lazy.observe(batch);
+    }
+  });
   const setOpen = (el, open) => { el.classList.toggle('collapsed', !open); el.querySelector('.tl-sec').setAttribute('aria-expanded', String(open)); };
   groups.forEach((el) => el.querySelector('.tl-sec').addEventListener('click', () => setOpen(el, el.classList.contains('collapsed'))));
   const all = view().querySelector('[data-secall]');
@@ -274,7 +291,7 @@ function collection({ kind, title, desc, meta, art, color, ids, ctx, extra = '',
     const el = document.getElementById(`sec-${b.dataset.sec}`); setOpen(el, true);
     el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }));
-  cleanup.push(() => { lazy.disconnect(); ios.forEach((io) => io.disconnect()); });
+  cleanup.push(() => lazy.disconnect());
 }
 function ctxIds(ctx) {
   const [k, ...r] = ctx.split(':'); const v = r.join(':');
