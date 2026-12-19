@@ -1,21 +1,21 @@
 {
-"date": "2026-12-17",
-"intro": "3.744 músicas únicas reunidas do Spotify, de três contas do YouTube, do HD antigo e de arquivos da web. 3.237 gravações estão nas playlists do Spotify; 770 títulos ficaram fora, mas continuam contados.",
+"date": "2026-12-18",
+"intro": "3.758 músicas únicas reunidas do Spotify, de três contas do YouTube, do HD antigo e de arquivos da web. 3.251 gravações estão nas playlists do Spotify; 770 títulos ficaram fora, mas continuam contados.",
 "kpis": [
 {
 "label": "Músicas únicas",
-"value": "3.744",
+"value": "3.758",
 "note": "todas as origens, sem repetir versões"
 },
 {
 "label": "Gravações no Spotify",
-"value": "3.237",
+"value": "3.251",
 "note": "URIs distintas nas playlists"
 },
 {
 "label": "Artistas",
-"value": "2.152",
-"note": "2.943 perfis de artista no Spotify"
+"value": "2.157",
+"note": "2.949 perfis de artista no Spotify"
 },
 {
 "label": "Playlists",
@@ -29,7 +29,7 @@
 },
 {
 "label": "Subgêneros",
-"value": "279",
+"value": "281",
 "note": "rótulos finos do catálogo"
 },
 {
@@ -39,18 +39,18 @@
 },
 {
 "label": "Horas de música",
-"value": "229,2",
-"note": "13.749 minutos, cada gravação uma vez"
+"value": "230,2",
+"note": "13.811 minutos, cada gravação uma vez"
 },
 {
 "label": "Posições nas playlists",
-"value": "12.435",
-"note": "901 horas somando repetições"
+"value": "12.482",
+"note": "904 horas somando repetições"
 },
 {
-"label": "Curtidas",
-"value": "1.470",
-"note": "45,4% das gravações"
+"label": "Curtidas no Spotify",
+"value": "1.482",
+"note": "1.481 nas playlists por URI · 45,6% do catálogo"
 }
 ],
 "coverage": [
@@ -60,7 +60,7 @@
 },
 {
 "code": "s",
-"v": 2084
+"v": 2098
 },
 {
 "code": "y",
@@ -79,13 +79,13 @@
 "v": 120
 }
 ],
-"coverageNote": "3.744 músicas únicas. No Spotify: 3.082 (82,3%). No YouTube, segundo as fontes do dono do acervo: 1.345 (35,9%).",
+"coverageNote": "3.758 músicas únicas. No Spotify: 3.096 (82,4%). No YouTube, segundo as fontes do dono do acervo: 1.345 (35,8%).",
 "coverageMethod": "Cada música entra numa só categoria, pela presença registrada no inventário: Spotify e YouTube; só Spotify (pode estar também no HD ou em arquivo); só YouTube; só arquivos/web; só HD antigo; nenhuma fonte. “YouTube” significa presente nas fontes do YouTube do dono do acervo, não uma checagem de existência na plataforma.",
 "portrait": [
-"Quem montou este acervo organiza a música por intensidade, não por gênero. As 3.744 músicas vão de um extremo a outro: hardstyle e jumpstyle de um lado, darkwave, coldwave e post-punk do outro. Funk mandelão convive com metal, roots reggae e dub com polifonia georgiana, a discografia do a-ha com Racionais MC's. Não é ecletismo ao acaso. Cada extremo tem lugar e função.",
-"A pista domina. 31,3% das gravações do Spotify são Hard Dance, e o Classic Hardstyle é o subgênero mais numeroso, com 567 títulos. Somando house, trance, techno, bass music e o resto da eletrônica, 60,4% das faixas foram feitas para kick e drop. A mediana é de 134 BPM, ritmo de quem dança jumpstyle e não só escuta. A memória pesa: o ano mediano das gravações é 2013, e “Hardstyle Memories” é o clima mais comum. Mesmo assim, o acervo segue vivo, com 843 gravações lançadas nos anos 2020.",
+"Quem montou este acervo organiza a música por intensidade, não por gênero. As 3.758 músicas vão de um extremo a outro: hardstyle e jumpstyle de um lado, darkwave, coldwave e post-punk do outro. Funk mandelão convive com metal, roots reggae e dub com polifonia georgiana, a discografia do a-ha com Racionais MC's. Não é ecletismo ao acaso. Cada extremo tem lugar e função.",
+"A pista domina. 31,1% das gravações do Spotify são Hard Dance, e o Classic Hardstyle é o subgênero mais numeroso, com 567 títulos. Somando house, trance, techno, bass music e o resto da eletrônica, 60,1% das faixas foram feitas para kick e drop. A mediana é de 134 BPM, ritmo de quem dança jumpstyle e não só escuta. A memória pesa: o ano mediano das gravações é 2013, e “Hardstyle Memories” é o clima mais comum. Mesmo assim, o acervo segue vivo, com 844 gravações lançadas nos anos 2020.",
 "A música funciona como regulação de humor. Além de 19 playlists de gênero e 56 de subgênero, há 22 playlists de humor, uma para cada estado: energia de pico, calma de roots e dub, noite melancólica, nostalgia. Os critérios são rígidos. A seleção dos anos 80 só aceita gravações de 1978 a 1989, sem revival moderno, e a playlist espelhada de hardstyle mantém Spotify e YouTube em paralelo.",
-"Há também um perfil de arquivista. Ninguém mantém 3.744 músicas em quatro fontes (Spotify, três contas do YouTube, um HD antigo e arquivos da web) por acaso. 662 títulos (17,7%) estão fora do Spotify. Desses, 315 (8,4% do acervo) só sobrevivem em arquivo da web, no HD antigo ou como registro, sem versão acessível online. Vídeos apagados do YouTube foram recuperados pelo ID, faixas que só restam em sites de MP3 continuam catalogadas e 120 títulos seguem guardados mesmo sem ter onde ouvir.",
+"Há também um perfil de arquivista. Ninguém mantém 3.758 músicas em quatro fontes (Spotify, três contas do YouTube, um HD antigo e arquivos da web) por acaso. 662 títulos (17,6%) estão fora do Spotify. Desses, 315 (8,4% do acervo) só sobrevivem em arquivo da web, no HD antigo ou como registro, sem versão acessível online. Vídeos apagados do YouTube foram recuperados pelo ID, faixas que só restam em sites de MP3 continuam catalogadas e 120 títulos seguem guardados mesmo sem ter onde ouvir.",
 "Em uma frase: alguém que dança jumpstyle, conhece o baile funk de perto, guarda reggae para os dias calmos e darkwave para as noites, e não deixa sumir nada de que já gostou."
 ],
 "genres": [
@@ -103,11 +103,11 @@
 },
 {
 "k": "Hip-Hop",
-"v": 218
+"v": 219
 },
 {
 "k": "Pop",
-"v": 180
+"v": 182
 },
 {
 "k": "Trance",
@@ -135,7 +135,7 @@
 },
 {
 "k": "Rock",
-"v": 67
+"v": 72
 },
 {
 "k": "Indie",
@@ -143,7 +143,7 @@
 },
 {
 "k": "Metal",
-"v": 48
+"v": 53
 },
 {
 "k": "Folk & Traditions",
@@ -159,7 +159,7 @@
 },
 {
 "k": "Brazilian Music",
-"v": 33
+"v": 34
 },
 {
 "k": "Classical & Scores",
@@ -241,7 +241,7 @@
 },
 {
 "k": "Dance-Pop",
-"v": 43
+"v": 44
 },
 {
 "k": "Progressive Trance",
@@ -313,7 +313,7 @@
 },
 {
 "k": "Nu Metal",
-"v": 23
+"v": 25
 },
 {
 "k": "Post-Punk",
@@ -416,6 +416,10 @@
 "v": 12
 },
 {
+"k": "Alternative Rock",
+"v": 12
+},
+{
 "k": "UK Garage",
 "v": 12
 },
@@ -460,6 +464,10 @@
 "v": 11
 },
 {
+"k": "Alternative Metal",
+"v": 11
+},
+{
 "k": "Disco Polo",
 "v": 10
 },
@@ -468,15 +476,7 @@
 "v": 10
 },
 {
-"k": "Alternative Rock",
-"v": 10
-},
-{
 "k": "Dancehall",
-"v": 10
-},
-{
-"k": "Alternative Metal",
 "v": 10
 },
 {
@@ -556,6 +556,10 @@
 "v": 7
 },
 {
+"k": "Alternative Hip-Hop",
+"v": 7
+},
+{
 "k": "Afro House",
 "v": 6
 },
@@ -573,10 +577,6 @@
 },
 {
 "k": "Happy Hardcore",
-"v": 6
-},
-{
-"k": "Alternative Hip-Hop",
 "v": 6
 },
 {
@@ -625,6 +625,10 @@
 },
 {
 "k": "Brazilian Phonk",
+"v": 5
+},
+{
+"k": "Post-Hardcore",
 "v": 5
 },
 {
@@ -872,6 +876,10 @@
 "v": 2
 },
 {
+"k": "Metalcore",
+"v": 2
+},
+{
 "k": "Stutter House",
 "v": 2
 },
@@ -964,6 +972,10 @@
 "v": 2
 },
 {
+"k": "Children’s Music",
+"v": 2
+},
+{
 "k": "Brega",
 "v": 2
 },
@@ -981,10 +993,6 @@
 },
 {
 "k": "Electronica",
-"v": 2
-},
-{
-"k": "Post-Hardcore",
 "v": 2
 },
 {
@@ -1037,10 +1045,6 @@
 },
 {
 "k": "Semba",
-"v": 1
-},
-{
-"k": "Metalcore",
 "v": 1
 },
 {
@@ -1220,10 +1224,6 @@
 "v": 1
 },
 {
-"k": "Children’s Music",
-"v": 1
-},
-{
 "k": "Symphonic Metal",
 "v": 1
 },
@@ -1306,6 +1306,14 @@
 {
 "k": "Neo Soul",
 "v": 1
+},
+{
+"k": "Power Metal",
+"v": 1
+},
+{
+"k": "Teen Pop",
+"v": 1
 }
 ],
 "humors": [
@@ -1331,7 +1339,7 @@
 },
 {
 "k": "Sing It Back",
-"v": 110
+"v": 112
 },
 {
 "k": "Warehouse Pressure",
@@ -1343,7 +1351,7 @@
 },
 {
 "k": "Midnight Cruise",
-"v": 93
+"v": 94
 },
 {
 "k": "Island Calm",
@@ -1382,6 +1390,10 @@
 "v": 62
 },
 {
+"k": "Rage Release",
+"v": 57
+},
+{
 "k": "Bittersweet Radio",
 "v": 55
 },
@@ -1396,10 +1408,6 @@
 {
 "k": "Real Stories",
 "v": 49
-},
-{
-"k": "Rage Release",
-"v": 48
 },
 {
 "k": "Slow Sunday",
@@ -1442,12 +1450,12 @@
 "v": 27
 },
 {
-"k": "Swing After Dark",
+"k": "Heavy Heart",
 "v": 25
 },
 {
-"k": "Heavy Heart",
-"v": 24
+"k": "Swing After Dark",
+"v": 25
 },
 {
 "k": "Vapor Dreams",
@@ -1482,11 +1490,11 @@
 "v": 13
 },
 {
-"k": "Deep Dub",
-"v": 12
+"k": "Playful Days",
+"v": 13
 },
 {
-"k": "Playful Days",
+"k": "Deep Dub",
 "v": 12
 },
 {
@@ -1651,19 +1659,19 @@
 },
 {
 "k": "1990s",
-"v": 130
+"v": 131
 },
 {
 "k": "2000s",
-"v": 618
+"v": 624
 },
 {
 "k": "2010s",
-"v": 1521
+"v": 1527
 },
 {
 "k": "2020s",
-"v": 843
+"v": 844
 }
 ],
 "bpm": [
@@ -1673,19 +1681,19 @@
 },
 {
 "k": "90–109",
-"v": 252
+"v": 256
 },
 {
 "k": "110–124",
-"v": 287
+"v": 289
 },
 {
 "k": "125–134",
-"v": 824
+"v": 827
 },
 {
 "k": "135–144",
-"v": 373
+"v": 374
 },
 {
 "k": "145–159",
@@ -1693,14 +1701,14 @@
 },
 {
 "k": "160–179",
-"v": 153
+"v": 155
 },
 {
 "k": "180+",
-"v": 43
+"v": 45
 }
 ],
-"bpmNote": "Mediana de 134 BPM em 3.229 gravações",
+"bpmNote": "Mediana de 134 BPM em 3.243 gravações",
 "artists": [
 {
 "k": "Noisecontrollers",
@@ -1766,17 +1774,17 @@
 "folders": [
 {
 "k": "Humor",
-"v": 3607,
+"v": 3625,
 "note": "22 playlists"
 },
 {
 "k": "Gênero",
-"v": 3063,
+"v": 3079,
 "note": "19 playlists"
 },
 {
 "k": "Subgênero",
-"v": 4384,
+"v": 4397,
 "note": "56 playlists"
 },
 {
@@ -1823,7 +1831,7 @@
 },
 {
 "k": "Golden Nostalgia — Pop, R&B & Dance",
-"v": 1062,
+"v": 1070,
 "id": "2hFZCPW1awFY8atPdrl7s1"
 },
 {
@@ -1890,9 +1898,9 @@
 }
 ],
 "counts": {
-"subgenres": 279,
-"catalog": 3237,
-"minutes": 54036
+"subgenres": 281,
+"catalog": 3251,
+"minutes": 54242
 },
 "facts": [
 {
@@ -1905,7 +1913,7 @@
 },
 {
 "k": "Ano mais presente",
-"v": "2010, com 247 gravações; ano mediano 2013"
+"v": "2010, com 248 gravações; ano mediano 2013"
 },
 {
 "k": "Mais longa",
@@ -1921,11 +1929,11 @@
 },
 {
 "k": "Versões alternativas",
-"v": "Extended/Original Mix: 250, Remix: 246, Radio Edit: 110, Remaster: 31, Live/Ao vivo: 19, Slowed/Reverb: 5, Sped up: 5, Bootleg: 1"
+"v": "Extended/Original Mix: 250, Remix: 246, Radio Edit: 110, Remaster: 32, Live/Ao vivo: 19, Slowed/Reverb: 5, Sped up: 5, Bootleg: 1"
 },
 {
 "k": "Explícitas",
-"v": "482 gravações (14,9%) têm selo de conteúdo explícito"
+"v": "485 gravações (14,9%) têm selo de conteúdo explícito"
 },
 {
 "k": "Outros alfabetos",
@@ -1937,12 +1945,12 @@
 },
 {
 "k": "Antes e depois da revisão",
-"v": "52 playlists e 7.785 posições antes de 17/12/2026; hoje 99 playlists e 12.435 posições"
+"v": "52 playlists e 7.785 posições antes de 17/12/2026; hoje 99 playlists e 12.482 posições"
 }
 ],
 "method": [
-"Músicas únicas: as 3.717 linhas do inventário revisado, deduplicadas por artista principal e título normalizados (sem acento nem caixa; remix e bootleg continuam separados), mais 43 gravações do catálogo sem linha correspondente. Vídeos sem título contam pelo ID.",
-"Gêneros, subgêneros e climas vêm do catálogo final por URI (3.237 gravações). Para as 770 de fora do Spotify, o app estima só o gênero amplo pela classificação antiga. Rótulos e playlists são contagens diferentes: há 25 gêneros, 279 subgêneros e 55 climas como rótulo, e 19, 56 e 22 playlists nas pastas auditadas.",
+"Músicas únicas: as 3.731 linhas do inventário revisado, deduplicadas por artista principal e título normalizados (sem acento nem caixa; remix e bootleg continuam separados), mais 43 gravações do catálogo sem linha correspondente. Vídeos sem título contam pelo ID.",
+"Gêneros, subgêneros e climas vêm do catálogo final por URI (3.251 gravações). Para as 770 de fora do Spotify, o app estima só o gênero amplo pela classificação antiga. Rótulos e playlists são contagens diferentes: há 25 gêneros, 281 subgêneros e 55 climas como rótulo, e 19, 56 e 22 playlists nas pastas auditadas.",
 "Durações e datas de lançamento vêm da página pública de cada faixa no Spotify. A data é a do lançamento daquela gravação, que pode ser uma coletânea ou remasterização.",
 "Posições contam cada aparição numa playlist; gravações contam cada URI uma vez; músicas juntam versões da mesma obra. Os três números não se somam."
 ]

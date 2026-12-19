@@ -17,7 +17,6 @@ DATA = SITE / 'data'
 for p in (IMG, RAW, DATA):
     p.mkdir(parents=True, exist_ok=True)
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36'
-TODAY = '2026-12-17'
 SIZE = 300
 
 # ------------------------------------------------------------------ imagens
@@ -324,7 +323,8 @@ def main():
 
     artists_uris = {u for t in tracks for u in t.pop('_artists', [])}
     clean = [{k: v for k, v in t.items() if v not in (None, '', [])} for t in tracks]
-    out = dict(gerado=TODAY, playlists=playlists, tracks=clean)
+    out = dict(gerado=data['data'], playlists=playlists, tracks=clean,
+               likedCount=len(liked), likedOrder=[uri_index[u] for u in data['curtidas'] if u in uri_index])
     (DATA / 'acervo.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
     print('faixas', len(clean), 'playlists', len(playlists), 'imagens', len(list(IMG.glob('*.webp'))))
     stats(data, rows, tracks=clean, playlists=playlists, faixas=faixas, n_artist_uris=len(artists_uris))
@@ -422,10 +422,11 @@ def stats(data, rows, tracks, playlists, faixas, n_artist_uris):
         dict(label='Climas (humor)', value=br(len(hum)), note='rótulos de humor do catálogo'),
         dict(label='Horas de música', value=br(total_s / 3600, 1), note=f'{br(total_s / 60)} minutos, cada gravação uma vez'),
         dict(label='Posições nas playlists', value=br(positions), note=f'{br(pos_s / 3600)} horas somando repetições'),
-        dict(label='Curtidas', value=br(len(liked)), note=f'{pct(len(liked), len(sp))} das gravações'),
+        dict(label='Curtidas no Spotify', value=br(len(set(data['curtidas']))),
+             note=f'{br(len(liked))} nas playlists por URI · {pct(len(liked), len(sp))} do catálogo'),
     ]
     S = dict(
-        date=TODAY,
+        date=data['data'],
         intro=f'{br(n_songs)} músicas únicas reunidas do Spotify, de três contas do YouTube, do HD antigo e de arquivos da web. {br(len(sp))} gravações estão nas playlists do Spotify; {br(len(off))} títulos ficaram fora, mas continuam contados.',
         kpis=kpis,
         coverage=cov_list,

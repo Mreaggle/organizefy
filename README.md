@@ -44,10 +44,12 @@ O gerador confere as URIs e a sequência de cada playlist de `Acervo-final.json`
 
 ### Conferência de 18/12/2026
 
+O lote 13 acrescentou 11 curtidas e incorporou ao catálogo outras 3 músicas que já estavam em Metal. As 99 playlists somam 12.482 posições. [Curtidas no Spotify](https://mreaggle.com/organizefy/#/liked/spotify) segue a ordem da biblioteca no retrato da conta. Foram conferidas 1.482 curtidas, das quais 1.481 têm a mesma URI nas playlists. Uma segunda edição de Paparazzi ficou só nas curtidas para evitar repetir a gravação nas listas. A coleção anterior, com o acervo inteiro por gênero, continua disponível.
+
 - São 14 arquivos de áudio e vídeo, de 28/02/2018 a 17/12/2026. Em 2022, só há registros em janeiro e fevereiro. As datas seguem o término em São Paulo, com as regras de horário de verão da época.
 - Das 52.456 linhas, foram descontadas 881 cópias integrais e 484 registros sem tempo. Os 144.219 minutos somam o tempo informado, inclusive podcasts e sessões privadas. Reproduções sobrepostas e transições podem elevar a soma acima do tempo corrido.
 - As análises de repertório e comportamento excluem o modo privado. São 40.733 escutas musicais acima de 30 segundos, 18.873 URIs de música e 7.632 artistas principais. Trechos curtos entram nos minutos e nos indicadores de pulos. Estreia significa a primeira escuta válida no arquivo.
-- O cruzamento por URI exata com as playlists de 17/12 identificou 11.946 escutas e 42.331 minutos, com 1.912 das 3.237 gravações. As outras 16.961 URIs ouvidas permanecem no histórico, sem atribuição automática de um gênero ou de uma versão diferente. Um mesmo título pode ter várias URIs.
+- O cruzamento por URI exata com as playlists de 18/12 identificou 11.995 escutas e 42.557 minutos, com 1.920 das 3.251 gravações. As outras 16.953 URIs ouvidas permanecem no histórico, sem atribuição automática de um gênero ou de uma versão diferente. Um mesmo título pode ter várias URIs.
 - Tempo de uma playlist soma as reproduções das gravações que a compõem hoje. A origem da execução é desconhecida. Cada URI conta uma vez por lista e pode aparecer em várias listas. Os rótulos compostos ficam juntos. O relatório estático separa alguns gêneros compostos.
 - A planilha local tem dez abas e inclui também músicas com somente trechos curtos. As colunas anuais contam escutas. O inventário musical e as playlists originais ficam preservados.
 

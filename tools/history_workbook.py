@@ -132,7 +132,7 @@ def export(archive, path):
             "Minutos totais incluem sessões privadas e podcasts. As demais análises excluem sessões privadas. As somas de tempo podem incluir sobreposições.",
             "Uma escuta exige mais de 30 segundos. Minutos incluem trechos curtos. Pulos incluem músicas que passaram de 30 segundos. A primeira e a última data consideram escutas válidas.",
             "A aba Faixas inclui todas as URIs com tempo positivo e todas as gravações das playlists. Fora indica ausência da URI nas listas atuais. Outra edição da faixa pode estar nas listas.",
-            "Cobertura é a parcela do grupo com escuta. Peso relativo divide a participação no tempo identificado pela participação no catálogo. Classificações, curtidas e playlists refletem o acervo em 17/12/2026.",
+            f"Cobertura é a parcela do grupo com escuta. Peso relativo divide a participação no tempo identificado pela participação no catálogo. Classificações, curtidas e playlists refletem o acervo em {datetime.fromisoformat(history['catalog']):%d/%m/%Y}.",
             "Cada playlist soma as escutas das suas URIs sem repetir posições. A mesma gravação pode aparecer em várias listas. A origem de cada reprodução não consta no ZIP.",
             "Os rankings usam o artista indicado pelo Spotify e a URI da faixa. Em caso de empate, ganha a de maior tempo. As páginas do site trazem também a janela do Wrapped 2026.",
         ],
